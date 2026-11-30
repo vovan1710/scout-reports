@@ -678,16 +678,22 @@
     return ok;
   }
   var btn = document.querySelector('[data-copy]'), done = document.querySelector('[data-copied]');
-  function shown(ok) {
+  function shown(ok, text) {
     done.textContent = ok ? 'Скопійовано ✓' : 'Не вдалося — виділи текст нижче';
     done.hidden = false; setTimeout(function () { done.hidden = true; }, 2500);
+    // On failure show the text so it can be copied by hand (iOS long-press).
+    if (!ok) {
+      var box = document.getElementById('copybox');
+      if (!box) { box = document.createElement('textarea'); box.id = 'copybox'; box.readOnly = true; box.rows = 12; box.style.cssText = 'display:block;width:100%;margin-top:8px;font:13px/1.35 system-ui,sans-serif;'; btn.parentNode.appendChild(box); }
+      box.value = text; box.focus(); box.select();
+    }
   }
   window.__supliText = buildText;
   btn.addEventListener('click', function () {
     var text = buildText();
     if (navigator.clipboard && window.isSecureContext) {
-      navigator.clipboard.writeText(text).then(function () { shown(true); }, function () { shown(fallback(text)); });
-    } else { shown(fallback(text)); }
+      navigator.clipboard.writeText(text).then(function () { shown(true); }, function () { shown(fallback(text), text); });
+    } else { shown(fallback(text), text); }
   });
 })();
 </script>
