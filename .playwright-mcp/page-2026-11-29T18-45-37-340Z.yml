@@ -1,0 +1,675 @@
+- generic [ref=f1e2]:
+  - generic [ref=f1e3]:
+    - generic [ref=f1e4]: swiatsupli.pl · подарунковий ваучер 500 zł · маса + кардіо
+    - generic [ref=f1e5]:
+      - generic [ref=f1e6]: "Оновлено: 29.11.2026 · ізолят, креатин у капсулах, колаген, протеїн для дружини"
+      - button "Розгорнути всі" [ref=f1e7] [cursor=pointer]
+  - 'heading "Кошик на Świat Supli за 500 zł: маса + кардіо перед сезоном" [level=1] [ref=f1e10]'
+  - generic [ref=f1e11]: "Що змінилось: замість концентрату — ізолят BioTechUSA Iso Whey Zero 908 г у чорній банці; креатин у капсулах (порівняння й відгуки нижче); колаген у стіках; другий протеїн ≈ 0,5 кг для дружини. Щоб вміститися в 500 zł, батончиків і вітамінів стало менше, BCAA прибрав. Біля кожного товару — ⏳ термін придатності, як його показує магазин."
+  - generic [ref=f1e12]: "Умови: лише swiatsupli.pl; ваучер 500 zł до 17.10.2027; доставка безкоштовна від 249 zł. Ціни, знижки й залишки перевірені 29.11.2026 (зараз Black Friday — частина знижок може зникнути). Термін придатності: магазин показує дату лише для товарів із коротким терміном (по кожному смаку); у решти — «не вказано». У кошиках таких товарів немає. Нічого не додано в кошик, без входу в акаунт."
+  - heading "Три варіанти кошика (кожен ≤ 500 zł)" [level=2] [ref=f1e13]
+  - generic [ref=f1e14]:
+    - generic [ref=f1e15]:
+      - heading "💪 Маса + кардіо Мій вибір" [level=3] [ref=f1e16]:
+        - text: 💪 Маса + кардіо
+        - generic [ref=f1e17]: Мій вибір
+      - generic [ref=f1e18]:
+        - generic [ref=f1e19]: "Разом: 498,56 zł · лишається 1,44 zł"
+        - generic [ref=f1e20]: Доставка безкоштовна ✓ (від 249 zł)
+      - paragraph [ref=f1e21]: "Ізолят 908 г у чорній банці, креатин у капсулах на 100 днів, колаген у стіках, протеїн для дружини, трохи батончиків, шипучі таблетки й D3. Батончиків: 11 протеїнових + 4 вуглеводних."
+      - button [expanded] [ref=f1e22] [cursor=pointer]
+      - list [ref=f1e26]:
+        - listitem [ref=f1e27]:
+          - generic [ref=f1e28]:
+            - link "BioTechUSA Iso Whey Zero 908 г" [ref=f1e29] [cursor=pointer]:
+              - /url: https://swiatsupli.pl/odzywka-bialkowa-izolat-biotechusa-iso-whey-zero-908g/p1498-644
+            - generic [ref=f1e30]: — ізолят у чорній банці, 21 г білка в порції 25 г
+          - generic [ref=f1e31]:
+            - generic [ref=f1e32]: 169,99
+            - generic [ref=f1e33]: 1 шт.
+            - 'generic "Термін придатності на сайті: не вказано" [ref=f1e34]': ⏳ не вказано
+        - listitem [ref=f1e35]:
+          - generic [ref=f1e36]:
+            - link "Olimp Creatine 1250 Mega Caps, 400 капс." [ref=f1e37] [cursor=pointer]:
+              - /url: https://swiatsupli.pl/kreatyna-monohydrat-olimp-creatine-1250-mega-caps-400kaps/p1130
+            - generic [ref=f1e38]: — моногідрат, 4 капс. = 5 г; на 100 днів; −50 %
+          - generic [ref=f1e39]:
+            - generic [ref=f1e40]: 87,90
+            - generic [ref=f1e41]: 1 шт.
+            - 'generic "Термін придатності на сайті: не вказано" [ref=f1e42]': ⏳ не вказано
+        - listitem [ref=f1e43]:
+          - generic [ref=f1e44]:
+            - link "Activlab FlexActiv, 30 стіків" [ref=f1e45] [cursor=pointer]:
+              - /url: https://swiatsupli.pl/regeneracja-stawow-kolagen-vit-c-activlab-flexactiv-30sasz/p8222-13545
+            - generic [ref=f1e46]: — 10 г гідролізату колагену + 100 мг вітаміну C у стіку
+          - generic [ref=f1e47]:
+            - generic [ref=f1e48]: 33,99
+            - generic [ref=f1e49]: 1 шт.
+            - 'generic "Термін придатності на сайті: не вказано" [ref=f1e50]': ⏳ не вказано
+        - listitem [ref=f1e51]:
+          - generic [ref=f1e52]:
+            - link "Olimp Whey Protein Complex 600 г" [ref=f1e53] [cursor=pointer]:
+              - /url: https://swiatsupli.pl/odzywka-bialkowa-koncentrat-olimp-whey-protein-complex-600g/p5095-13326
+            - generic [ref=f1e54]: "— для дружини: 26 г білка в порції 35 г; 5 смаків"
+          - generic [ref=f1e55]:
+            - generic [ref=f1e56]: 79,99
+            - generic [ref=f1e57]: 1 шт.
+            - 'generic "Термін придатності на сайті: не вказано" [ref=f1e58]': ⏳ не вказано
+        - listitem [ref=f1e59]:
+          - generic [ref=f1e60]:
+            - link "BioTechUSA Zero Bar 50 г" [ref=f1e61] [cursor=pointer]:
+              - /url: https://swiatsupli.pl/baton-proteinowy-wysokobialkowy-biotechusa-zero-bar-50g/p1588-822
+            - generic [ref=f1e62]: — 23 г білка, майже без цукру; 8 смаків
+          - generic [ref=f1e63]:
+            - generic [ref=f1e64]: 22,47
+            - generic [ref=f1e65]: 3 × 7,49
+            - 'generic "Термін придатності на сайті: не вказано" [ref=f1e66]': ⏳ не вказано
+        - listitem [ref=f1e67]:
+          - generic [ref=f1e68]:
+            - link "Go On Protein Bar 33% 50 г" [ref=f1e69] [cursor=pointer]:
+              - /url: https://swiatsupli.pl/baton-proteinowy-wysokobialkowy-go-on-nutrition-protein-bar-33-50g/p8163-9528
+            - generic [ref=f1e70]: — 16,5 г білка, з арахісом; 3 смаки
+          - generic [ref=f1e71]:
+            - generic [ref=f1e72]: 19,96
+            - generic [ref=f1e73]: 4 × 4,99
+            - 'generic "Термін придатності на сайті: не вказано" [ref=f1e74]': ⏳ не вказано
+        - listitem [ref=f1e75]:
+          - generic [ref=f1e76]:
+            - link "Olimp Protein Xplode Bar 40 г (кокос)" [ref=f1e77] [cursor=pointer]:
+              - /url: https://swiatsupli.pl/baton-proteinowy-olimp-protein-xplode-bar-40g/p10675-11625
+            - generic [ref=f1e78]: — 15 г білка; кокос 3,99, ваніль 4,29
+          - generic [ref=f1e79]:
+            - generic [ref=f1e80]: 15,96
+            - generic [ref=f1e81]: 4 × 3,99
+            - 'generic "Термін придатності на сайті: не вказано" [ref=f1e82]': ⏳ не вказано
+        - listitem [ref=f1e83]:
+          - generic [ref=f1e84]:
+            - link "Hiro Lab Mass Kong FlapJack 80–90 г" [ref=f1e85] [cursor=pointer]:
+              - /url: https://swiatsupli.pl/baton-weglowodanowy-hiro-lab-mass-kong-flapjack-80-90g/p9985-11372
+            - generic [ref=f1e86]: — вівсяний флепджек ≈ 360 ккал; для маси
+          - generic [ref=f1e87]:
+            - generic [ref=f1e88]: 13,98
+            - generic [ref=f1e89]: 2 × 6,99
+            - 'generic "Термін придатності на сайті: не вказано" [ref=f1e90]': ⏳ не вказано
+        - listitem [ref=f1e91]:
+          - generic [ref=f1e92]:
+            - link "Go On Energy 50 г" [ref=f1e93] [cursor=pointer]:
+              - /url: https://swiatsupli.pl/baton-weglowodanowy-energetyczny-go-on-nutrition-baton-energy-50g-orzechowo-karmelowy/p8161
+            - generic [ref=f1e94]: — арахіс + шоколад, 50 мг кофеїну; перед кардіо
+          - generic [ref=f1e95]:
+            - generic [ref=f1e96]: 5,56
+            - generic [ref=f1e97]: 2 × 2,78
+            - 'generic "Термін придатності на сайті: не вказано" [ref=f1e98]': ⏳ не вказано
+        - listitem [ref=f1e99]:
+          - generic [ref=f1e100]:
+            - link "Trec Endurance Isotonic, 20 шип. табл." [ref=f1e101] [cursor=pointer]:
+              - /url: https://swiatsupli.pl/weglowodany-izotonik-trec-nutrition-endurance-isotonic-sport-20tab-musujacych/p6288
+            - generic [ref=f1e102]: "— електроліти у воду: натрій і калій по 300 мг"
+          - generic [ref=f1e103]:
+            - generic [ref=f1e104]: 12,99
+            - generic [ref=f1e105]: 1 шт.
+            - 'generic "Термін придатності на сайті: не вказано" [ref=f1e106]': ⏳ не вказано
+        - listitem [ref=f1e107]:
+          - generic [ref=f1e108]:
+            - link "Activlab Vita C 1000, 20 шип. табл." [ref=f1e109] [cursor=pointer]:
+              - /url: https://swiatsupli.pl/witamina-c-activlab-vita-c-1000-20tab-musujacych/p8216-9597
+            - generic [ref=f1e110]: — 1000 мг вітаміну C у воду
+          - generic [ref=f1e111]:
+            - generic [ref=f1e112]: 6,49
+            - generic [ref=f1e113]: 1 шт.
+            - 'generic "Термін придатності на сайті: не вказано" [ref=f1e114]': ⏳ не вказано
+        - listitem [ref=f1e115]:
+          - generic [ref=f1e116]:
+            - link "Świat Supli D3 + K2, 90 капс." [ref=f1e117] [cursor=pointer]:
+              - /url: https://swiatsupli.pl/witaminy-i-mineraly-swiat-supli-d3-k2-90kaps/p13432
+            - generic [ref=f1e118]: — 4000 IU D3 + K2; 1 капсула через день
+          - generic [ref=f1e119]:
+            - generic [ref=f1e120]: 22,99
+            - generic [ref=f1e121]: 1 шт.
+            - 'generic "Термін придатності на сайті: не вказано" [ref=f1e122]': ⏳ не вказано
+        - listitem [ref=f1e123]:
+          - generic [ref=f1e124]:
+            - link "Go On Peanut Butter Creamy 180 г" [ref=f1e125] [cursor=pointer]:
+              - /url: https://swiatsupli.pl/zdrowa-zywnosc-maslo-orzechowe-go-on-nutrition-peanut-butter-creamy-180g/p9449
+            - generic [ref=f1e126]: — 100 % арахіс; маленька банка спробувати
+          - generic [ref=f1e127]:
+            - generic [ref=f1e128]: 6,29
+            - generic [ref=f1e129]: 1 шт.
+            - 'generic "Термін придатності на сайті: не вказано" [ref=f1e130]': ⏳ не вказано
+    - generic [ref=f1e131]:
+      - heading "🍫 Більше батончиків" [level=3] [ref=f1e132]
+      - generic [ref=f1e133]:
+        - generic [ref=f1e134]: "Разом: 497,63 zł · лишається 2,37 zł"
+        - generic [ref=f1e135]: Доставка безкоштовна ✓ (від 249 zł)
+      - paragraph [ref=f1e136]: "Той самий протеїн, колаген і протеїн для дружини; креатин — 2 малі банки (60 днів), а зекономлене — на батончики. Без D3. Батончиків: 18 протеїнових + 9 вуглеводних."
+      - button [ref=f1e137] [cursor=pointer]
+    - generic [ref=f1e141]:
+      - heading "🩺 Здоров’я" [level=3] [ref=f1e142]
+      - generic [ref=f1e143]:
+        - generic [ref=f1e144]: "Разом: 499,25 zł · лишається 0,75 zł"
+        - generic [ref=f1e145]: Доставка безкоштовна ✓ (від 249 zł)
+      - paragraph [ref=f1e146]: "Той самий протеїн, креатин і колаген; замість більшості батончиків — D3, омега-3 і магній. Батончиків: 7 протеїнових + 0 вуглеводних."
+      - button [ref=f1e147] [cursor=pointer]
+  - paragraph [ref=f1e151]: "Чому «Маса + кардіо»: у ньому все з твого списку, і з запасом на 2 місяці. Креатину вистачить на ~100 днів, ізоляту — на ~36 порцій, протеїну дружини — на ~17. Колагену — на 30 тренувань. Батончиків небагато (15), бо основний бюджет пішов на два протеїни й креатин. «Більше батончиків» дає 27 батончиків, але креатин там — дві малі банки, і немає D3. Чи діє ваучер разом зі знижками — не перевірено."
+  - heading "Усі товари за групами" [level=2] [ref=f1e152]
+  - heading "Протеїн для тебе ≈ 1 кг (ізолят у чорній упаковці)" [level=3] [ref=f1e153]
+  - list [ref=f1e154]:
+    - listitem [ref=f1e155]:
+      - generic [ref=f1e156]:
+        - link "BioTechUSA Iso Whey Zero 908 г" [ref=f1e157] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/odzywka-bialkowa-izolat-biotechusa-iso-whey-zero-908g/p1498-644
+        - generic [ref=f1e158]:
+          - text: —
+          - generic [ref=f1e159]:
+            - generic [aria-hidden] [ref=f1e160]:
+              - text: ★★★★★
+              - generic [ref=f1e161]: ★★★★★
+            - text: 4,9 (119)
+          - text: · ізолят у чорній банці, 21 г білка в порції 25 г
+      - generic [ref=f1e162]:
+        - generic [ref=f1e163]:
+          - text: 169,99 zł
+          - generic [ref=f1e164]: 189,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f1e165]': ⏳ не вказано
+        - button [ref=f1e166] [cursor=pointer]
+    - listitem [ref=f1e170]:
+      - generic [ref=f1e171]:
+        - link "BioTechUSA Iso Whey Zero Black 908 г" [ref=f1e172] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/odzywka-bialkowa-izolat-biotechusa-iso-whey-zero-black-908g/p3833-5588
+        - generic [ref=f1e173]:
+          - text: —
+          - generic [ref=f1e174]:
+            - generic [aria-hidden] [ref=f1e175]:
+              - text: ★★★★★
+              - generic [ref=f1e176]: ★★★★★
+            - text: 4,9 (16)
+          - text: · чорна версія з 3 г креатину в порції; дорожча
+      - generic [ref=f1e177]:
+        - generic [ref=f1e178]:
+          - text: 189,99 zł
+          - generic [ref=f1e179]: 204,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f1e180]': ⏳ не вказано
+        - button [ref=f1e181] [cursor=pointer]
+    - listitem [ref=f1e185]:
+      - generic [ref=f1e186]:
+        - link "Trec Isolate 100, 700 г" [ref=f1e187] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/odzywka-bialkowa-izolat-trec-nutrition-isolate-100-700g/p8810-9924
+        - generic [ref=f1e188]:
+          - text: —
+          - generic [ref=f1e189]:
+            - generic [aria-hidden] [ref=f1e190]:
+              - text: ★★★★★
+              - generic [ref=f1e191]: ★★★★★
+            - text: 4,8 (15)
+          - text: · ізолят, біла банка; менша вага
+      - generic [ref=f1e192]:
+        - generic [ref=f1e193]:
+          - text: 139,99 zł
+          - generic [ref=f1e194]: 149,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f1e195]': ⏳ не вказано
+        - button [ref=f1e196] [cursor=pointer]
+    - listitem [ref=f1e200]:
+      - generic [ref=f1e201]:
+        - link "Olimp Pure Whey Isolate 95, 600 г" [ref=f1e202] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/odzywka-bialkowa-izolat-olimp-pure-whey-isolate-95-folia-zip-600g/p3855-5678
+        - generic [ref=f1e203]:
+          - text: —
+          - generic [ref=f1e204]:
+            - generic [aria-hidden] [ref=f1e205]:
+              - text: ★★★★★
+              - generic [ref=f1e206]: ★★★★★
+            - text: 4,9 (36)
+          - text: · ізолят, жовто-білий пакет; дорогий
+      - generic [ref=f1e207]:
+        - generic [ref=f1e208]: 175,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f1e209]': ⏳ не вказано
+        - button [ref=f1e210] [cursor=pointer]
+  - heading "Протеїн для дружини ≈ 0,5 кг" [level=3] [ref=f1e214]
+  - list [ref=f1e215]:
+    - listitem [ref=f1e216]:
+      - generic [ref=f1e217]:
+        - link "Olimp Whey Protein Complex 600 г" [ref=f1e218] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/odzywka-bialkowa-koncentrat-olimp-whey-protein-complex-600g/p5095-13326
+        - generic [ref=f1e219]:
+          - text: —
+          - generic [ref=f1e220]:
+            - generic [aria-hidden] [ref=f1e221]:
+              - text: ★★★★★
+              - generic [ref=f1e222]: ★★★★★
+            - text: 5,0 (52)
+          - text: "· для дружини: 26 г білка в порції 35 г; 5 смаків"
+      - generic [ref=f1e223]:
+        - generic [ref=f1e224]: 79,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f1e225]': ⏳ не вказано
+        - button [ref=f1e226] [cursor=pointer]
+    - listitem [ref=f1e230]:
+      - generic [ref=f1e231]:
+        - link "BioTechUSA Iso Whey Zero 454 г" [ref=f1e232] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/odzywka-bialkowa-izolat-biotechusa-iso-whey-zero-454g/p1499-661
+        - generic [ref=f1e233]:
+          - text: —
+          - generic [ref=f1e234]:
+            - generic [aria-hidden] [ref=f1e235]:
+              - text: ★★★★★
+              - generic [ref=f1e236]: ★★★★★
+            - text: 5,0 (144)
+          - text: "· для дружини: той самий ізолят, мала пачка"
+      - generic [ref=f1e237]:
+        - generic [ref=f1e238]:
+          - text: 89,99 zł
+          - generic [ref=f1e239]: 94,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f1e240]': ⏳ не вказано
+        - button [ref=f1e241] [cursor=pointer]
+    - listitem [ref=f1e245]:
+      - generic [ref=f1e246]:
+        - link "BioTechUSA 100% Pure Whey 400 г" [ref=f1e247] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/odzywka-bialkowa-biotechusa-100-pure-whey-400g/p14495-14205
+        - generic [ref=f1e248]:
+          - text: —
+          - generic [ref=f1e249]:
+            - generic [aria-hidden] [ref=f1e250]:
+              - text: ★★★★★
+              - generic [ref=f1e251]: ★★★★★
+            - text: 5,0 (3)
+          - text: "· для дружини: дешевше, більшість смаків +4,50–12,50"
+      - generic [ref=f1e252]:
+        - generic [ref=f1e253]: 53,49 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f1e254]': ⏳ не вказано
+        - button [ref=f1e255] [cursor=pointer]
+  - heading "Креатин у капсулах" [level=3] [ref=f1e259]
+  - list [ref=f1e260]:
+    - listitem [ref=f1e261]:
+      - generic [ref=f1e262]:
+        - link "Olimp Creatine 1250 Mega Caps, 400 капс." [ref=f1e263] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/kreatyna-monohydrat-olimp-creatine-1250-mega-caps-400kaps/p1130
+        - generic [ref=f1e264]:
+          - text: —
+          - generic [ref=f1e265]:
+            - generic [aria-hidden] [ref=f1e266]:
+              - text: ★★★★★
+              - generic [ref=f1e267]: ★★★★★
+            - text: 4,9 (200)
+          - text: · моногідрат, 4 капс. = 5 г; на 100 днів; −50 %
+      - generic [ref=f1e268]:
+        - generic [ref=f1e269]:
+          - text: 87,90 zł
+          - generic [ref=f1e270]: 175,59 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f1e271]': ⏳ не вказано
+        - button [ref=f1e272] [cursor=pointer]
+    - listitem [ref=f1e276]:
+      - generic [ref=f1e277]:
+        - link "Olimp Creatine 1250 Mega Caps, 120 капс." [ref=f1e278] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/kreatyna-monohydrat-olimp-creatine-1250-mega-caps-120kaps/p4530
+        - generic [ref=f1e279]:
+          - text: —
+          - generic [ref=f1e280]:
+            - generic [aria-hidden] [ref=f1e281]:
+              - text: ★★★★★
+              - generic [ref=f1e282]: ★★★★★
+            - text: 4,9 (57)
+          - text: "· те саме, мала банка: 30 днів по 5 г"
+      - generic [ref=f1e283]:
+        - generic [ref=f1e284]:
+          - text: 32,99 zł
+          - generic [ref=f1e285]: 56,69 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f1e286]': ⏳ не вказано
+        - button [ref=f1e287] [cursor=pointer]
+    - listitem [ref=f1e291]:
+      - generic [ref=f1e292]:
+        - link "Promaker Creatine Monohydrate, 400 капс." [ref=f1e293] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/monohydrat-kreatyny-promaker-creatine-monohydrate-400caps/p14126
+        - generic [ref=f1e294]:
+          - text: —
+          - generic [ref=f1e295]:
+            - generic [aria-hidden] [ref=f1e296]:
+              - text: ★★★★★
+              - generic [ref=f1e297]: ★★★★★
+            - text: 5,0 (3)
+          - text: · 1000 мг у капсулі, 5 капс. = 5 г; 80 днів
+      - generic [ref=f1e298]:
+        - generic [ref=f1e299]: 69,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f1e300]': ⏳ не вказано
+        - button [ref=f1e301] [cursor=pointer]
+  - table [ref=f1e306]:
+    - rowgroup [ref=f1e307]:
+      - row [ref=f1e308]:
+        - columnheader "Креатин у капсулах" [ref=f1e309]
+        - columnheader "Ціна" [ref=f1e310]
+        - columnheader "Креатину в банці" [ref=f1e311]
+        - columnheader "zł за 1 г" [ref=f1e312]
+        - columnheader "Днів по 5 г" [ref=f1e313]
+        - columnheader "Оцінка" [ref=f1e314]
+    - rowgroup [ref=f1e315]:
+      - row [ref=f1e316]:
+        - cell [ref=f1e317]:
+          - link "Olimp Creatine 1250, 400 капс." [ref=f1e318] [cursor=pointer]:
+            - /url: https://swiatsupli.pl/kreatyna-monohydrat-olimp-creatine-1250-mega-caps-400kaps/p1130
+          - text: ★
+        - cell "87,90 175,59" [ref=f1e319]
+        - cell "500 г (1250 мг × 400)" [ref=f1e320]
+        - cell "0,18" [ref=f1e321]
+        - cell "100" [ref=f1e322]
+        - cell "4,9 (200)" [ref=f1e323]
+      - row [ref=f1e324]:
+        - cell [ref=f1e325]:
+          - link "Olimp Creatine 1250, 120 капс." [ref=f1e326] [cursor=pointer]:
+            - /url: https://swiatsupli.pl/kreatyna-monohydrat-olimp-creatine-1250-mega-caps-120kaps/p4530
+        - cell "32,99 56,69" [ref=f1e327]
+        - cell "150 г" [ref=f1e328]
+        - cell "0,22" [ref=f1e329]
+        - cell "30" [ref=f1e330]
+        - cell "4,9 (57)" [ref=f1e331]
+      - row [ref=f1e332]:
+        - cell [ref=f1e333]:
+          - link "Promaker, 400 капс." [ref=f1e334] [cursor=pointer]:
+            - /url: https://swiatsupli.pl/monohydrat-kreatyny-promaker-creatine-monohydrate-400caps/p14126
+        - cell "69,99" [ref=f1e335]
+        - cell "400 г (1000 мг)" [ref=f1e336]
+        - cell "0,17" [ref=f1e337]
+        - cell "80" [ref=f1e338]
+        - cell "5,0 (3)" [ref=f1e339]
+      - row [ref=f1e340]:
+        - cell [ref=f1e341]:
+          - link "Świat Supli, 300 капс." [ref=f1e342] [cursor=pointer]:
+            - /url: https://swiatsupli.pl/kreatyna-swiat-supli-kreatyna-monohydrat-300kaps/p14305
+        - cell "49,99" [ref=f1e343]
+        - cell "300 г (1000 мг)" [ref=f1e344]
+        - cell "0,17" [ref=f1e345]
+        - cell "60" [ref=f1e346]
+        - cell "—" [ref=f1e347]
+      - row [ref=f1e348]:
+        - cell [ref=f1e349]:
+          - link "6PAK Creatine, 300 капс." [ref=f1e350] [cursor=pointer]:
+            - /url: https://swiatsupli.pl/monohydrat-kreatyny-6pak-nutrition-creatine-300caps/p13935
+        - cell "56,99" [ref=f1e351]
+        - cell "300 г (1000 мг)" [ref=f1e352]
+        - cell "0,19" [ref=f1e353]
+        - cell "60" [ref=f1e354]
+        - cell "—" [ref=f1e355]
+      - row [ref=f1e356]:
+        - cell [ref=f1e357]:
+          - link "Activlab Creatine Capsules, 300 капс." [ref=f1e358] [cursor=pointer]:
+            - /url: https://swiatsupli.pl/kreatyna-monohydrat-activlab-creatine-capsules-300kaps/p8364
+        - cell "65,99" [ref=f1e359]
+        - cell "300 г (1000 мг)" [ref=f1e360]
+        - cell "0,22" [ref=f1e361]
+        - cell "60" [ref=f1e362]
+        - cell "4,8 (4)" [ref=f1e363]
+      - row [ref=f1e364]:
+        - cell [ref=f1e365]:
+          - link "Scitec Crea Caps, 250 капс." [ref=f1e366] [cursor=pointer]:
+            - /url: https://swiatsupli.pl/kreatyna-monohydrat-scitec-nutrition-crea-caps-250kaps/p9070
+        - cell "49,99" [ref=f1e367]
+        - cell "162 г (650 мг)" [ref=f1e368]
+        - cell "0,31" [ref=f1e369]
+        - cell "32" [ref=f1e370]
+        - cell "5,0 (3)" [ref=f1e371]
+      - row [ref=f1e372]:
+        - cell [ref=f1e373]:
+          - link "Trec Creatine 200 Mesh, 120 капс." [ref=f1e374] [cursor=pointer]:
+            - /url: https://swiatsupli.pl/kreatyna-monohydrat-trec-nutrition-creatine-micronized-200-mesh-120kaps/p9106
+        - cell "32,99" [ref=f1e375]
+        - cell "95 г (790 мг)" [ref=f1e376]
+        - cell "0,35" [ref=f1e377]
+        - cell "19" [ref=f1e378]
+        - cell "4,7 (3)" [ref=f1e379]
+      - row [ref=f1e380]:
+        - cell [ref=f1e381]:
+          - link "Olimp Creatine 1250 Creapure, 180 капс." [ref=f1e382] [cursor=pointer]:
+            - /url: https://swiatsupli.pl/olimp-creatine-1250-creapure-180-caps/p15202
+        - cell "114,99" [ref=f1e383]
+        - cell "225 г" [ref=f1e384]
+        - cell "0,51" [ref=f1e385]
+        - cell "45" [ref=f1e386]
+        - cell "—" [ref=f1e387]
+  - paragraph [ref=f1e388]: "★ — мій вибір. Усе — моногідрат креатину; капсули з HCl, малатом чи «Kre-Alkalyn» не порівнюю: вони дорожчі й не доведено кращі. Термін придатності на сайті в жодного не вказано."
+  - heading "Колаген у стіках" [level=3] [ref=f1e389]
+  - list [ref=f1e390]:
+    - listitem [ref=f1e391]:
+      - generic [ref=f1e392]:
+        - link "Activlab FlexActiv, 30 стіків" [ref=f1e393] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/regeneracja-stawow-kolagen-vit-c-activlab-flexactiv-30sasz/p8222-13545
+        - generic [ref=f1e394]:
+          - text: —
+          - generic [ref=f1e395]:
+            - generic [aria-hidden] [ref=f1e396]:
+              - text: ★★★★★
+              - generic [ref=f1e397]: ★★★★★
+            - text: 4,9 (11)
+          - text: · 10 г гідролізату колагену + 100 мг вітаміну C у стіку
+      - generic [ref=f1e398]:
+        - generic [ref=f1e399]:
+          - text: 33,99 zł
+          - generic [ref=f1e400]: 42,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f1e401]': ⏳ не вказано
+        - button [ref=f1e402] [cursor=pointer]
+    - listitem [ref=f1e406]:
+      - generic [ref=f1e407]:
+        - link "MyVita Kolagen Flex+, 30 саше" [ref=f1e408] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/regeneracja-stawow-kompleks-myvita-kolagen-flex-30sasz/p12553
+        - generic [ref=f1e409]:
+          - text: —
+          - generic [ref=f1e410]:
+            - generic [aria-hidden] [ref=f1e411]:
+              - text: ★★★★★
+              - generic [ref=f1e412]: ★★★★★
+            - text: 5,0 (1)
+          - text: · колаген 5–10 г + хондроїтин і глюкозамін; дорожче
+      - generic [ref=f1e413]:
+        - generic [ref=f1e414]: 89,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f1e415]': ⏳ не вказано
+        - button [ref=f1e416] [cursor=pointer]
+  - heading "Батончики" [level=3] [ref=f1e420]
+  - list [ref=f1e421]:
+    - listitem [ref=f1e422]:
+      - generic [ref=f1e423]:
+        - link "BioTechUSA Zero Bar 50 г" [ref=f1e424] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/baton-proteinowy-wysokobialkowy-biotechusa-zero-bar-50g/p1588-822
+        - generic [ref=f1e425]:
+          - text: —
+          - generic [ref=f1e426]:
+            - generic [aria-hidden] [ref=f1e427]:
+              - text: ★★★★★
+              - generic [ref=f1e428]: ★★★★★
+            - text: 4,8 (20)
+          - text: · 23 г білка, майже без цукру; 8 смаків
+      - generic [ref=f1e429]:
+        - generic [ref=f1e430]: 7,49 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f1e431]': ⏳ не вказано
+        - button [ref=f1e432] [cursor=pointer]
+    - listitem [ref=f1e436]:
+      - generic [ref=f1e437]:
+        - link "Go On Protein Bar 33% 50 г" [ref=f1e438] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/baton-proteinowy-wysokobialkowy-go-on-nutrition-protein-bar-33-50g/p8163-9528
+        - generic [ref=f1e439]:
+          - text: —
+          - generic [ref=f1e440]:
+            - generic [aria-hidden] [ref=f1e441]:
+              - text: ★★★★★
+              - generic [ref=f1e442]: ★★★★★
+            - text: 5,0 (3)
+          - text: · 16,5 г білка, з арахісом; 3 смаки
+      - generic [ref=f1e443]:
+        - generic [ref=f1e444]: 4,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f1e445]': ⏳ не вказано
+        - button [ref=f1e446] [cursor=pointer]
+    - listitem [ref=f1e450]:
+      - generic [ref=f1e451]:
+        - link "Olimp Protein Xplode Bar 40 г (кокос)" [ref=f1e452] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/baton-proteinowy-olimp-protein-xplode-bar-40g/p10675-11625
+        - generic [ref=f1e453]:
+          - text: —
+          - generic [ref=f1e454]:
+            - generic [aria-hidden] [ref=f1e455]:
+              - text: ★★★★★
+              - generic [ref=f1e456]: ★★★★★
+            - text: 5,0 (1)
+          - text: · 15 г білка; кокос 3,99, ваніль 4,29
+      - generic [ref=f1e457]:
+        - generic [ref=f1e458]: 3,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f1e459]': ⏳ не вказано
+        - button [ref=f1e460] [cursor=pointer]
+    - listitem [ref=f1e464]:
+      - generic [ref=f1e465]:
+        - link "Hiro Lab Mass Kong FlapJack 80–90 г" [ref=f1e466] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/baton-weglowodanowy-hiro-lab-mass-kong-flapjack-80-90g/p9985-11372
+        - generic [ref=f1e467]: — без відгуків · вівсяний флепджек ≈ 360 ккал; для маси
+      - generic [ref=f1e468]:
+        - generic [ref=f1e469]: 6,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f1e470]': ⏳ не вказано
+        - button [ref=f1e471] [cursor=pointer]
+    - listitem [ref=f1e475]:
+      - generic [ref=f1e476]:
+        - link "Go On Energy 50 г" [ref=f1e477] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/baton-weglowodanowy-energetyczny-go-on-nutrition-baton-energy-50g-orzechowo-karmelowy/p8161
+        - generic [ref=f1e478]:
+          - text: —
+          - generic [ref=f1e479]:
+            - generic [aria-hidden] [ref=f1e480]:
+              - text: ★★★★★
+              - generic [ref=f1e481]: ★★★★★
+            - text: 5,0 (3)
+          - text: · арахіс + шоколад, 50 мг кофеїну; перед кардіо
+      - generic [ref=f1e482]:
+        - generic [ref=f1e483]:
+          - text: 2,78 zł
+          - generic [ref=f1e484]: 2,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f1e485]': ⏳ не вказано
+        - button [ref=f1e486] [cursor=pointer]
+    - listitem [ref=f1e490]:
+      - generic [ref=f1e491]:
+        - link "Nutrend FlapJack 100 г" [ref=f1e492] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/baton-weglowodanowy-owsiany-nutrend-flapjack-gluten-free-100g/p9504-11138
+        - generic [ref=f1e493]:
+          - text: —
+          - generic [ref=f1e494]:
+            - generic [aria-hidden] [ref=f1e495]:
+              - text: ★★★★★
+              - generic [ref=f1e496]: ★★★★★
+            - text: 5,0 (1)
+          - text: · вівсяний; шоколад-кокос до 04.12.2026
+      - generic [ref=f1e497]:
+        - generic [ref=f1e498]: 4,49 zł
+        - 'generic "Термін придатності на сайті: Czekolada Kokos — 04.12.2026; Czekolada Banan — не вказано" [ref=f1e499]': ⏳ 04.12.2026
+        - button [ref=f1e500] [cursor=pointer]
+    - listitem [ref=f1e504]:
+      - generic [ref=f1e505]:
+        - link "Dzik Crunchy 72 г" [ref=f1e506] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/baton-proteinowy-warszawski-koks-dzik-crunchy-72g/p11888-12632
+        - generic [ref=f1e507]:
+          - text: —
+          - generic [ref=f1e508]:
+            - generic [aria-hidden] [ref=f1e509]:
+              - text: ★★★★★
+              - generic [ref=f1e510]: ★★★★★
+            - text: 5,0 (3)
+          - text: · великий хрусткий; кокос до 15.12.2026
+      - generic [ref=f1e511]:
+        - generic [ref=f1e512]: 6,74 zł
+        - 'generic "Термін придатності на сайті: Kokos — 15.12.2026; інші смаки — не вказано" [ref=f1e513]': ⏳ 15.12.2026
+        - button [ref=f1e514] [cursor=pointer]
+  - heading "Шипучі таблетки й вітаміни" [level=3] [ref=f1e518]
+  - list [ref=f1e519]:
+    - listitem [ref=f1e520]:
+      - generic [ref=f1e521]:
+        - link "Trec Endurance Isotonic, 20 шип. табл." [ref=f1e522] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/weglowodany-izotonik-trec-nutrition-endurance-isotonic-sport-20tab-musujacych/p6288
+        - generic [ref=f1e523]:
+          - text: —
+          - generic [ref=f1e524]:
+            - generic [aria-hidden] [ref=f1e525]:
+              - text: ★★★★★
+              - generic [ref=f1e526]: ★★★★★
+            - text: 4,7 (3)
+          - text: "· електроліти у воду: натрій і калій по 300 мг"
+      - generic [ref=f1e527]:
+        - generic [ref=f1e528]: 12,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f1e529]': ⏳ не вказано
+        - button [ref=f1e530] [cursor=pointer]
+    - listitem [ref=f1e534]:
+      - generic [ref=f1e535]:
+        - link "Activlab Vita C 1000, 20 шип. табл." [ref=f1e536] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/witamina-c-activlab-vita-c-1000-20tab-musujacych/p8216-9597
+        - generic [ref=f1e537]:
+          - text: —
+          - generic [ref=f1e538]:
+            - generic [aria-hidden] [ref=f1e539]:
+              - text: ★★★★★
+              - generic [ref=f1e540]: ★★★★★
+            - text: 4,5 (2)
+          - text: · 1000 мг вітаміну C у воду
+      - generic [ref=f1e541]:
+        - generic [ref=f1e542]: 6,49 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f1e543]': ⏳ не вказано
+        - button [ref=f1e544] [cursor=pointer]
+    - listitem [ref=f1e548]:
+      - generic [ref=f1e549]:
+        - link "Świat Supli D3 + K2, 90 капс." [ref=f1e550] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/witaminy-i-mineraly-swiat-supli-d3-k2-90kaps/p13432
+        - generic [ref=f1e551]:
+          - text: —
+          - generic [ref=f1e552]:
+            - generic [aria-hidden] [ref=f1e553]:
+              - text: ★★★★★
+              - generic [ref=f1e554]: ★★★★★
+            - text: 5,0 (3)
+          - text: · 4000 IU D3 + K2; 1 капсула через день
+      - generic [ref=f1e555]:
+        - generic [ref=f1e556]: 22,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f1e557]': ⏳ не вказано
+        - button [ref=f1e558] [cursor=pointer]
+    - listitem [ref=f1e562]:
+      - generic [ref=f1e563]:
+        - link "Activlab Omega 3 Sport, 90 капс." [ref=f1e564] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/kwasy-tluszczowe-activlab-omega-3-sport-90kap/p13943
+        - generic [ref=f1e565]: — без відгуків · 550 мг EPA+DHA в капсулі
+      - generic [ref=f1e566]:
+        - generic [ref=f1e567]: 22,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f1e568]': ⏳ не вказано
+        - button [ref=f1e569] [cursor=pointer]
+    - listitem [ref=f1e573]:
+      - generic [ref=f1e574]:
+        - link "Activlab Magnesium Bisglycinate, 90 капс." [ref=f1e575] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/magnez-activlab-magnesium-bisglycinate-90kap/p14921
+        - generic [ref=f1e576]: — без відгуків · 375 мг магнію; на ніч
+      - generic [ref=f1e577]:
+        - generic [ref=f1e578]:
+          - text: 16,99 zł
+          - generic [ref=f1e579]: 25,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f1e580]': ⏳ не вказано
+        - button [ref=f1e581] [cursor=pointer]
+    - listitem [ref=f1e585]:
+      - generic [ref=f1e586]:
+        - link "Go On Peanut Butter Creamy 180 г" [ref=f1e587] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/zdrowa-zywnosc-maslo-orzechowe-go-on-nutrition-peanut-butter-creamy-180g/p9449
+        - generic [ref=f1e588]: — без відгуків · 100 % арахіс; маленька банка спробувати
+      - generic [ref=f1e589]:
+        - generic [ref=f1e590]: 6,29 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f1e591]': ⏳ не вказано
+        - button [ref=f1e592] [cursor=pointer]
+    - listitem [ref=f1e596]:
+      - generic [ref=f1e597]:
+        - link "Trec BCAA High Speed 250 г" [ref=f1e598] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/aminokwasy-trec-nutrition-bcaa-high-speed-250g/p11808-12514
+        - generic [ref=f1e599]: "— без відгуків · не в кошику: при достатньому білку користі мало"
+      - generic [ref=f1e600]:
+        - generic [ref=f1e601]:
+          - text: 28,99 zł
+          - generic [ref=f1e602]: 36,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f1e603]': ⏳ не вказано
+        - button [ref=f1e604] [cursor=pointer]
+  - heading "Мої поради для такого режиму" [level=2] [ref=f1e608]
+  - generic [ref=f1e609]:
+    - group [ref=f1e610]:
+      - 'generic "Їжа: щоб набрати масу при великому кардіо, треба їсти більше, ніж здається" [ref=f1e611] [cursor=pointer]'
+      - list [ref=f1e612]:
+        - listitem [ref=f1e613]: Ціль — +0,25–0,5 кг на тиждень. Зважуйся раз на тиждень; якщо вага стоїть 2 тижні — додай ~300 ккал на день.
+        - listitem [ref=f1e614]: "Білок: 1,6–2,2 г на кг ваги на день, 4–5 прийомів по 25–40 г. Протеїн лише добирає, основа — звичайна їжа."
+        - listitem [ref=f1e615]: "Вуглеводи: 4–6 г на кг у дні, коли є і зал, і кардіо."
+    - group [ref=f1e616]:
+      - generic "Коли що приймати" [ref=f1e617] [cursor=pointer]
+    - group [ref=f1e618]:
+      - generic "Тренування" [ref=f1e619] [cursor=pointer]
+    - group [ref=f1e620]:
+      - generic "Що добавки реально дають" [ref=f1e621] [cursor=pointer]
+  - contentinfo [ref=f1e622]: "Дані з публічних сторінок swiatsupli.pl станом на 29.11.2026: ціни, знижки (стару ціну закреслено), залишки за смаками, оцінки й тексти відгуків (для товарів із понад 60 відгуками — останні 60). Термін придатності перевірено для кожного смаку кожного товару: магазин показує його лише як «Krótki termin ważności»; де його немає — «не вказано». Ціна батончика й протеїну — базового смаку; деякі смаки дорожчі. Доставка безкоштовна від 249 zł. Не перевірено: чи діє ваучер разом зі знижками Black Friday. Нічого не додано в кошик, без входу в акаунт, нічого не куплено."

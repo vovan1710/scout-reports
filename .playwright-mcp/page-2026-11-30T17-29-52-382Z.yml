@@ -1,0 +1,297 @@
+- generic [active] [ref=e1]:
+  - link "Skocz do treści" [ref=e3] [cursor=pointer]:
+    - /url: /kluby-fitness/krakow-columbus/grafik-zajec#main
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - link "Sieć klubów fitness i siłowni Zdrofit" [ref=e6] [cursor=pointer]:
+        - /url: /
+      - link "Zmień klub" [ref=e8] [cursor=pointer]:
+        - /url: /kluby-fitness
+    - navigation [ref=e9]:
+      - list [ref=e10]:
+        - listitem [ref=e11]:
+          - link "O klubie" [ref=e12] [cursor=pointer]:
+            - /url: ./
+        - listitem [ref=e13]:
+          - link "Grafik zajęć" [ref=e14] [cursor=pointer]:
+            - /url: grafik-zajec
+        - listitem [ref=e15]:
+          - button "Oferta" [ref=e16] [cursor=pointer]
+          - text: otwiera nową kartę lub okno
+        - listitem [ref=e17]:
+          - link "Trenerzy" [ref=e18] [cursor=pointer]:
+            - /url: kadra
+        - listitem [ref=e19]:
+          - link "Aktualności" [ref=e20] [cursor=pointer]:
+            - /url: aktualnosci
+        - listitem [ref=e21]:
+          - link "FAQ" [ref=e22] [cursor=pointer]:
+            - /url: /faq
+        - listitem [ref=e23]:
+          - link "Kontakt" [ref=e24] [cursor=pointer]:
+            - /url: kontakt
+    - generic [ref=e25]:
+      - link "Wybierz karnet" [ref=e26] [cursor=pointer]:
+        - /url: karnety
+      - link "Zaloguj się" [ref=e27] [cursor=pointer]:
+        - /url: /kluby-fitness/krakow-columbus/grafik-zajec#logowanie
+  - main [ref=e28]:
+    - heading [level=1] [ref=e31]:
+      - text: Grafik zajęć fitness w klubie
+      - strong [ref=e32]: Zdrofit Kraków Columbus
+    - generic [ref=e33]:
+      - generic [ref=e34]:
+        - generic [ref=e35]:
+          - strong [ref=e36]: Listopad - Grudzień 2026
+          - link "Filtry" [ref=e37] [cursor=pointer]:
+            - /url: /kluby-fitness/krakow-columbus/grafik-zajec#filtry
+        - listbox [ref=e38]:
+          - option "Poniedziałek, 30 Listopada" [selected] [ref=e39] [cursor=pointer]:
+            - text: Pn
+            - strong [ref=e40]: "30"
+          - option "Wtorek, 1 Grudnia" [ref=e41] [cursor=pointer]:
+            - text: Wt
+            - strong [ref=e42]: "1"
+          - option "Środa, 2 Grudnia" [ref=e43] [cursor=pointer]:
+            - text: Śr
+            - strong [ref=e44]: "2"
+          - option "Czwartek, 3 Grudnia" [ref=e45] [cursor=pointer]:
+            - text: Cz
+            - strong [ref=e46]: "3"
+          - option "Piątek, 4 Grudnia" [ref=e47] [cursor=pointer]:
+            - text: Pt
+            - strong [ref=e48]: "4"
+          - option "Sobota, 5 Grudnia" [ref=e49] [cursor=pointer]:
+            - text: Sb
+            - strong [ref=e50]: "5"
+          - option "Niedziela, 6 Grudnia" [ref=e51] [cursor=pointer]:
+            - text: Nd
+            - strong [ref=e52]: "6"
+          - option "Poniedziałek, 7 Grudnia" [ref=e53] [cursor=pointer]:
+            - text: Pn
+            - strong [ref=e54]: "7"
+      - generic [ref=e55]:
+        - heading [level=4] [ref=e57]:
+          - button "zwiń/rozwiń" [expanded] [ref=e58] [cursor=pointer]
+          - text: Rano 1
+        - list [ref=e59]:
+          - listitem [ref=e60]:
+            - time [ref=e61]: 09:00
+            - link "Full Body Workout" [ref=e62] [cursor=pointer]:
+              - /url: /kluby-fitness/krakow-columbus/zajecia/full-body-workout#opis-zajec
+            - generic [ref=e63]:
+              - generic [ref=e64]: czas trwania 55 min
+              - generic [ref=e65]:
+                - img "średnia" [ref=e66]
+                - text: 2/4
+              - generic [ref=e67]: uczestnicy 20/30
+            - link "Magdalena Nowicka" [ref=e68] [cursor=pointer]:
+              - /url: /kadra/magdalena-nowicka#opis-osoby
+            - generic [ref=e69]: Termin rejestracji minął
+          - text: czas trwania uczestnicy czas trwania uczestnicy czas trwania uczestnicy czas trwania uczestnicy czas trwania uczestnicy czas trwania uczestnicy czas trwania uczestnicy czas trwania uczestnicy czas trwania uczestnicy czas trwania uczestnicy czas trwania uczestnicy
+      - generic [ref=e71]:
+        - heading [level=4] [ref=e73]:
+          - button "zwiń/rozwiń" [expanded] [ref=e74] [cursor=pointer]
+          - text: Po południu 6
+        - list [ref=e75]:
+          - listitem [ref=e76]:
+            - time [ref=e77]: 16:10
+            - link "Zdrowie Kobiety" [ref=e78] [cursor=pointer]:
+              - /url: /kluby-fitness/krakow-columbus/zajecia/zdrowie-kobiety#opis-zajec
+            - generic [ref=e79]:
+              - generic [ref=e80]: czas trwania 45 min
+              - generic [ref=e81]:
+                - img "średnia" [ref=e82]
+                - text: 2/4
+              - generic [ref=e83]: uczestnicy 11/15
+            - link "Agata Fatyga" [ref=e84] [cursor=pointer]:
+              - /url: /kadra/agata-fatyga-2#opis-osoby
+            - generic [ref=e85]: Termin rejestracji minął
+          - listitem [ref=e87]:
+            - time [ref=e88]: 17:00
+            - link "Joga" [ref=e89] [cursor=pointer]:
+              - /url: /kluby-fitness/krakow-columbus/zajecia/joga#opis-zajec
+            - generic [ref=e90]:
+              - generic [ref=e91]: czas trwania 55 min
+              - generic [ref=e92]:
+                - img "niska" [ref=e93]
+                - text: 1/4
+              - generic [ref=e94]: uczestnicy 21/30
+            - link "Jacek Zamojski" [ref=e95] [cursor=pointer]:
+              - /url: /kadra/jacek-zamojski#opis-osoby
+            - generic [ref=e96]: Termin rejestracji minął
+          - listitem [ref=e98]:
+            - time [ref=e99]: 18:00
+            - link "Shape" [ref=e100] [cursor=pointer]:
+              - /url: /kluby-fitness/krakow-columbus/zajecia/shape#opis-zajec
+            - generic [ref=e101]:
+              - generic [ref=e102]: czas trwania 55 min
+              - generic [ref=e103]:
+                - img "średnia" [ref=e104]
+                - text: 2/4
+              - generic [ref=e105]: uczestnicy 23/30
+            - generic [ref=e106]: Katarzyna Wójcik
+            - generic [ref=e107]: Termin rejestracji minął
+          - listitem [ref=e109]:
+            - time [ref=e110]: 18:30
+            - link "Booty & Legs MiniClass" [ref=e111] [cursor=pointer]:
+              - /url: /kluby-fitness/krakow-columbus/zajecia/booty-legs-miniclass#opis-zajec
+            - generic [ref=e112]:
+              - generic [ref=e113]: czas trwania 30 min
+              - generic [ref=e114]:
+                - img "średnia" [ref=e115]
+                - text: 2/4
+              - generic [ref=e116]: uczestnicy 5/5
+            - link "Tomasz Buczek" [ref=e117] [cursor=pointer]:
+              - /url: /kadra/tomasz-buczek#opis-osoby
+            - link "Zapisz się" [ref=e119] [cursor=pointer]:
+              - /url: /kluby-fitness/krakow-columbus/grafik-zajec/2597926#rezerwacja
+          - listitem [ref=e120]:
+            - time [ref=e121]: 19:00
+            - link "ABT" [ref=e122] [cursor=pointer]:
+              - /url: /kluby-fitness/krakow-columbus/zajecia/abt#opis-zajec
+            - generic [ref=e123]:
+              - generic [ref=e124]: czas trwania 85 min
+              - generic [ref=e125]:
+                - img "średnia" [ref=e126]
+                - text: 2/4
+              - generic [ref=e127]: uczestnicy 20/30
+            - generic [ref=e128]: Katarzyna Wójcik
+            - link "Zapisz się" [ref=e130] [cursor=pointer]:
+              - /url: /kluby-fitness/krakow-columbus/grafik-zajec/2597924#rezerwacja
+          - listitem [ref=e131]:
+            - time [ref=e132]: 20:30
+            - link "Zumba Gold®" [ref=e133] [cursor=pointer]:
+              - /url: /kluby-fitness/krakow-columbus/zajecia/zumba-gold#opis-zajec
+            - generic [ref=e134]:
+              - generic [ref=e135]: czas trwania 55 min
+              - generic [ref=e136]:
+                - img "niska" [ref=e137]
+                - text: 1/4
+              - generic [ref=e138]: uczestnicy 12/30
+            - link "Aleksandra Przeniosło" [ref=e139] [cursor=pointer]:
+              - /url: /kadra/aleksandra-przenioslo#opis-osoby
+            - link "Zapisz się" [ref=e141] [cursor=pointer]:
+              - /url: /kluby-fitness/krakow-columbus/grafik-zajec/2597925#rezerwacja
+          - text: czas trwania uczestnicy czas trwania uczestnicy czas trwania uczestnicy czas trwania uczestnicy czas trwania uczestnicy czas trwania uczestnicy czas trwania uczestnicy czas trwania uczestnicy czas trwania uczestnicy czas trwania uczestnicy czas trwania uczestnicy czas trwania uczestnicy czas trwania uczestnicy czas trwania uczestnicy czas trwania uczestnicy czas trwania uczestnicy czas trwania uczestnicy czas trwania uczestnicy czas trwania uczestnicy czas trwania uczestnicy czas trwania uczestnicy czas trwania uczestnicy czas trwania uczestnicy czas trwania uczestnicy czas trwania uczestnicy czas trwania uczestnicy czas trwania uczestnicy czas trwania uczestnicy czas trwania uczestnicy czas trwania uczestnicy czas trwania uczestnicy czas trwania uczestnicy
+  - alert [ref=e142]
+  - contentinfo [ref=e143]:
+    - list [ref=e144]:
+      - listitem [ref=e145]:
+        - link "Facebook" [ref=e146] [cursor=pointer]:
+          - /url: https://www.facebook.com/fitnessklubzdrofit/
+      - listitem [ref=e147]:
+        - link "Instagram" [ref=e148] [cursor=pointer]:
+          - /url: https://www.instagram.com/zdrofit/
+      - listitem [ref=e149]:
+        - link "TikTok" [ref=e150] [cursor=pointer]:
+          - /url: https://www.tiktok.com/@fitnessklubzdrofit
+    - navigation [ref=e151]:
+      - generic [ref=e152]:
+        - heading "Informacje" [level=3] [ref=e153]
+        - list [ref=e154]:
+          - listitem [ref=e155]:
+            - link "Sieć Zdrofit" [ref=e156] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=e157]:
+            - link "Pracaotwiera nową kartę lub okno" [ref=e158] [cursor=pointer]:
+              - /url: https://kariera.bsof.com.pl/
+          - listitem [ref=e159]:
+            - link "Aktualności" [ref=e160] [cursor=pointer]:
+              - /url: /aktualnosci
+          - listitem [ref=e161]:
+            - link "Blog" [ref=e162] [cursor=pointer]:
+              - /url: /blog
+          - listitem [ref=e163]:
+            - link "Zajęcia" [ref=e164] [cursor=pointer]:
+              - /url: /zajecia
+          - listitem [ref=e165]:
+            - link "O klubie" [ref=e166] [cursor=pointer]:
+              - /url: ./
+          - listitem [ref=e167]:
+            - link "Grafik zajęć" [ref=e168] [cursor=pointer]:
+              - /url: grafik-zajec
+          - listitem [ref=e169]:
+            - link "Zasady nagrywania i fotografowania w klubach Zdrofit" [ref=e170] [cursor=pointer]:
+              - /url: https://zdrofit.pl/media/23325/download/Zasady%20nagrywania%20i%20fotografowania%20w%20klubach%20Zdrofit.pdf?v=1
+      - generic [ref=e171]:
+        - heading "Usługi" [level=3] [ref=e172]
+        - list [ref=e173]:
+          - listitem [ref=e174]:
+            - link "Oferta dla firm" [ref=e175] [cursor=pointer]:
+              - /url: /pakiet-dla-firm
+          - listitem [ref=e176]:
+            - link "Karnety dla Ciebie" [ref=e177] [cursor=pointer]:
+              - /url: karnety
+          - listitem [ref=e178]:
+            - link "Reklama w klubachotwiera nową kartę lub okno" [ref=e179] [cursor=pointer]:
+              - /url: https://reklamawklubach.pl/
+          - listitem [ref=e180]:
+            - link "Znajdź klub" [ref=e181] [cursor=pointer]:
+              - /url: /kluby-fitness
+          - listitem [ref=e182]:
+            - link "Franczyza" [ref=e183] [cursor=pointer]:
+              - /url: https://zdrofit.pl/franczyza
+      - generic [ref=e184]:
+        - heading "Dokumenty" [level=3] [ref=e185]
+        - list [ref=e186]:
+          - listitem [ref=e187]:
+            - link "Pliki do pobrania" [ref=e188] [cursor=pointer]:
+              - /url: /pliki-do-pobrania
+          - listitem [ref=e189]:
+            - link "Pliki do pobrania - archiwum" [ref=e190] [cursor=pointer]:
+              - /url: "/pliki-do-pobrania-archiwum "
+      - generic [ref=e191]:
+        - heading "Pomoc" [level=3] [ref=e192]
+        - list [ref=e193]:
+          - listitem [ref=e194]:
+            - link "Kontakt" [ref=e195] [cursor=pointer]:
+              - /url: kontakt
+    - generic [ref=e196]:
+      - generic [ref=e197]:
+        - heading "Benefit Systems S.A." [level=3] [ref=e199]
+        - paragraph [ref=e200]: ul. Plac Europejski 2, 00-844 Warszawa
+        - paragraph [ref=e201]: "Sąd Rejonowy dla m.st. Warszawy w Warszawie, XIII Wydział Gospodarczy KRS, KRS: 0000370919, NIP: 8361676510, BDO: 000558784. Kapitał zakładowy 3.301.042 zł."
+      - generic [ref=e202]:
+        - paragraph [ref=e204]: Inspektor Ochrony Danych Katarzyna Zaklikocka
+        - link "iod@benefitsystems.pl" [ref=e205] [cursor=pointer]:
+          - /url: mailto:iod@benefitsystems.pl
+      - generic [ref=e206]:
+        - paragraph [ref=e208]: Pobierz naszą aplikację mobilną Zdrofit+
+        - list [ref=e209]:
+          - listitem [ref=e210]:
+            - link [ref=e211] [cursor=pointer]:
+              - /url: https://apps.apple.com/pl/app/zdrofit/id1593364930
+              - img "Pobierz z AppStore" [ref=e213]
+          - listitem [ref=e214]:
+            - link [ref=e215] [cursor=pointer]:
+              - /url: https://play.google.com/store/apps/details?id=com.pl.benefit_systems_mobile.prod&hl=pl&gl=US
+              - img "Pobierz z Google Play" [ref=e217]
+        - link "Regulamin aplikacji Zdrofit+" [ref=e219] [cursor=pointer]:
+          - /url: https://zdrofit.pl/media/25546/download/20261104_BSOF_Regulamin%20aplikacji%20Zdrofit%2B.pdf?v=1
+    - generic [ref=e220]:
+      - generic [ref=e221]:
+        - paragraph [ref=e222]:
+          - generic [ref=e223]: © Copyright 2026 Benefit Systems S.A.
+        - list [ref=e224]:
+          - listitem [ref=e225]:
+            - img "Nagroda „Konsumencki Lider Jakości 2026”" [ref=e227]
+          - listitem [ref=e228]:
+            - img "Nagroda „Super Marka 2026”" [ref=e230]
+      - list [ref=e232]:
+        - listitem [ref=e233]:
+          - link "Ustawienia cookies" [ref=e234] [cursor=pointer]:
+            - /url: javascript:Didomi.preferences.show()
+        - listitem [ref=e235]:
+          - link "Polityka prywatnościotwiera nową kartę lub okno" [ref=e236] [cursor=pointer]:
+            - /url: https://www.benefitsystems.pl/polityka-prywatnosci/
+        - listitem [ref=e237]:
+          - link "Polityka w sprawie plików cookies i innych podobnych technologiiotwiera nową kartę lub okno" [ref=e238] [cursor=pointer]:
+            - /url: https://www.benefitsystems.pl/polityka-cookies/
+        - listitem [ref=e239]:
+          - link "Standardy ochrony małoletnich" [ref=e240] [cursor=pointer]:
+            - /url: /media/10187/download/Standardy%20Ochrony%20Maloletnich%20Przed%20Krzywdzeniem%20BSOF%202024.pdf?v=1
+        - listitem [ref=e241]:
+          - link "Informacja o dostępnościotwiera nową kartę lub okno" [ref=e242] [cursor=pointer]:
+            - /url: https://www.benefitsystems.pl/informacja-o-dostepnosci
+  - generic [ref=e243]: abc

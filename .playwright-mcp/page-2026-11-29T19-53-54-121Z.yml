@@ -1,0 +1,922 @@
+- generic [ref=f11e2]:
+  - generic [ref=f11e3]:
+    - generic [ref=f11e4]: swiatsupli.pl · подарунковий ваучер 500 zł · маса + кардіо
+    - generic [ref=f11e5]:
+      - generic [ref=f11e6]: "Оновлено: 29.11.2026 · + альтернативний колаген 80–105 zł"
+      - button "Розгорнути всі" [ref=f11e7] [cursor=pointer]
+  - 'heading "Кошик на Świat Supli за 500 zł: маса + кардіо перед сезоном" [level=1] [ref=f11e10]'
+  - generic [ref=f11e11]: "Що змінилось: замість концентрату — ізолят BioTechUSA Iso Whey Zero 908 г у чорній банці; креатин у капсулах (порівняння й відгуки нижче); якісний колаген у саше — Aura Herbals Colladrop Forte (10 г морського колагену + вітамін C, порівняння нижче); другий протеїн ≈ 0,5 кг для дружини. Якісний колаген дорожчий у 4 рази, тож щоб вміститися в 500 zł, у «Моєму виборі» лишилось 2 батончики й вітамін C, а D3, електроліти, пасту й решту батончиків прибрав. Біля кожного товару — ⏳ термін придатності, як його показує магазин."
+  - generic [ref=f11e12]: "Умови: лише swiatsupli.pl; ваучер 500 zł до 17.10.2027; доставка безкоштовна від 249 zł. Ціни, знижки й залишки перевірені 29.11.2026 (зараз Black Friday — частина знижок може зникнути). Термін придатності: магазин показує дату лише для товарів із коротким терміном (по кожному смаку); у решти — «не вказано». У кошиках таких товарів немає. Нічого не додано в кошик, без входу в акаунт."
+  - heading "Три варіанти кошика (кожен ≤ 500 zł)" [level=2] [ref=f11e13]
+  - generic [ref=f11e14]:
+    - generic [ref=f11e15]:
+      - heading "💪 Маса + кардіо Мій вибір" [level=3] [ref=f11e16]:
+        - text: 💪 Маса + кардіо
+        - generic [ref=f11e17]: Мій вибір
+      - generic [ref=f11e18]:
+        - generic [ref=f11e19]: "Разом: 499,34 zł · лишається 0,66 zł"
+        - generic [ref=f11e20]: Доставка безкоштовна ✓ (від 249 zł)
+      - paragraph [ref=f11e21]: "Ізолят 908 г у чорній банці, креатин у капсулах на 100 днів, якісний колаген Colladrop Forte (10 г у саше), протеїн для дружини. Щоб вміститися в 500 zł, лишилось 2 батончики й шипучий вітамін C; D3 і електроліти прибрав. Батончиків: 2 протеїнових + 0 вуглеводних."
+      - button [expanded] [ref=f11e22] [cursor=pointer]
+      - list [ref=f11e26]:
+        - listitem [ref=f11e27]:
+          - generic [ref=f11e28]:
+            - link "BioTechUSA Iso Whey Zero 908 г" [ref=f11e29] [cursor=pointer]:
+              - /url: https://swiatsupli.pl/odzywka-bialkowa-izolat-biotechusa-iso-whey-zero-908g/p1498-644
+            - generic [ref=f11e30]: — ізолят у чорній банці, 21 г білка в порції 25 г
+          - generic [ref=f11e31]:
+            - generic [ref=f11e32]: 169,99
+            - generic [ref=f11e33]: 1 шт.
+            - 'generic "Термін придатності на сайті: не вказано" [ref=f11e34]': ⏳ не вказано
+        - listitem [ref=f11e35]:
+          - generic [ref=f11e36]:
+            - link "Olimp Creatine 1250 Mega Caps, 400 капс." [ref=f11e37] [cursor=pointer]:
+              - /url: https://swiatsupli.pl/kreatyna-monohydrat-olimp-creatine-1250-mega-caps-400kaps/p1130
+            - generic [ref=f11e38]: — моногідрат, 4 капс. = 5 г; на 100 днів; −50 %
+          - generic [ref=f11e39]:
+            - generic [ref=f11e40]: 87,90
+            - generic [ref=f11e41]: 1 шт.
+            - 'generic "Термін придатності на сайті: не вказано" [ref=f11e42]': ⏳ не вказано
+        - listitem [ref=f11e43]:
+          - generic [ref=f11e44]:
+            - link "Aura Herbals Colladrop Forte, 30 саше" [ref=f11e45] [cursor=pointer]:
+              - /url: https://swiatsupli.pl/wsparcie-wlosow-skory-paznokci-kompleks-aura-herbals-colladrop-forte-30sasz/p8518
+            - generic [ref=f11e46]: — 10 г морського колагену HM™ + вітамін C; без наповнювачів
+          - generic [ref=f11e47]:
+            - generic [ref=f11e48]: 139,99
+            - generic [ref=f11e49]: 1 шт.
+            - 'generic "Термін придатності на сайті: не вказано" [ref=f11e50]': ⏳ не вказано
+        - listitem [ref=f11e51]:
+          - generic [ref=f11e52]:
+            - link "Olimp Whey Protein Complex 600 г" [ref=f11e53] [cursor=pointer]:
+              - /url: https://swiatsupli.pl/odzywka-bialkowa-koncentrat-olimp-whey-protein-complex-600g/p5095-13326
+            - generic [ref=f11e54]: "— для дружини: 26 г білка в порції 35 г; 5 смаків"
+          - generic [ref=f11e55]:
+            - generic [ref=f11e56]: 79,99
+            - generic [ref=f11e57]: 1 шт.
+            - 'generic "Термін придатності на сайті: не вказано" [ref=f11e58]': ⏳ не вказано
+        - listitem [ref=f11e59]:
+          - generic [ref=f11e60]:
+            - link "BioTechUSA Zero Bar 50 г" [ref=f11e61] [cursor=pointer]:
+              - /url: https://swiatsupli.pl/baton-proteinowy-wysokobialkowy-biotechusa-zero-bar-50g/p1588-822
+            - generic [ref=f11e62]: — 23 г білка, майже без цукру; 8 смаків
+          - generic [ref=f11e63]:
+            - generic [ref=f11e64]: 14,98
+            - generic [ref=f11e65]: 2 × 7,49
+            - 'generic "Термін придатності на сайті: не вказано" [ref=f11e66]': ⏳ не вказано
+        - listitem [ref=f11e67]:
+          - generic [ref=f11e68]:
+            - link "Activlab Vita C 1000, 20 шип. табл." [ref=f11e69] [cursor=pointer]:
+              - /url: https://swiatsupli.pl/witamina-c-activlab-vita-c-1000-20tab-musujacych/p8216-9597
+            - generic [ref=f11e70]: — 1000 мг вітаміну C у воду
+          - generic [ref=f11e71]:
+            - generic [ref=f11e72]: 6,49
+            - generic [ref=f11e73]: 1 шт.
+            - 'generic "Термін придатності на сайті: не вказано" [ref=f11e74]': ⏳ не вказано
+    - generic [ref=f11e75]:
+      - heading "🍫 Колаген Verisol + батончики" [level=3] [ref=f11e76]
+      - generic [ref=f11e77]:
+        - generic [ref=f11e78]: "Разом: 499,76 zł · лишається 0,24 zł"
+        - generic [ref=f11e79]: Доставка безкоштовна ✓ (від 249 zł)
+      - paragraph [ref=f11e80]: "Той самий протеїн, креатин і протеїн для дружини; колаген — дешевший Colladrop Skin (5 г Verisol®), а різниця пішла на 11 батончиків. Батончиків: 11 протеїнових + 0 вуглеводних."
+      - button [ref=f11e81] [cursor=pointer]
+    - generic [ref=f11e85]:
+      - heading "⚡ Forte + електроліти" [level=3] [ref=f11e86]
+      - generic [ref=f11e87]:
+        - generic [ref=f11e88]: "Разом: 497,90 zł · лишається 2,10 zł"
+        - generic [ref=f11e89]: Доставка безкоштовна ✓ (від 249 zł)
+      - paragraph [ref=f11e90]: "Colladrop Forte, але креатин — 2 малі банки по 120 капсул (60 днів); зекономлене — на шипучі електроліти, вітамін C і 3 батончики. Батончиків: 3 протеїнових + 0 вуглеводних."
+      - button [ref=f11e91] [cursor=pointer]
+  - paragraph [ref=f11e95]: "Чому «Маса + кардіо»: головне з твого списку — у найкращій якості: ізолят, креатин на 100 днів і колаген з дозою 10 г без наповнювачів. Ціна за це — майже немає батончиків. Якщо батончики важливіші, бери «Колаген Verisol + батончики»: колаген там брендовий, але 5 г, зате 11 батончиків. D3 узимку все одно варто: Świat Supli D3+K2 коштує 22,99 zł, можна докупити окремо. Чи діє ваучер разом зі знижками — не перевірено."
+  - heading "Усі товари за групами" [level=2] [ref=f11e96]
+  - heading "Протеїн для тебе ≈ 1 кг (ізолят у чорній упаковці)" [level=3] [ref=f11e97]
+  - list [ref=f11e98]:
+    - listitem [ref=f11e99]:
+      - generic [ref=f11e100]:
+        - link "BioTechUSA Iso Whey Zero 908 г" [ref=f11e101] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/odzywka-bialkowa-izolat-biotechusa-iso-whey-zero-908g/p1498-644
+        - generic [ref=f11e102]:
+          - text: —
+          - generic [ref=f11e103]:
+            - generic [aria-hidden] [ref=f11e104]:
+              - text: ★★★★★
+              - generic [ref=f11e105]: ★★★★★
+            - text: 4,9 (119)
+          - text: · ізолят у чорній банці, 21 г білка в порції 25 г
+      - generic [ref=f11e106]:
+        - generic [ref=f11e107]:
+          - text: 169,99 zł
+          - generic [ref=f11e108]: 189,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f11e109]': ⏳ не вказано
+        - button [ref=f11e110] [cursor=pointer]
+    - listitem [ref=f11e114]:
+      - generic [ref=f11e115]:
+        - link "BioTechUSA Iso Whey Zero Black 908 г" [ref=f11e116] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/odzywka-bialkowa-izolat-biotechusa-iso-whey-zero-black-908g/p3833-5588
+        - generic [ref=f11e117]:
+          - text: —
+          - generic [ref=f11e118]:
+            - generic [aria-hidden] [ref=f11e119]:
+              - text: ★★★★★
+              - generic [ref=f11e120]: ★★★★★
+            - text: 4,9 (16)
+          - text: · чорна версія з 3 г креатину в порції; дорожча
+      - generic [ref=f11e121]:
+        - generic [ref=f11e122]:
+          - text: 189,99 zł
+          - generic [ref=f11e123]: 204,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f11e124]': ⏳ не вказано
+        - button [ref=f11e125] [cursor=pointer]
+    - listitem [ref=f11e129]:
+      - generic [ref=f11e130]:
+        - link "Trec Isolate 100, 700 г" [ref=f11e131] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/odzywka-bialkowa-izolat-trec-nutrition-isolate-100-700g/p8810-9924
+        - generic [ref=f11e132]:
+          - text: —
+          - generic [ref=f11e133]:
+            - generic [aria-hidden] [ref=f11e134]:
+              - text: ★★★★★
+              - generic [ref=f11e135]: ★★★★★
+            - text: 4,8 (15)
+          - text: · ізолят, біла банка; менша вага
+      - generic [ref=f11e136]:
+        - generic [ref=f11e137]:
+          - text: 139,99 zł
+          - generic [ref=f11e138]: 149,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f11e139]': ⏳ не вказано
+        - button [ref=f11e140] [cursor=pointer]
+    - listitem [ref=f11e144]:
+      - generic [ref=f11e145]:
+        - link "Olimp Pure Whey Isolate 95, 600 г" [ref=f11e146] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/odzywka-bialkowa-izolat-olimp-pure-whey-isolate-95-folia-zip-600g/p3855-5678
+        - generic [ref=f11e147]:
+          - text: —
+          - generic [ref=f11e148]:
+            - generic [aria-hidden] [ref=f11e149]:
+              - text: ★★★★★
+              - generic [ref=f11e150]: ★★★★★
+            - text: 4,9 (36)
+          - text: · ізолят, жовто-білий пакет; дорогий
+      - generic [ref=f11e151]:
+        - generic [ref=f11e152]: 175,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f11e153]': ⏳ не вказано
+        - button [ref=f11e154] [cursor=pointer]
+  - heading "Протеїн для дружини ≈ 0,5 кг" [level=3] [ref=f11e158]
+  - list [ref=f11e159]:
+    - listitem [ref=f11e160]:
+      - generic [ref=f11e161]:
+        - link "Olimp Whey Protein Complex 600 г" [ref=f11e162] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/odzywka-bialkowa-koncentrat-olimp-whey-protein-complex-600g/p5095-13326
+        - generic [ref=f11e163]:
+          - text: —
+          - generic [ref=f11e164]:
+            - generic [aria-hidden] [ref=f11e165]:
+              - text: ★★★★★
+              - generic [ref=f11e166]: ★★★★★
+            - text: 5,0 (52)
+          - text: "· для дружини: 26 г білка в порції 35 г; 5 смаків"
+      - generic [ref=f11e167]:
+        - generic [ref=f11e168]: 79,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f11e169]': ⏳ не вказано
+        - button [ref=f11e170] [cursor=pointer]
+    - listitem [ref=f11e174]:
+      - generic [ref=f11e175]:
+        - link "BioTechUSA Iso Whey Zero 454 г" [ref=f11e176] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/odzywka-bialkowa-izolat-biotechusa-iso-whey-zero-454g/p1499-661
+        - generic [ref=f11e177]:
+          - text: —
+          - generic [ref=f11e178]:
+            - generic [aria-hidden] [ref=f11e179]:
+              - text: ★★★★★
+              - generic [ref=f11e180]: ★★★★★
+            - text: 5,0 (144)
+          - text: "· для дружини: той самий ізолят, мала пачка"
+      - generic [ref=f11e181]:
+        - generic [ref=f11e182]:
+          - text: 89,99 zł
+          - generic [ref=f11e183]: 94,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f11e184]': ⏳ не вказано
+        - button [ref=f11e185] [cursor=pointer]
+    - listitem [ref=f11e189]:
+      - generic [ref=f11e190]:
+        - link "BioTechUSA 100% Pure Whey 400 г" [ref=f11e191] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/odzywka-bialkowa-biotechusa-100-pure-whey-400g/p14495-14205
+        - generic [ref=f11e192]:
+          - text: —
+          - generic [ref=f11e193]:
+            - generic [aria-hidden] [ref=f11e194]:
+              - text: ★★★★★
+              - generic [ref=f11e195]: ★★★★★
+            - text: 5,0 (3)
+          - text: "· для дружини: дешевше, більшість смаків +4,50–12,50"
+      - generic [ref=f11e196]:
+        - generic [ref=f11e197]: 53,49 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f11e198]': ⏳ не вказано
+        - button [ref=f11e199] [cursor=pointer]
+  - heading "Креатин у капсулах" [level=3] [ref=f11e203]
+  - list [ref=f11e204]:
+    - listitem [ref=f11e205]:
+      - generic [ref=f11e206]:
+        - link "Olimp Creatine 1250 Mega Caps, 400 капс." [ref=f11e207] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/kreatyna-monohydrat-olimp-creatine-1250-mega-caps-400kaps/p1130
+        - generic [ref=f11e208]:
+          - text: —
+          - generic [ref=f11e209]:
+            - generic [aria-hidden] [ref=f11e210]:
+              - text: ★★★★★
+              - generic [ref=f11e211]: ★★★★★
+            - text: 4,9 (200)
+          - text: · моногідрат, 4 капс. = 5 г; на 100 днів; −50 %
+      - generic [ref=f11e212]:
+        - generic [ref=f11e213]:
+          - text: 87,90 zł
+          - generic [ref=f11e214]: 175,59 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f11e215]': ⏳ не вказано
+        - button [ref=f11e216] [cursor=pointer]
+    - listitem [ref=f11e220]:
+      - generic [ref=f11e221]:
+        - link "Olimp Creatine 1250 Mega Caps, 120 капс." [ref=f11e222] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/kreatyna-monohydrat-olimp-creatine-1250-mega-caps-120kaps/p4530
+        - generic [ref=f11e223]:
+          - text: —
+          - generic [ref=f11e224]:
+            - generic [aria-hidden] [ref=f11e225]:
+              - text: ★★★★★
+              - generic [ref=f11e226]: ★★★★★
+            - text: 4,9 (57)
+          - text: "· те саме, мала банка: 30 днів по 5 г"
+      - generic [ref=f11e227]:
+        - generic [ref=f11e228]:
+          - text: 32,99 zł
+          - generic [ref=f11e229]: 56,69 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f11e230]': ⏳ не вказано
+        - button [ref=f11e231] [cursor=pointer]
+    - listitem [ref=f11e235]:
+      - generic [ref=f11e236]:
+        - link "Promaker Creatine Monohydrate, 400 капс." [ref=f11e237] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/monohydrat-kreatyny-promaker-creatine-monohydrate-400caps/p14126
+        - generic [ref=f11e238]:
+          - text: —
+          - generic [ref=f11e239]:
+            - generic [aria-hidden] [ref=f11e240]:
+              - text: ★★★★★
+              - generic [ref=f11e241]: ★★★★★
+            - text: 5,0 (3)
+          - text: · 1000 мг у капсулі, 5 капс. = 5 г; 80 днів
+      - generic [ref=f11e242]:
+        - generic [ref=f11e243]: 69,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f11e244]': ⏳ не вказано
+        - button [ref=f11e245] [cursor=pointer]
+  - table [ref=f11e250]:
+    - rowgroup [ref=f11e251]:
+      - row [ref=f11e252]:
+        - columnheader "Креатин у капсулах" [ref=f11e253]
+        - columnheader "Ціна" [ref=f11e254]
+        - columnheader "Креатину в банці" [ref=f11e255]
+        - columnheader "zł за 1 г" [ref=f11e256]
+        - columnheader "Днів по 5 г" [ref=f11e257]
+        - columnheader "Оцінка" [ref=f11e258]
+    - rowgroup [ref=f11e259]:
+      - row [ref=f11e260]:
+        - cell [ref=f11e261]:
+          - link "Olimp Creatine 1250, 400 капс." [ref=f11e262] [cursor=pointer]:
+            - /url: https://swiatsupli.pl/kreatyna-monohydrat-olimp-creatine-1250-mega-caps-400kaps/p1130
+          - text: ★
+        - cell "87,90 175,59" [ref=f11e263]
+        - cell "500 г (1250 мг × 400)" [ref=f11e264]
+        - cell "0,18" [ref=f11e265]
+        - cell "100" [ref=f11e266]
+        - cell "4,9 (200)" [ref=f11e267]
+      - row [ref=f11e268]:
+        - cell [ref=f11e269]:
+          - link "Olimp Creatine 1250, 120 капс." [ref=f11e270] [cursor=pointer]:
+            - /url: https://swiatsupli.pl/kreatyna-monohydrat-olimp-creatine-1250-mega-caps-120kaps/p4530
+        - cell "32,99 56,69" [ref=f11e271]
+        - cell "150 г" [ref=f11e272]
+        - cell "0,22" [ref=f11e273]
+        - cell "30" [ref=f11e274]
+        - cell "4,9 (57)" [ref=f11e275]
+      - row [ref=f11e276]:
+        - cell [ref=f11e277]:
+          - link "Promaker, 400 капс." [ref=f11e278] [cursor=pointer]:
+            - /url: https://swiatsupli.pl/monohydrat-kreatyny-promaker-creatine-monohydrate-400caps/p14126
+        - cell "69,99" [ref=f11e279]
+        - cell "400 г (1000 мг)" [ref=f11e280]
+        - cell "0,17" [ref=f11e281]
+        - cell "80" [ref=f11e282]
+        - cell "5,0 (3)" [ref=f11e283]
+      - row [ref=f11e284]:
+        - cell [ref=f11e285]:
+          - link "Świat Supli, 300 капс." [ref=f11e286] [cursor=pointer]:
+            - /url: https://swiatsupli.pl/kreatyna-swiat-supli-kreatyna-monohydrat-300kaps/p14305
+        - cell "49,99" [ref=f11e287]
+        - cell "300 г (1000 мг)" [ref=f11e288]
+        - cell "0,17" [ref=f11e289]
+        - cell "60" [ref=f11e290]
+        - cell "—" [ref=f11e291]
+      - row [ref=f11e292]:
+        - cell [ref=f11e293]:
+          - link "6PAK Creatine, 300 капс." [ref=f11e294] [cursor=pointer]:
+            - /url: https://swiatsupli.pl/monohydrat-kreatyny-6pak-nutrition-creatine-300caps/p13935
+        - cell "56,99" [ref=f11e295]
+        - cell "300 г (1000 мг)" [ref=f11e296]
+        - cell "0,19" [ref=f11e297]
+        - cell "60" [ref=f11e298]
+        - cell "—" [ref=f11e299]
+      - row [ref=f11e300]:
+        - cell [ref=f11e301]:
+          - link "Activlab Creatine Capsules, 300 капс." [ref=f11e302] [cursor=pointer]:
+            - /url: https://swiatsupli.pl/kreatyna-monohydrat-activlab-creatine-capsules-300kaps/p8364
+        - cell "65,99" [ref=f11e303]
+        - cell "300 г (1000 мг)" [ref=f11e304]
+        - cell "0,22" [ref=f11e305]
+        - cell "60" [ref=f11e306]
+        - cell "4,8 (4)" [ref=f11e307]
+      - row [ref=f11e308]:
+        - cell [ref=f11e309]:
+          - link "Scitec Crea Caps, 250 капс." [ref=f11e310] [cursor=pointer]:
+            - /url: https://swiatsupli.pl/kreatyna-monohydrat-scitec-nutrition-crea-caps-250kaps/p9070
+        - cell "49,99" [ref=f11e311]
+        - cell "162 г (650 мг)" [ref=f11e312]
+        - cell "0,31" [ref=f11e313]
+        - cell "32" [ref=f11e314]
+        - cell "5,0 (3)" [ref=f11e315]
+      - row [ref=f11e316]:
+        - cell [ref=f11e317]:
+          - link "Trec Creatine 200 Mesh, 120 капс." [ref=f11e318] [cursor=pointer]:
+            - /url: https://swiatsupli.pl/kreatyna-monohydrat-trec-nutrition-creatine-micronized-200-mesh-120kaps/p9106
+        - cell "32,99" [ref=f11e319]
+        - cell "95 г (790 мг)" [ref=f11e320]
+        - cell "0,35" [ref=f11e321]
+        - cell "19" [ref=f11e322]
+        - cell "4,7 (3)" [ref=f11e323]
+      - row [ref=f11e324]:
+        - cell [ref=f11e325]:
+          - link "Olimp Creatine 1250 Creapure, 180 капс." [ref=f11e326] [cursor=pointer]:
+            - /url: https://swiatsupli.pl/olimp-creatine-1250-creapure-180-caps/p15202
+        - cell "114,99" [ref=f11e327]
+        - cell "225 г" [ref=f11e328]
+        - cell "0,51" [ref=f11e329]
+        - cell "45" [ref=f11e330]
+        - cell "—" [ref=f11e331]
+  - paragraph [ref=f11e332]: "★ — мій вибір. Усе — моногідрат креатину; капсули з HCl, малатом чи «Kre-Alkalyn» не порівнюю: вони дорожчі й не доведено кращі. Термін придатності на сайті в жодного не вказано."
+  - heading "Колаген у стіках / саше" [level=3] [ref=f11e333]
+  - list [ref=f11e334]:
+    - listitem [ref=f11e335]:
+      - generic [ref=f11e336]:
+        - link "Aura Herbals Colladrop Forte, 30 саше" [ref=f11e337] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/wsparcie-wlosow-skory-paznokci-kompleks-aura-herbals-colladrop-forte-30sasz/p8518
+        - generic [ref=f11e338]:
+          - text: —
+          - generic [ref=f11e339]:
+            - generic [aria-hidden] [ref=f11e340]:
+              - text: ★★★★★
+              - generic [ref=f11e341]: ★★★★★
+            - text: 5,0 (1)
+          - text: · 10 г морського колагену HM™ + вітамін C; без наповнювачів
+      - generic [ref=f11e342]:
+        - generic [ref=f11e343]: 139,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f11e344]': ⏳ не вказано
+        - button [ref=f11e345] [cursor=pointer]
+    - listitem [ref=f11e349]:
+      - generic [ref=f11e350]:
+        - link "Aura Herbals Colladrop Skin, 30 саше" [ref=f11e351] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/wsparcie-wlosow-skory-paznokci-aura-herbals-colladrop-skin-kolagen-5000-mg-30-saszetek/p12963
+        - generic [ref=f11e352]: — без відгуків · 5 г Verisol® + вітамін C 400 мг; дешевше
+      - generic [ref=f11e353]:
+        - generic [ref=f11e354]: 99,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f11e355]': ⏳ не вказано
+        - button [ref=f11e356] [cursor=pointer]
+    - listitem [ref=f11e360]:
+      - generic [ref=f11e361]:
+        - link "Aura Herbals Colladrop HMG 10000, 30 саше" [ref=f11e362] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/wsparcie-wlosow-skory-paznokci-kompleks-aura-herbals-colladrop-hmg-10000mg-30sasz-mojito/p11539
+        - generic [ref=f11e363]:
+          - text: —
+          - generic [ref=f11e364]:
+            - generic [aria-hidden] [ref=f11e365]:
+              - text: ★★★★★
+              - generic [ref=f11e366]: ★★★★★
+            - text: 5,0 (1)
+          - text: · 10 г колагену (джерело не вказано) + C, Q10, селен
+      - generic [ref=f11e367]:
+        - generic [ref=f11e368]: 178,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f11e369]': ⏳ не вказано
+        - button [ref=f11e370] [cursor=pointer]
+    - listitem [ref=f11e374]:
+      - generic [ref=f11e375]:
+        - link "Aura Herbals Colladrop Sport, 30 саше" [ref=f11e376] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/regeneracja-stawow-aura-herbals-colladrop-sport-kolagen-morski-5000mg-30-saszetek/p12962
+        - generic [ref=f11e377]: — без відгуків · 5 г Verisol® + 3 г креатину; креатин уже є
+      - generic [ref=f11e378]:
+        - generic [ref=f11e379]: 137,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f11e380]': ⏳ не вказано
+        - button [ref=f11e381] [cursor=pointer]
+    - listitem [ref=f11e385]:
+      - generic [ref=f11e386]:
+        - link "Norsa Pharma Collagen Nucleo, 30 саше" [ref=f11e387] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/regeneracja-stawow-kompleks-norsa-pharma-collagen-nucleo-30sasz/p8179
+        - generic [ref=f11e388]:
+          - text: —
+          - generic [ref=f11e389]:
+            - generic [aria-hidden] [ref=f11e390]:
+              - text: ★★★★★
+              - generic [ref=f11e391]: ★★★★★
+            - text: 5,0 (1)
+          - text: · 5 г колагену (яловичий + тріска) + нуклеотиди
+      - generic [ref=f11e392]:
+        - generic [ref=f11e393]: 135,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f11e394]': ⏳ не вказано
+        - button [ref=f11e395] [cursor=pointer]
+    - listitem [ref=f11e399]:
+      - generic [ref=f11e400]:
+        - link "Pharmovit Kolagen Flex Formula «30 pack»" [ref=f11e401] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/regeneracja-stawow-kolagen-pharmovit-kolagen-flex-formula-30pack/p9245
+        - generic [ref=f11e402]:
+          - text: —
+          - generic [ref=f11e403]:
+            - generic [aria-hidden] [ref=f11e404]:
+              - text: ★★★★★
+              - generic [ref=f11e405]: ★★★★★
+            - text: 4,7 (3)
+          - text: · 5 г Fortibone® + глюкозамін; але це банка з мірною ложкою
+      - generic [ref=f11e406]:
+        - generic [ref=f11e407]:
+          - text: 64,99 zł
+          - generic [ref=f11e408]: 71,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f11e409]': ⏳ не вказано
+        - button [ref=f11e410] [cursor=pointer]
+    - listitem [ref=f11e414]:
+      - generic [ref=f11e415]:
+        - link "Activlab FlexActiv, 30 стіків" [ref=f11e416] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/regeneracja-stawow-kolagen-vit-c-activlab-flexactiv-30sasz/p8222-13545
+        - generic [ref=f11e417]:
+          - text: —
+          - generic [ref=f11e418]:
+            - generic [aria-hidden] [ref=f11e419]:
+              - text: ★★★★★
+              - generic [ref=f11e420]: ★★★★★
+            - text: 4,9 (11)
+          - text: · 10 г колагену без бренду й походження; дешево
+      - generic [ref=f11e421]:
+        - generic [ref=f11e422]:
+          - text: 33,99 zł
+          - generic [ref=f11e423]: 42,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f11e424]': ⏳ не вказано
+        - button [ref=f11e425] [cursor=pointer]
+  - table [ref=f11e430]:
+    - rowgroup [ref=f11e431]:
+      - row [ref=f11e432]:
+        - columnheader "Колаген у саше" [ref=f11e433]
+        - columnheader "Ціна / 30 днів" [ref=f11e434]
+        - columnheader "Колаген у саше" [ref=f11e435]
+        - columnheader "Бренд, джерело" [ref=f11e436]
+        - columnheader "Склад" [ref=f11e437]
+        - columnheader "Відгуки" [ref=f11e438]
+    - rowgroup [ref=f11e439]:
+      - row [ref=f11e440]:
+        - cell [ref=f11e441]:
+          - link "Colladrop Forte" [ref=f11e442] [cursor=pointer]:
+            - /url: https://swiatsupli.pl/wsparcie-wlosow-skory-paznokci-kompleks-aura-herbals-colladrop-forte-30sasz/p8518
+          - text: ★
+        - cell "139,99" [ref=f11e443]
+        - cell "10 г" [ref=f11e444]
+        - cell "Collagen HM™, морський, тип I+III" [ref=f11e445]
+        - 'cell "чистий: + вит. C, Q10, стевія" [ref=f11e446]'
+        - cell "5,0 (1)" [ref=f11e447]
+      - row [ref=f11e448]:
+        - cell [ref=f11e449]:
+          - link "Colladrop HMG 10000" [ref=f11e450] [cursor=pointer]:
+            - /url: https://swiatsupli.pl/wsparcie-wlosow-skory-paznokci-kompleks-aura-herbals-colladrop-hmg-10000mg-30sasz-mojito/p11539
+        - cell "178,99" [ref=f11e451]
+        - cell "10 г" [ref=f11e452]
+        - cell "джерело не вказано" [ref=f11e453]
+        - 'cell "чистий: + C, Q10, селен" [ref=f11e454]'
+        - cell "5,0 (1)" [ref=f11e455]
+      - row [ref=f11e456]:
+        - cell [ref=f11e457]:
+          - link "Colladrop Skin" [ref=f11e458] [cursor=pointer]:
+            - /url: https://swiatsupli.pl/wsparcie-wlosow-skory-paznokci-aura-herbals-colladrop-skin-kolagen-5000-mg-30-saszetek/p12963
+        - cell "99,99" [ref=f11e459]
+        - cell "5 г" [ref=f11e460]
+        - cell "Verisol®, яловичий" [ref=f11e461]
+        - cell "+ C 400 мг, гіалуронова к-та, Q10" [ref=f11e462]
+        - cell "—" [ref=f11e463]
+      - row [ref=f11e464]:
+        - cell [ref=f11e465]:
+          - link "Colladrop Sport" [ref=f11e466] [cursor=pointer]:
+            - /url: https://swiatsupli.pl/regeneracja-stawow-aura-herbals-colladrop-sport-kolagen-morski-5000mg-30-saszetek/p12962
+        - cell "137,99" [ref=f11e467]
+        - cell "5 г" [ref=f11e468]
+        - cell "Verisol®, морський" [ref=f11e469]
+        - cell "+ 3 г креатину (дублює)" [ref=f11e470]
+        - cell "—" [ref=f11e471]
+      - row [ref=f11e472]:
+        - cell [ref=f11e473]:
+          - link "Norsa Collagen Nucleo" [ref=f11e474] [cursor=pointer]:
+            - /url: https://swiatsupli.pl/regeneracja-stawow-kompleks-norsa-pharma-collagen-nucleo-30sasz/p8179
+        - cell "135,99" [ref=f11e475]
+        - cell "5 г" [ref=f11e476]
+        - 'cell "без бренду: яловичий + тріска" [ref=f11e477]'
+        - cell "+ нуклеотиди" [ref=f11e478]
+        - cell "5,0 (1)" [ref=f11e479]
+      - row [ref=f11e480]:
+        - cell [ref=f11e481]:
+          - link "MyVita Kolagen Flex+" [ref=f11e482] [cursor=pointer]:
+            - /url: https://swiatsupli.pl/regeneracja-stawow-kompleks-myvita-kolagen-flex-30sasz/p12553
+        - cell "89,99" [ref=f11e483]
+        - cell "5 г" [ref=f11e484]
+        - cell "Naticol®, рибний" [ref=f11e485]
+        - cell "+ хондроїтин, глюкозамін, C 100 мг, ксиліт; 1 шт. на складі" [ref=f11e486]
+        - cell "5,0 (1)" [ref=f11e487]
+      - row [ref=f11e488]:
+        - cell [ref=f11e489]:
+          - link "Activlab FlexActiv" [ref=f11e490] [cursor=pointer]:
+            - /url: https://swiatsupli.pl/regeneracja-stawow-kolagen-vit-c-activlab-flexactiv-30sasz/p8222-13545
+        - cell "33,99" [ref=f11e491]
+        - cell "10 г" [ref=f11e492]
+        - cell "не вказано" [ref=f11e493]
+        - cell "барвник кармін" [ref=f11e494]
+        - cell "4,9 (11)" [ref=f11e495]
+  - paragraph [ref=f11e496]: "★ — мій вибір. Pharmovit Kolagen Flex Formula (Fortibone®) не в таблиці: це банка з мірною ложкою, а не саше. Doctor’s Best з Naticol у стіках зараз недоступний. Термін придатності на сайті не вказано в жодного."
+  - heading "Батончики" [level=3] [ref=f11e497]
+  - list [ref=f11e498]:
+    - listitem [ref=f11e499]:
+      - generic [ref=f11e500]:
+        - link "BioTechUSA Zero Bar 50 г" [ref=f11e501] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/baton-proteinowy-wysokobialkowy-biotechusa-zero-bar-50g/p1588-822
+        - generic [ref=f11e502]:
+          - text: —
+          - generic [ref=f11e503]:
+            - generic [aria-hidden] [ref=f11e504]:
+              - text: ★★★★★
+              - generic [ref=f11e505]: ★★★★★
+            - text: 4,8 (20)
+          - text: · 23 г білка, майже без цукру; 8 смаків
+      - generic [ref=f11e506]:
+        - generic [ref=f11e507]: 7,49 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f11e508]': ⏳ не вказано
+        - button [ref=f11e509] [cursor=pointer]
+    - listitem [ref=f11e513]:
+      - generic [ref=f11e514]:
+        - link "Go On Protein Bar 33% 50 г" [ref=f11e515] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/baton-proteinowy-wysokobialkowy-go-on-nutrition-protein-bar-33-50g/p8163-9528
+        - generic [ref=f11e516]:
+          - text: —
+          - generic [ref=f11e517]:
+            - generic [aria-hidden] [ref=f11e518]:
+              - text: ★★★★★
+              - generic [ref=f11e519]: ★★★★★
+            - text: 5,0 (3)
+          - text: · 16,5 г білка, з арахісом; 3 смаки
+      - generic [ref=f11e520]:
+        - generic [ref=f11e521]: 4,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f11e522]': ⏳ не вказано
+        - button [ref=f11e523] [cursor=pointer]
+    - listitem [ref=f11e527]:
+      - generic [ref=f11e528]:
+        - link "Olimp Protein Xplode Bar 40 г (кокос)" [ref=f11e529] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/baton-proteinowy-olimp-protein-xplode-bar-40g/p10675-11625
+        - generic [ref=f11e530]:
+          - text: —
+          - generic [ref=f11e531]:
+            - generic [aria-hidden] [ref=f11e532]:
+              - text: ★★★★★
+              - generic [ref=f11e533]: ★★★★★
+            - text: 5,0 (1)
+          - text: · 15 г білка; кокос 3,99, ваніль 4,29
+      - generic [ref=f11e534]:
+        - generic [ref=f11e535]: 3,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f11e536]': ⏳ не вказано
+        - button [ref=f11e537] [cursor=pointer]
+    - listitem [ref=f11e541]:
+      - generic [ref=f11e542]:
+        - link "Hiro Lab Mass Kong FlapJack 80–90 г" [ref=f11e543] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/baton-weglowodanowy-hiro-lab-mass-kong-flapjack-80-90g/p9985-11372
+        - generic [ref=f11e544]: — без відгуків · вівсяний флепджек ≈ 360 ккал; для маси
+      - generic [ref=f11e545]:
+        - generic [ref=f11e546]: 6,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f11e547]': ⏳ не вказано
+        - button [ref=f11e548] [cursor=pointer]
+    - listitem [ref=f11e552]:
+      - generic [ref=f11e553]:
+        - link "Go On Energy 50 г" [ref=f11e554] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/baton-weglowodanowy-energetyczny-go-on-nutrition-baton-energy-50g-orzechowo-karmelowy/p8161
+        - generic [ref=f11e555]:
+          - text: —
+          - generic [ref=f11e556]:
+            - generic [aria-hidden] [ref=f11e557]:
+              - text: ★★★★★
+              - generic [ref=f11e558]: ★★★★★
+            - text: 5,0 (3)
+          - text: · арахіс + шоколад, 50 мг кофеїну; перед кардіо
+      - generic [ref=f11e559]:
+        - generic [ref=f11e560]:
+          - text: 2,78 zł
+          - generic [ref=f11e561]: 2,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f11e562]': ⏳ не вказано
+        - button [ref=f11e563] [cursor=pointer]
+    - listitem [ref=f11e567]:
+      - generic [ref=f11e568]:
+        - link "Nutrend FlapJack 100 г" [ref=f11e569] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/baton-weglowodanowy-owsiany-nutrend-flapjack-gluten-free-100g/p9504-11138
+        - generic [ref=f11e570]:
+          - text: —
+          - generic [ref=f11e571]:
+            - generic [aria-hidden] [ref=f11e572]:
+              - text: ★★★★★
+              - generic [ref=f11e573]: ★★★★★
+            - text: 5,0 (1)
+          - text: · вівсяний; шоколад-кокос до 04.12.2026
+      - generic [ref=f11e574]:
+        - generic [ref=f11e575]: 4,49 zł
+        - 'generic "Термін придатності на сайті: Czekolada Kokos — 04.12.2026; Czekolada Banan — не вказано" [ref=f11e576]': ⏳ 04.12.2026
+        - button [ref=f11e577] [cursor=pointer]
+    - listitem [ref=f11e581]:
+      - generic [ref=f11e582]:
+        - link "Dzik Crunchy 72 г" [ref=f11e583] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/baton-proteinowy-warszawski-koks-dzik-crunchy-72g/p11888-12632
+        - generic [ref=f11e584]:
+          - text: —
+          - generic [ref=f11e585]:
+            - generic [aria-hidden] [ref=f11e586]:
+              - text: ★★★★★
+              - generic [ref=f11e587]: ★★★★★
+            - text: 5,0 (3)
+          - text: · великий хрусткий; кокос до 15.12.2026
+      - generic [ref=f11e588]:
+        - generic [ref=f11e589]: 6,74 zł
+        - 'generic "Термін придатності на сайті: Kokos — 15.12.2026; інші смаки — не вказано" [ref=f11e590]': ⏳ 15.12.2026
+        - button [ref=f11e591] [cursor=pointer]
+  - heading "Шипучі таблетки й вітаміни" [level=3] [ref=f11e595]
+  - list [ref=f11e596]:
+    - listitem [ref=f11e597]:
+      - generic [ref=f11e598]:
+        - link "Trec Endurance Isotonic, 20 шип. табл." [ref=f11e599] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/weglowodany-izotonik-trec-nutrition-endurance-isotonic-sport-20tab-musujacych/p6288
+        - generic [ref=f11e600]:
+          - text: —
+          - generic [ref=f11e601]:
+            - generic [aria-hidden] [ref=f11e602]:
+              - text: ★★★★★
+              - generic [ref=f11e603]: ★★★★★
+            - text: 4,7 (3)
+          - text: "· електроліти у воду: натрій і калій по 300 мг"
+      - generic [ref=f11e604]:
+        - generic [ref=f11e605]: 12,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f11e606]': ⏳ не вказано
+        - button [ref=f11e607] [cursor=pointer]
+    - listitem [ref=f11e611]:
+      - generic [ref=f11e612]:
+        - link "Activlab Vita C 1000, 20 шип. табл." [ref=f11e613] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/witamina-c-activlab-vita-c-1000-20tab-musujacych/p8216-9597
+        - generic [ref=f11e614]:
+          - text: —
+          - generic [ref=f11e615]:
+            - generic [aria-hidden] [ref=f11e616]:
+              - text: ★★★★★
+              - generic [ref=f11e617]: ★★★★★
+            - text: 4,5 (2)
+          - text: · 1000 мг вітаміну C у воду
+      - generic [ref=f11e618]:
+        - generic [ref=f11e619]: 6,49 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f11e620]': ⏳ не вказано
+        - button [ref=f11e621] [cursor=pointer]
+    - listitem [ref=f11e625]:
+      - generic [ref=f11e626]:
+        - link "Świat Supli D3 + K2, 90 капс." [ref=f11e627] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/witaminy-i-mineraly-swiat-supli-d3-k2-90kaps/p13432
+        - generic [ref=f11e628]:
+          - text: —
+          - generic [ref=f11e629]:
+            - generic [aria-hidden] [ref=f11e630]:
+              - text: ★★★★★
+              - generic [ref=f11e631]: ★★★★★
+            - text: 5,0 (3)
+          - text: · 4000 IU D3 + K2; 1 капсула через день
+      - generic [ref=f11e632]:
+        - generic [ref=f11e633]: 22,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f11e634]': ⏳ не вказано
+        - button [ref=f11e635] [cursor=pointer]
+    - listitem [ref=f11e639]:
+      - generic [ref=f11e640]:
+        - link "Activlab Omega 3 Sport, 90 капс." [ref=f11e641] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/kwasy-tluszczowe-activlab-omega-3-sport-90kap/p13943
+        - generic [ref=f11e642]: — без відгуків · 550 мг EPA+DHA в капсулі
+      - generic [ref=f11e643]:
+        - generic [ref=f11e644]: 22,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f11e645]': ⏳ не вказано
+        - button [ref=f11e646] [cursor=pointer]
+    - listitem [ref=f11e650]:
+      - generic [ref=f11e651]:
+        - link "Activlab Magnesium Bisglycinate, 90 капс." [ref=f11e652] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/magnez-activlab-magnesium-bisglycinate-90kap/p14921
+        - generic [ref=f11e653]: — без відгуків · 375 мг магнію; на ніч
+      - generic [ref=f11e654]:
+        - generic [ref=f11e655]:
+          - text: 16,99 zł
+          - generic [ref=f11e656]: 25,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f11e657]': ⏳ не вказано
+        - button [ref=f11e658] [cursor=pointer]
+    - listitem [ref=f11e662]:
+      - generic [ref=f11e663]:
+        - link "Go On Peanut Butter Creamy 180 г" [ref=f11e664] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/zdrowa-zywnosc-maslo-orzechowe-go-on-nutrition-peanut-butter-creamy-180g/p9449
+        - generic [ref=f11e665]: — без відгуків · 100 % арахіс; маленька банка спробувати
+      - generic [ref=f11e666]:
+        - generic [ref=f11e667]: 6,29 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f11e668]': ⏳ не вказано
+        - button [ref=f11e669] [cursor=pointer]
+    - listitem [ref=f11e673]:
+      - generic [ref=f11e674]:
+        - link "Trec BCAA High Speed 250 г" [ref=f11e675] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/aminokwasy-trec-nutrition-bcaa-high-speed-250g/p11808-12514
+        - generic [ref=f11e676]: "— без відгуків · не в кошику: при достатньому білку користі мало"
+      - generic [ref=f11e677]:
+        - generic [ref=f11e678]:
+          - text: 28,99 zł
+          - generic [ref=f11e679]: 36,99 zł
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f11e680]': ⏳ не вказано
+        - button [ref=f11e681] [cursor=pointer]
+  - heading "Мої поради для такого режиму" [level=2] [ref=f11e685]
+  - generic [ref=f11e686]:
+    - group [ref=f11e687]:
+      - 'generic "Їжа: щоб набрати масу при великому кардіо, треба їсти більше, ніж здається" [ref=f11e688] [cursor=pointer]'
+      - list [ref=f11e689]:
+        - listitem [ref=f11e690]: Ціль — +0,25–0,5 кг на тиждень. Зважуйся раз на тиждень; якщо вага стоїть 2 тижні — додай ~300 ккал на день.
+        - listitem [ref=f11e691]: "Білок: 1,6–2,2 г на кг ваги на день, 4–5 прийомів по 25–40 г. Протеїн лише добирає, основа — звичайна їжа."
+        - listitem [ref=f11e692]: "Вуглеводи: 4–6 г на кг у дні, коли є і зал, і кардіо."
+    - group [ref=f11e693]:
+      - generic "Коли що приймати" [ref=f11e694] [cursor=pointer]
+    - group [ref=f11e695]:
+      - generic "Тренування" [ref=f11e696] [cursor=pointer]
+    - group [ref=f11e697]:
+      - generic "Що добавки реально дають" [ref=f11e698] [cursor=pointer]
+  - heading "Альтернативний колаген за 80–105 zł (окремо від кошиків)" [level=2] [ref=f11e699]
+  - paragraph [ref=f11e700]: "Щоб вибрати самому: усе продається на swiatsupli.pl, тож ваучер діє. Кошики й суми вище не змінюються. Усе — гідролізований колаген (пептиди). Термін придатності магазин не вказує в жодного. Відгуки — зі Świat Supli і Ceneo; також шукав на doz.pl, gemini.pl, leki.pl та в зарубіжних магазинах, але там відгуків про ці товари немає."
+  - list [ref=f11e701]:
+    - listitem [ref=f11e702]:
+      - generic [ref=f11e703]:
+        - link "Yango Kolagen Rybi Typu I i III, 300 г" [ref=f11e704] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/regeneracja-stawow-kolagen-yango-kolagen-rybi-typu-i-i-iii-300g/p8559
+        - generic [ref=f11e705]: Найкраща ціна/якість — порошок без смаку (не саше) · рибʼячий (тиляпія), тип I+III · 10 г × 30 порцій
+      - generic [ref=f11e706]:
+        - generic [ref=f11e707]: 102,99 zł
+        - generic [ref=f11e708]: 3,43 zł / 10 г
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f11e709]': ⏳ не вказано
+        - button [ref=f11e710] [cursor=pointer]
+    - listitem [ref=f11e714]:
+      - generic [ref=f11e715]:
+        - link "MyVita Kolagen Flex+, 30 саше" [ref=f11e716] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/regeneracja-stawow-kompleks-myvita-kolagen-flex-30sasz/p12553
+        - generic [ref=f11e717]: — саше з порошком · рибʼячий Naticol® · 5 г × 30 порцій
+      - generic [ref=f11e718]:
+        - generic [ref=f11e719]: 89,99 zł
+        - generic [ref=f11e720]: 6,00 zł / 10 г
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f11e721]': ⏳ не вказано
+        - button [ref=f11e722] [cursor=pointer]
+    - listitem [ref=f11e726]:
+      - generic [ref=f11e727]:
+        - link "Aura Herbals Colladrop Skin, 30 саше" [ref=f11e728] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/wsparcie-wlosow-skory-paznokci-aura-herbals-colladrop-skin-kolagen-5000-mg-30-saszetek/p12963
+        - generic [ref=f11e729]: — саше з порошком · яловичий Verisol® (GELITA), тип I+III · 5 г × 30 порцій
+      - generic [ref=f11e730]:
+        - generic [ref=f11e731]: 99,99 zł
+        - generic [ref=f11e732]: 6,67 zł / 10 г
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f11e733]': ⏳ не вказано
+        - button [ref=f11e734] [cursor=pointer]
+    - listitem [ref=f11e738]:
+      - generic [ref=f11e739]:
+        - link "Trec Collagen Marine, 300 г" [ref=f11e740] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/wsparcie-wlosow-skory-paznokci-trec-nutrition-collagen-marine-300g-jar/p13579-13512
+        - generic [ref=f11e741]: — порошок зі смаком (не саше) · рибʼячий, тип I · 5 г × 50 порцій
+      - generic [ref=f11e742]:
+        - generic [ref=f11e743]: 86,98 zł
+        - generic [ref=f11e744]: 3,48 zł / 10 г
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f11e745]': ⏳ не вказано
+        - button [ref=f11e746] [cursor=pointer]
+    - listitem [ref=f11e750]:
+      - generic [ref=f11e751]:
+        - link "Trec Collagen 4 Runners+, 350 г" [ref=f11e752] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/regeneracja-stawow-trec-nutrition-collagen-4-runners-jar-350g/p13316-13338
+        - generic [ref=f11e753]: — порошок зі смаком (не саше) · тип I, Solugel™; джерело не вказано · 8 г × 35 порцій
+      - generic [ref=f11e754]:
+        - generic [ref=f11e755]: 75,99 zł
+        - generic [ref=f11e756]: 2,71 zł / 10 г
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f11e757]': ⏳ не вказано
+        - button [ref=f11e758] [cursor=pointer]
+    - listitem [ref=f11e762]:
+      - generic [ref=f11e763]:
+        - link "Singularis Kolagen Procol Pro, 185 г" [ref=f11e764] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/regeneracja-stawow-kolagen-singularis-kolagen-procol-pro-powder-185g/p15080
+        - generic [ref=f11e765]: — порошок без смаку (не саше) · яловичий Procol® · 5 г × 37 порцій
+      - generic [ref=f11e766]:
+        - generic [ref=f11e767]: 79,99 zł
+        - generic [ref=f11e768]: 4,32 zł / 10 г
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f11e769]': ⏳ не вказано
+        - button [ref=f11e770] [cursor=pointer]
+    - listitem [ref=f11e774]:
+      - generic [ref=f11e775]:
+        - link "Singularis Kolagen Aquacol Pro, 185 г" [ref=f11e776] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/wsparcie-wlosow-skory-paznokci-singularis-kolagen-aquacol-pro-powder-185g/p14274-13990
+        - generic [ref=f11e777]: — порошок зі смаком (не саше) · рибʼячий Aquacol® · 5 г × 32 порцій
+      - generic [ref=f11e778]:
+        - generic [ref=f11e779]: 81,99 zł
+        - generic [ref=f11e780]: 5,12 zł / 10 г
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f11e781]': ⏳ не вказано
+        - button [ref=f11e782] [cursor=pointer]
+    - listitem [ref=f11e786]:
+      - generic [ref=f11e787]:
+        - link "Olimp Labs Collagen, 240 г" [ref=f11e788] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/wsparcie-wlosow-skory-paznokci-kolagen-olimp-labs-collagen-240g/p9483-12174
+        - generic [ref=f11e789]: — порошок зі смаком (не саше) · рибʼячий ECOllagen® · 5 г × 30 порцій
+      - generic [ref=f11e790]:
+        - generic [ref=f11e791]: 92,99 zł
+        - generic [ref=f11e792]: 6,20 zł / 10 г
+        - 'generic "Термін придатності на сайті: не вказано" [ref=f11e793]': ⏳ не вказано
+        - button [ref=f11e794] [cursor=pointer]
+  - table [ref=f11e799]:
+    - rowgroup [ref=f11e800]:
+      - row [ref=f11e801]:
+        - columnheader "Колаген" [ref=f11e802]
+        - columnheader "Ціна" [ref=f11e803]
+        - columnheader "Форма" [ref=f11e804]
+        - columnheader "Г у порції × порцій" [ref=f11e805]
+        - columnheader "zł / 10 г" [ref=f11e806]
+        - columnheader "Відгуки (Świat Supli · Ceneo)" [ref=f11e807]
+    - rowgroup [ref=f11e808]:
+      - row [ref=f11e809]:
+        - cell [ref=f11e810]:
+          - link "Yango Kolagen Rybi Typu I i III, 300 г" [ref=f11e811] [cursor=pointer]:
+            - /url: https://swiatsupli.pl/regeneracja-stawow-kolagen-yango-kolagen-rybi-typu-i-i-iii-300g/p8559
+          - text: ★
+        - cell "102,99" [ref=f11e812]
+        - cell "порошок без смаку" [ref=f11e813]
+        - cell "10 × 30" [ref=f11e814]
+        - cell "3,43" [ref=f11e815]
+        - cell "5,0 (7) · 4,6 (79)" [ref=f11e816]
+      - row [ref=f11e817]:
+        - cell [ref=f11e818]:
+          - link "MyVita Kolagen Flex+, 30 саше" [ref=f11e819] [cursor=pointer]:
+            - /url: https://swiatsupli.pl/regeneracja-stawow-kompleks-myvita-kolagen-flex-30sasz/p12553
+        - cell "89,99" [ref=f11e820]
+        - cell "саше з порошком" [ref=f11e821]
+        - cell "5 × 30" [ref=f11e822]
+        - cell "6,00" [ref=f11e823]
+        - cell "5,0 (1) · 4,8 (8)" [ref=f11e824]
+      - row [ref=f11e825]:
+        - cell [ref=f11e826]:
+          - link "Aura Herbals Colladrop Skin, 30 саше" [ref=f11e827] [cursor=pointer]:
+            - /url: https://swiatsupli.pl/wsparcie-wlosow-skory-paznokci-aura-herbals-colladrop-skin-kolagen-5000-mg-30-saszetek/p12963
+        - cell "99,99" [ref=f11e828]
+        - cell "саше з порошком" [ref=f11e829]
+        - cell "5 × 30" [ref=f11e830]
+        - cell "6,67" [ref=f11e831]
+        - cell "— · 5,0 (1)" [ref=f11e832]
+      - row [ref=f11e833]:
+        - cell [ref=f11e834]:
+          - link "Trec Collagen Marine, 300 г" [ref=f11e835] [cursor=pointer]:
+            - /url: https://swiatsupli.pl/wsparcie-wlosow-skory-paznokci-trec-nutrition-collagen-marine-300g-jar/p13579-13512
+        - cell "86,98" [ref=f11e836]
+        - cell "порошок зі смаком" [ref=f11e837]
+        - cell "5 × 50" [ref=f11e838]
+        - cell "3,48" [ref=f11e839]
+        - cell "5,0 (1) · —" [ref=f11e840]
+      - row [ref=f11e841]:
+        - cell [ref=f11e842]:
+          - link "Trec Collagen 4 Runners+, 350 г" [ref=f11e843] [cursor=pointer]:
+            - /url: https://swiatsupli.pl/regeneracja-stawow-trec-nutrition-collagen-4-runners-jar-350g/p13316-13338
+        - cell "75,99" [ref=f11e844]
+        - cell "порошок зі смаком" [ref=f11e845]
+        - cell "8 × 35" [ref=f11e846]
+        - cell "2,71" [ref=f11e847]
+        - cell "— · —" [ref=f11e848]
+      - row [ref=f11e849]:
+        - cell [ref=f11e850]:
+          - link "Singularis Kolagen Procol Pro, 185 г" [ref=f11e851] [cursor=pointer]:
+            - /url: https://swiatsupli.pl/regeneracja-stawow-kolagen-singularis-kolagen-procol-pro-powder-185g/p15080
+        - cell "79,99" [ref=f11e852]
+        - cell "порошок без смаку" [ref=f11e853]
+        - cell "5 × 37" [ref=f11e854]
+        - cell "4,32" [ref=f11e855]
+        - cell "— · 4,5 (1)*" [ref=f11e856]
+      - row [ref=f11e857]:
+        - cell [ref=f11e858]:
+          - link "Singularis Kolagen Aquacol Pro, 185 г" [ref=f11e859] [cursor=pointer]:
+            - /url: https://swiatsupli.pl/wsparcie-wlosow-skory-paznokci-singularis-kolagen-aquacol-pro-powder-185g/p14274-13990
+        - cell "81,99" [ref=f11e860]
+        - cell "порошок зі смаком" [ref=f11e861]
+        - cell "5 × 32" [ref=f11e862]
+        - cell "5,12" [ref=f11e863]
+        - cell "— · —" [ref=f11e864]
+      - row [ref=f11e865]:
+        - cell [ref=f11e866]:
+          - link "Olimp Labs Collagen, 240 г" [ref=f11e867] [cursor=pointer]:
+            - /url: https://swiatsupli.pl/wsparcie-wlosow-skory-paznokci-kolagen-olimp-labs-collagen-240g/p9483-12174
+        - cell "92,99" [ref=f11e868]
+        - cell "порошок зі смаком" [ref=f11e869]
+        - cell "5 × 30" [ref=f11e870]
+        - cell "6,20" [ref=f11e871]
+        - cell "4,5 (2) · —" [ref=f11e872]
+  - paragraph [ref=f11e873]: "★ — найкраща ціна/якість у цьому діапазоні: Yango Kolagen Rybi 300 г. Чистий рибʼячий колаген без добавок, 10 г у порції, 3,43 zł за 10 г і 79 відгуків на Ceneo (4,6★). Мінус — це порошок, а не саше. Якщо потрібні саме саше — MyVita Kolagen Flex+ (Naticol®, 4,8★ з 8 на Ceneo), але на складі лише 1 шт. * Оцінка полуничної версії Procol."
+  - contentinfo [ref=f11e874]: "Дані з публічних сторінок swiatsupli.pl станом на 29.11.2026: ціни, знижки (стару ціну закреслено), залишки за смаками, оцінки й тексти відгуків (для товарів із понад 60 відгуками — останні 60). Термін придатності перевірено для кожного смаку кожного товару: магазин показує його лише як «Krótki termin ważności»; де його немає — «не вказано». Ціна батончика й протеїну — базового смаку; деякі смаки дорожчі. Доставка безкоштовна від 249 zł. Не перевірено: чи діє ваучер разом зі знижками Black Friday. Нічого не додано в кошик, без входу в акаунт, нічого не куплено."

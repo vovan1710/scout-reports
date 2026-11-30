@@ -1,0 +1,486 @@
+- generic [ref=f1e2]:
+  - generic [ref=f1e3]:
+    - generic [ref=f1e4]: swiatsupli.pl · ваучер 500 zł · футбол, сила, витривалість
+    - generic [ref=f1e5]:
+      - generic [ref=f1e6]: "Оновлено: 30.11.2026 · один список, смаки, сертралін, відкритий глутамін"
+      - button "Розгорнути всі картки" [ref=f1e7] [cursor=pointer]
+  - 'heading "Один список на Świat Supli за 500 zł: повернутися в прайм" [level=1] [ref=f1e10]'
+  - generic [ref=f1e11]: "Мета: повернутися в прайм — краща концентрація й швидкість у футболі, витривалість, сила й трохи маси. Тут один список на ваучер 500 zł (діє до 17.10.2027) лише з swiatsupli.pl. Колаген прибрав. Протеїн для тебе — Iso Whey Zero 908 г, для Юлі — Iso Whey Zero 454 г, креатин — Olimp у капсулах (120 шт.). Те, що вже є вдома (креатин Trec Boogie і глутамін Olimp), не купуємо."
+  - generic [ref=f1e12]: Не медична порада. Ти приймаєш сертралін і вітамін D — перед новою добавкою, особливо для нервів і сну, узгодь її з лікарем. Що безпечно, а чого уникати — у розділі «Сертралін» нижче.
+  - generic [ref=f1e13]:
+    - generic [ref=f1e14]: "Разом: 499,17 zł"
+    - generic [ref=f1e15]: лишається 0,83 zł
+    - generic [ref=f1e16]: доставка безкоштовна ✓
+  - heading "Список покупок" [level=2] [ref=f1e17]
+  - paragraph [ref=f1e18]: Знімай галочку ☐, щоб прибрати товар, і обирай смак — сума внизу й ціна в картці оновлюються, посилання веде на обраний смак. ★ — рекомендований смак. ⏳ — скільки лишилося до кінця терміну придатності (≈ — оцінка, деталі в картці).
+  - heading "Протеїн" [level=3] [ref=f1e19]
+  - article [ref=f1e20]:
+    - generic [ref=f1e21]:
+      - generic "Фото BioTechUSA Iso Whey Zero 908 г — для тебе" [ref=f1e22]:
+        - figure "Iso Whey Zero 908 г (банка)" [ref=f1e23]:
+          - img "Iso Whey Zero 908 г (банка)" [ref=f1e24]
+      - button "Попереднє фото" [disabled]: ‹
+      - button "Наступне фото" [disabled]: ›
+      - generic [ref=f1e26]: 1 / 1
+    - generic [ref=f1e27]:
+      - generic [ref=f1e28]:
+        - checkbox "Враховувати в сумі" [checked] [ref=f1e30]
+        - heading "BioTechUSA Iso Whey Zero 908 г — для тебе" [level=2] [ref=f1e31]
+        - link "Відкрити на swiatsupli.pl" [ref=f1e32] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/odzywka-bialkowa-izolat-biotechusa-iso-whey-zero-908g/p1498-12971
+      - generic [ref=f1e35]:
+        - generic [ref=f1e36]: 184,99 zł
+        - generic [ref=f1e37]: 1 шт. · Ciemna Czekolada
+        - generic "В іншому магазині (monsterking.eu) партії до вересня 2028; твоя може відрізнятися." [ref=f1e38]: ⏳ ≈ 1 р. 9 міс.
+      - generic [ref=f1e39]: Świat Supli 4,9★ (119) · Ceneo 4,9★ (148) · BodyWorld 4,6★ (1125, усі смаки)
+      - group "Смак" [ref=f1e41]:
+        - button "★ Ciemna Czekolada · 184,99" [pressed] [ref=f1e42] [cursor=pointer]
+        - button "★ Caffe Latte · 184,99" [ref=f1e43] [cursor=pointer]
+        - button "★ Biała Czekolada · 179,99" [ref=f1e44] [cursor=pointer]
+        - button "Truskawka · 169,99" [ref=f1e45] [cursor=pointer]
+        - button "Wanilia · 169,99" [ref=f1e46] [cursor=pointer]
+      - paragraph [ref=f1e47]: "найвища оцінка смаку: 4,8 на BodyWorld; «як справжній шоколад, не штучне какао» · на складі 9 шт."
+      - paragraph [ref=f1e48]: "Ізолят: 21 г білка на порцію 25 г, майже без лактози й цукру — легко пити щодня після тренування. Банки вистачить на ~36 порцій."
+    - button [ref=f1e49] [cursor=pointer]
+  - article [ref=f1e53]:
+    - generic [ref=f1e54]:
+      - generic "Фото BioTechUSA Iso Whey Zero 454 г — для Юлі" [ref=f1e55]:
+        - figure "Biała Czekolada" [ref=f1e56]:
+          - img "Biała Czekolada" [ref=f1e57]
+        - figure "Ciemna Czekolada" [ref=f1e59]:
+          - img "Ciemna Czekolada" [ref=f1e60]
+        - figure "Caffe Latte" [ref=f1e62]:
+          - img "Caffe Latte" [ref=f1e63]
+        - figure "Truskawka" [ref=f1e65]:
+          - img "Truskawka" [ref=f1e66]
+        - figure "Wanilia" [ref=f1e68]:
+          - img "Wanilia" [ref=f1e69]
+      - button "Попереднє фото" [disabled]: ‹
+      - button "Наступне фото" [ref=f1e71] [cursor=pointer]: ›
+      - generic [ref=f1e72]: 1 / 5
+    - generic [ref=f1e73]:
+      - generic [ref=f1e74]:
+        - checkbox "Враховувати в сумі" [checked] [ref=f1e76]
+        - heading "BioTechUSA Iso Whey Zero 454 г — для Юлі" [level=2] [ref=f1e77]
+        - link "Відкрити на swiatsupli.pl" [ref=f1e78] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/odzywka-bialkowa-izolat-biotechusa-iso-whey-zero-454g/p1499-4673
+      - generic [ref=f1e81]:
+        - generic [ref=f1e82]: 89,99 zł
+        - generic [ref=f1e83]: 1 шт. · Biała Czekolada
+        - generic "В іншому магазині (monsterking.eu) партії 454 г — до 30.08–25.09.2028." [ref=f1e84]: ⏳ ≈ 1 р. 9 міс.
+      - generic [ref=f1e85]: Świat Supli 5,0★ (144) · Ceneo 5,0★ (11) і 5,0★ (4) · BodyWorld 4,6★ (1125, усі смаки)
+      - group "Смак" [ref=f1e87]:
+        - button "★ Biała Czekolada · 89,99" [pressed] [ref=f1e88] [cursor=pointer]
+        - button "★ Ciemna Czekolada · 99,99" [ref=f1e89] [cursor=pointer]
+        - button "★ Caffe Latte · 99,99" [ref=f1e90] [cursor=pointer]
+        - button "Truskawka · 89,99" [ref=f1e91] [cursor=pointer]
+        - button "Wanilia · 89,99" [ref=f1e92] [cursor=pointer]
+      - paragraph [ref=f1e93]: у 454 г без доплати; 4,4; «найсмачніший з 4 спробуваних» (Ceneo) · на складі 71 шт.
+      - paragraph [ref=f1e94]: "Той самий ізолят, мала пачка (~18 порцій по 25 г): легко добрати 20 г білка до сніданку чи перекусу."
+    - button [ref=f1e95] [cursor=pointer]
+  - heading "Креатин" [level=3] [ref=f1e99]
+  - article [ref=f1e100]:
+    - generic [ref=f1e101]:
+      - generic "Фото Olimp Creatine 1250 Mega Caps, 120 капс." [ref=f1e102]:
+        - figure "Olimp Creatine 1250, 120 капс." [ref=f1e103]:
+          - img "Olimp Creatine 1250, 120 капс." [ref=f1e104]
+      - button "Попереднє фото" [disabled]: ‹
+      - button "Наступне фото" [disabled]: ›
+      - generic [ref=f1e106]: 1 / 1
+    - generic [ref=f1e107]:
+      - generic [ref=f1e108]:
+        - checkbox "Враховувати в сумі" [checked] [ref=f1e110]
+        - heading "Olimp Creatine 1250 Mega Caps, 120 капс." [level=2] [ref=f1e111]
+        - link "Відкрити на swiatsupli.pl" [ref=f1e112] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/kreatyna-monohydrat-olimp-creatine-1250-mega-caps-120kaps/p4530
+      - generic [ref=f1e115]:
+        - generic [ref=f1e116]: 32,99 zł
+        - generic [ref=f1e117]: 1 шт.
+        - generic "В інших магазинах партії до 01–02.2030." [ref=f1e118]: ⏳ ≈ 3 роки
+      - generic [ref=f1e119]: Świat Supli 4,9★ (57) · Ceneo 4,9★ (422)
+      - paragraph [ref=f1e121]: Найкраще доведена добавка для спринтів, сили й маси; є невеликий плюс для памʼяті. Капсули — той самий моногідрат, що й порошок.
+    - button [ref=f1e122] [cursor=pointer]
+  - heading "Нервова система й сон" [level=3] [ref=f1e126]
+  - article [ref=f1e127]:
+    - generic [ref=f1e128]:
+      - generic "Фото Activlab Magnesium Bisglycinate, 90 капс." [ref=f1e129]:
+        - figure "Magnesium Bisglycinate" [ref=f1e130]:
+          - img "Magnesium Bisglycinate" [ref=f1e131]
+      - button "Попереднє фото" [disabled]: ‹
+      - button "Наступне фото" [disabled]: ›
+      - generic [ref=f1e133]: 1 / 1
+    - generic [ref=f1e134]:
+      - generic [ref=f1e135]:
+        - checkbox "Враховувати в сумі" [checked] [ref=f1e137]
+        - heading "Activlab Magnesium Bisglycinate, 90 капс." [level=2] [ref=f1e138]
+        - link "Відкрити на swiatsupli.pl" [ref=f1e139] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/magnez-activlab-magnesium-bisglycinate-90kap/p14921
+      - generic [ref=f1e142]:
+        - generic [ref=f1e143]: 16,99 zł
+        - generic [ref=f1e144]: 1 шт.
+        - generic "Дати немає; типовий термін для мінералів." [ref=f1e145]: ⏳ ≈ до 2 р.
+      - generic [ref=f1e146]: "Świat Supli: відгуків немає"
+      - paragraph [ref=f1e148]: Магній втрачається з потом; може трохи допомогти заснути й знизити напругу, особливо якщо його бракує. Докази слабкі–помірні. З сертраліном взаємодії немає.
+    - button [ref=f1e149] [cursor=pointer]
+  - article [ref=f1e153]:
+    - generic [ref=f1e154]:
+      - generic "Фото Aliness L-Theanine 200 мг, 100 капс." [ref=f1e155]:
+        - figure "Aliness L-Theanine 200 мг" [ref=f1e156]:
+          - img "Aliness L-Theanine 200 мг" [ref=f1e157]
+      - button "Попереднє фото" [disabled]: ‹
+      - button "Наступне фото" [disabled]: ›
+      - generic [ref=f1e159]: 1 / 1
+    - generic [ref=f1e160]:
+      - generic [ref=f1e161]:
+        - checkbox "Враховувати в сумі" [checked] [ref=f1e163]
+        - heading "Aliness L-Theanine 200 мг, 100 капс." [level=2] [ref=f1e164]
+        - link "Відкрити на swiatsupli.pl" [ref=f1e165] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/aliness-l-theanine-200-mg-100-kaps/p7967
+        - generic [ref=f1e168]: опція
+      - generic [ref=f1e169]:
+        - generic [ref=f1e170]: 39,90 zł
+        - generic [ref=f1e171]: 1 шт.
+        - generic "Дати немає; типовий термін для капсул." [ref=f1e172]: ⏳ ≈ до 2 р.
+      - generic [ref=f1e173]: Świat Supli 4,8★ (8)
+      - paragraph [ref=f1e175]: "Амінокислота із зеленого чаю: невеликий доказаний ефект на стрес і якість сну (200–400 мг). Не присипляє вдень. Опція — можна зняти галочку."
+    - button [ref=f1e176] [cursor=pointer]
+  - heading "Тренування" [level=3] [ref=f1e180]
+  - article [ref=f1e181]:
+    - generic [ref=f1e182]:
+      - generic "Фото Trec Endurance Isotonic, 20 шипучих табл." [ref=f1e183]:
+        - figure "Trec Endurance Isotonic" [ref=f1e184]:
+          - img "Trec Endurance Isotonic" [ref=f1e185]
+      - button "Попереднє фото" [disabled]: ‹
+      - button "Наступне фото" [disabled]: ›
+      - generic [ref=f1e187]: 1 / 1
+    - generic [ref=f1e188]:
+      - generic [ref=f1e189]:
+        - checkbox "Враховувати в сумі" [checked] [ref=f1e191]
+        - heading "Trec Endurance Isotonic, 20 шипучих табл." [level=2] [ref=f1e192]
+        - link "Відкрити на swiatsupli.pl" [ref=f1e193] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/weglowodany-izotonik-trec-nutrition-endurance-isotonic-sport-20tab-musujacych/p6288
+      - generic [ref=f1e196]:
+        - generic [ref=f1e197]: 12,99 zł
+        - generic [ref=f1e198]: 1 шт.
+        - generic "Дати немає; типовий термін для шипучих таблеток." [ref=f1e199]: ⏳ ≈ до 2 р.
+      - generic [ref=f1e200]: Świat Supli 4,7★ (3) · Ceneo 4,6★ (4)
+      - paragraph [ref=f1e202]: "Натрій і калій по 300 мг у таблетці. Важливо саме тобі: сертралін посилює пітливість і зрідка знижує натрій, тож у довгих чи спекотних тренуваннях краще пити електроліти, а не лише воду."
+    - button [ref=f1e203] [cursor=pointer]
+  - article [ref=f1e207]:
+    - generic [ref=f1e208]:
+      - generic "Фото Activlab Vita C 1000, 20 шипучих табл." [ref=f1e209]:
+        - figure "Vita C 1000" [ref=f1e210]:
+          - img "Vita C 1000" [ref=f1e211]
+      - button "Попереднє фото" [disabled]: ‹
+      - button "Наступне фото" [disabled]: ›
+      - generic [ref=f1e213]: 1 / 1
+    - generic [ref=f1e214]:
+      - generic [ref=f1e215]:
+        - checkbox "Враховувати в сумі" [checked] [ref=f1e217]
+        - heading "Activlab Vita C 1000, 20 шипучих табл." [level=2] [ref=f1e218]
+        - link "Відкрити на swiatsupli.pl" [ref=f1e219] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/witamina-c-activlab-vita-c-1000-20tab-musujacych/p8216-9597
+      - generic [ref=f1e222]:
+        - generic [ref=f1e223]: 6,49 zł
+        - generic [ref=f1e224]: 1 шт. · Cytryna
+        - generic "Дати немає; типовий термін для шипучих таблеток." [ref=f1e225]: ⏳ ≈ до 2 р.
+      - generic [ref=f1e226]: Świat Supli 4,5★ (2) · Ceneo 4,8★ (81, лимон) і 4,8★ (69, апельсин)
+      - group "Смак" [ref=f1e228]:
+        - button "★ Cytryna · 6,49" [pressed] [ref=f1e229] [cursor=pointer]
+        - button "Pomarańcza · 6,49" [ref=f1e230] [cursor=pointer]
+      - paragraph [ref=f1e231]: Ceneo 4,8★ (81) · на складі 66 шт.
+      - paragraph [ref=f1e232]: При важких навантаженнях 0,25–1 г вітаміну C на день трохи знижує ризик застуди — корисно взимку з немовлям удома.
+    - button [ref=f1e233] [cursor=pointer]
+  - heading "Батончики" [level=3] [ref=f1e237]
+  - article [ref=f1e238]:
+    - generic [ref=f1e239]:
+      - generic "Фото BioTechUSA Zero Bar 50 г" [ref=f1e240]:
+        - figure "Zero Bar" [ref=f1e241]:
+          - img "Zero Bar" [ref=f1e242]
+      - button "Попереднє фото" [disabled]: ‹
+      - button "Наступне фото" [disabled]: ›
+      - generic [ref=f1e244]: 1 / 1
+    - generic [ref=f1e245]:
+      - generic [ref=f1e246]:
+        - checkbox "Враховувати в сумі" [checked] [ref=f1e248]
+        - heading "BioTechUSA Zero Bar 50 г" [level=2] [ref=f1e249]
+        - link "Відкрити на swiatsupli.pl" [ref=f1e250] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/baton-proteinowy-wysokobialkowy-biotechusa-zero-bar-50g/p1588-6302
+      - generic [ref=f1e253]:
+        - generic [ref=f1e254]: 63,92 zł
+        - generic [ref=f1e255]: 8 × 7,99 · Szarlotka
+        - generic "Дати немає; типовий термін для протеїнових батончиків 9–12 міс. від виробництва." [ref=f1e256]: ⏳ ≈ до 1 р.
+      - generic [ref=f1e257]: Świat Supli 4,8★ (20) · Ceneo 4,6★ (95) · BodyWorld 4,6★ (561)
+      - group "Смак" [ref=f1e259]:
+        - button "★ Szarlotka · 7,99" [pressed] [ref=f1e260] [cursor=pointer]
+        - button "★ Czekolada Marcepan · 7,49" [ref=f1e261] [cursor=pointer]
+        - button "★ Czekolada Orzech · 7,49" [ref=f1e262] [cursor=pointer]
+        - button "Czekolada Kokos · 7,49" [ref=f1e263] [cursor=pointer]
+      - paragraph [ref=f1e264]: найвища оцінка 4,8 (BodyWorld); «можу їсти весь день» · на складі 25 шт.
+      - paragraph [ref=f1e265]: 23 г білка, майже без цукру — перекус між парами чи після тренування, коли немає шейкера.
+    - button [ref=f1e266] [cursor=pointer]
+  - article [ref=f1e270]:
+    - generic [ref=f1e271]:
+      - generic "Фото Go On Protein Bar 33% 50 г" [ref=f1e272]:
+        - figure "Słony Karmel" [ref=f1e273]:
+          - img "Słony Karmel" [ref=f1e274]
+        - figure "Czekolada" [ref=f1e276]:
+          - img "Czekolada" [ref=f1e277]
+        - figure "Panna Cotta Truskawka" [ref=f1e279]:
+          - img "Panna Cotta Truskawka" [ref=f1e280]
+      - button "Попереднє фото" [disabled]: ‹
+      - button "Наступне фото" [ref=f1e282] [cursor=pointer]: ›
+      - generic [ref=f1e283]: 1 / 3
+    - generic [ref=f1e284]:
+      - generic [ref=f1e285]:
+        - checkbox "Враховувати в сумі" [checked] [ref=f1e287]
+        - heading "Go On Protein Bar 33% 50 г" [level=2] [ref=f1e288]
+        - link "Відкрити на swiatsupli.pl" [ref=f1e289] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/baton-proteinowy-wysokobialkowy-go-on-nutrition-protein-bar-33-50g/p8163-9528
+      - generic [ref=f1e292]:
+        - generic [ref=f1e293]: 29,94 zł
+        - generic [ref=f1e294]: 6 × 4,99 · Słony Karmel
+        - generic "Дати немає; типовий термін для батончиків." [ref=f1e295]: ⏳ ≈ до 1 р.
+      - generic [ref=f1e296]: Świat Supli 5,0★ (3) · Ceneo 4,8★ (137, солона карамель) і 4,8★ (67, шоколад)
+      - group "Смак" [ref=f1e298]:
+        - button "★ Słony Karmel · 4,99" [pressed] [ref=f1e299] [cursor=pointer]
+        - button "★ Czekolada · 4,99" [ref=f1e300] [cursor=pointer]
+        - button "Panna Cotta Truskawka · 4,99" [ref=f1e301] [cursor=pointer]
+      - paragraph [ref=f1e302]: Ceneo 4,8★ (137); «дуже смачний» · на складі 68 шт.
+      - paragraph [ref=f1e303]: "Найдешевший нормальний батончик: 16,5 г білка, мало цукру, з арахісом."
+    - button [ref=f1e304] [cursor=pointer]
+  - article [ref=f1e308]:
+    - generic [ref=f1e309]:
+      - generic "Фото Hiro Lab Mass Kong FlapJack 80–90 г" [ref=f1e310]:
+        - figure "Czekolada z Pomarańczą" [ref=f1e311]:
+          - img "Czekolada z Pomarańczą" [ref=f1e312]
+        - figure "Jogurt Żurawinowy" [ref=f1e314]:
+          - img "Jogurt Żurawinowy" [ref=f1e315]
+      - button "Попереднє фото" [disabled]: ‹
+      - button "Наступне фото" [ref=f1e317] [cursor=pointer]: ›
+      - generic [ref=f1e318]: 1 / 2
+    - generic [ref=f1e319]:
+      - generic [ref=f1e320]:
+        - checkbox "Враховувати в сумі" [checked] [ref=f1e322]
+        - heading "Hiro Lab Mass Kong FlapJack 80–90 г" [level=2] [ref=f1e323]
+        - link "Відкрити на swiatsupli.pl" [ref=f1e324] [cursor=pointer]:
+          - /url: https://swiatsupli.pl/baton-weglowodanowy-hiro-lab-mass-kong-flapjack-80-90g/p9985-11372
+      - generic [ref=f1e327]:
+        - generic [ref=f1e328]: 20,97 zł
+        - generic [ref=f1e329]: 3 × 6,99 · Czekolada z Pomarańczą
+        - generic "Дати немає; типовий термін для вівсяних батончиків." [ref=f1e330]: ⏳ ≈ до 1 р.
+      - generic [ref=f1e331]: Відгуків немає ніде (Trustpilot бренду Hiro Lab — 4,5★)
+      - group "Смак" [ref=f1e333]:
+        - button "Czekolada z Pomarańczą · 6,99" [pressed] [ref=f1e334] [cursor=pointer]
+        - button "Jogurt Żurawinowy · 6,99" [ref=f1e335] [cursor=pointer]
+      - paragraph [ref=f1e336]: відгуків про смак немає · на складі 52 шт.
+      - paragraph [ref=f1e337]: Вівсяний флепджек ≈ 360 ккал і ≈ 45 г вуглеводів — паливо за 1–2 год до футболу чи інтенсивного кардіо, коли не встиг поїсти.
+    - button [ref=f1e338] [cursor=pointer]
+  - heading "Вже є вдома — не купуємо" [level=3] [ref=f1e342]
+  - list [ref=f1e343]:
+    - listitem [ref=f1e344]:
+      - generic [ref=f1e345]:
+        - generic [ref=f1e346]: Trec Boogie Creatine (порошок), ~половина банки
+        - generic [ref=f1e347]: "Моногідрат: 3,4 г у порції (¾ мірки), 128 порцій → лишилося ~64, тобто ~2 місяці. Пий 1 порцію щодня (або повну мірку ≈ 4,5 г). Коли закінчиться — переходь на капсули Olimp зі списку. Перевір, що на банці саме «Boogie Creatine», а не передтренік Boogieman з кофеїном."
+    - listitem [ref=f1e348]:
+      - generic [ref=f1e349]:
+        - generic [ref=f1e350]: Olimp Glutamine Xplode, лимон, 500 г · Exp 03.12.2027 · давно відкрита
+        - generic [ref=f1e351]: "5,5 г глутаміну + 1,5 г лейцину на 10 г. Для здорових тренованих людей, які нормально їдять, глутамін не покращує ні силу, ні відновлення, ні імунітет (метааналіз 2019). З сертраліном не взаємодіє. Що відкрита давно — не страшно: сухий глутамін стабільний, а термін після відкриття Olimp не вказує. Діє дата на банці (03.12.2027), якщо банку щільно закривали й тримали в сухому місці. Головний ворог — волога: глутамін вбирає її з повітря і повільно розкладається на піроглутамінову кислоту й аміак; це більше про смак і ефект, ніж про безпеку. Грудочки, що розсипаються ложкою чи пальцями, — нормально (Olimp прямо пише, що злежування його порошків допустиме): розбий і пий. Викинь, якщо: мокра паста чи твердий моноліт, плями цвілі, змінився колір (жовто-коричневий), запах аміаку, кислий чи затхлий, або дивний смак. Нову не купуй: користь мінімальна, тому в списку її немає, і сума не змінюється. Допий за бажанням після важких тренувань."
+  - heading "Чому саме це і як приймати" [level=2] [ref=f1e352]
+  - generic [ref=f1e353]:
+    - group [ref=f1e354]:
+      - generic "Чому ці товари тобі підходять" [ref=f1e355] [cursor=pointer]
+      - list [ref=f1e356]:
+        - listitem [ref=f1e357]: Креатин — найсильніші докази для повторних спринтів, сили й маси; невеликий плюс для памʼяті. Для футболу це прямо «швидкість у кінці матчу».
+        - listitem [ref=f1e358]: Ізолят — простий спосіб добрати білок для відновлення й маси; ізолят легше перетравлюється, ніж концентрат.
+        - listitem [ref=f1e359]: Електроліти — сертралін посилює пітливість і зрідка знижує натрій; на довгих тренуваннях вони безпечніші за просту воду.
+        - listitem [ref=f1e360]: Магній і L-теанін — невеликий, але реальний ефект на напругу й сон; з сертраліном сумісні (теанін — сказати лікарю).
+        - listitem [ref=f1e361]: Батончики — щоб не пропускати білок і вуглеводи, коли немає часу поїсти (немовля вдома).
+        - listitem [ref=f1e362]: Вітамін D ти вже приймаєш — тому його в списку немає.
+    - group [ref=f1e363]:
+      - generic "Тренувальний день vs вихідний" [ref=f1e364] [cursor=pointer]
+      - table [ref=f1e366]:
+        - rowgroup [ref=f1e367]:
+          - row [ref=f1e368]:
+            - columnheader "Що" [ref=f1e369]
+            - columnheader "Тренувальний день" [ref=f1e370]
+            - columnheader "Вихідний" [ref=f1e371]
+        - rowgroup [ref=f1e372]:
+          - row [ref=f1e373]:
+            - cell "Креатин" [ref=f1e374]
+            - 'cell "3–5 г (Boogie: 1 порція або повна мірка; потім 4 капсули) з їжею" [ref=f1e375]'
+            - cell "те саме — щодня" [ref=f1e376]
+          - row [ref=f1e377]:
+            - cell "Протеїн" [ref=f1e378]
+            - cell "1 порція після тренування" [ref=f1e379]
+            - cell "1 порція, якщо мало білка в їжі" [ref=f1e380]
+          - row [ref=f1e381]:
+            - cell "Вуглеводи" [ref=f1e382]
+            - cell "Mass Kong або каша за 1–2 год до футболу/кардіо" [ref=f1e383]
+            - cell "звичайна їжа" [ref=f1e384]
+          - row [ref=f1e385]:
+            - cell "Електроліти" [ref=f1e386]
+            - cell "1 таблетка, якщо тренування > 60 хв або спекотно" [ref=f1e387]
+            - cell "—" [ref=f1e388]
+          - row [ref=f1e389]:
+            - cell "Кава" [ref=f1e390]
+            - cell "≈ 3 мг/кг (2 кави) за 30–60 хв до тренування; не пізніше 13–14:00" [ref=f1e391]
+            - cell "до 13–14:00" [ref=f1e392]
+          - row [ref=f1e393]:
+            - cell "Магній" [ref=f1e394]
+            - cell "375 мг ввечері" [ref=f1e395]
+            - cell "375 мг ввечері" [ref=f1e396]
+          - row [ref=f1e397]:
+            - cell "L-теанін (опція)" [ref=f1e398]
+            - cell "200 мг вранці при напрузі або ввечері" [ref=f1e399]
+            - cell "те саме" [ref=f1e400]
+          - row [ref=f1e401]:
+            - cell "Вітамін C" [ref=f1e402]
+            - cell "1 таблетка в дні важких тренувань / коли хтось хворіє" [ref=f1e403]
+            - cell "за потреби" [ref=f1e404]
+          - row [ref=f1e405]:
+            - cell "Глутамін (вдома)" [ref=f1e406]
+            - cell "за бажанням після важкого тренування — ефект мінімальний; спершу перевір банку (див. «Вже є вдома»)" [ref=f1e407]
+            - cell "—" [ref=f1e408]
+    - group [ref=f1e409]:
+      - generic "Скільки й як часто тренуватися" [ref=f1e410] [cursor=pointer]
+    - group [ref=f1e411]:
+      - 'generic "Де: зал біля дому і DH Wanda" [ref=f1e412] [cursor=pointer]'
+  - 'heading "Зранку вже напружений: що реально допомагає" [level=2] [ref=f1e413]'
+  - group [ref=f1e415]:
+    - 'generic "Чесно: головна причина — недосип через нерегулярний сон Каї. Добавки дають невеликий ефект; режим і прості практики — більший." [ref=f1e416] [cursor=pointer]'
+    - list [ref=f1e417]:
+      - listitem [ref=f1e418]: Повільне дихання 5–10 хв (≈ 6 вдихів за хвилину, видих довший за вдих) — швидко знижує збудження. Добре одразу зранку або перед сном.
+      - listitem [ref=f1e419]: Медитація усвідомленості (10 хв/день, напр. застосунок) — у метааналізах помірно знижує стрес і тривогу у здорових людей. Ефект видно через 4–8 тижнів.
+      - listitem [ref=f1e420]: "Медитація + розтяжка/йога ввечері (йога в DH Wanda або 15 хв удома) — помірно покращує якість сну. Що краще, ранок чи вечір, — доказів немає: обирай час, який реально тримаєш."
+      - listitem [ref=f1e421]: "Сон: по черзі з Юлею «нічні зміни», коротка денна дрімота 20 хв, кава лише до 13–14:00, без алкоголю (у листку сертраліну він «не рекомендований»)."
+      - listitem [ref=f1e422]: Ранкове світло 10–15 хв надворі й легкий рух — стабілізують ритм сну.
+      - listitem [ref=f1e423]: "Добавки: магній (слабкі–помірні докази, найкраще працює при нестачі) і L-теанін (невеликий ефект на стрес і сон) — обидва вже в списку. Ашваганду й родіолу не беру: з сертраліном — лише після розмови з лікарем."
+      - listitem [ref=f1e424]: "Обговори з лікарем: сертралін сам може давати внутрішнє напруження або безсоння, а час прийому (ранок чи вечір) на це впливає. Не змінюй дозу самостійно."
+  - 'heading "Сертралін: що можна, що з лікарем, чого уникати" [level=2] [ref=f1e425]'
+  - generic [ref=f1e426]: "Уникати: 5-HTP, L-триптофан, звіробій, SAMe — ризик серотонінового синдрому; а також передтреніки з синефрином, йохімбіном чи DMAA/DMHA. Лише після розмови з лікарем: ашваганда, родіола, CBD. Усе зі списку покупок — сумісне. Це огляд джерел, а не медична порада: узгодь з лікарем."
+  - table [ref=f1e428]:
+    - rowgroup [ref=f1e429]:
+      - row [ref=f1e430]:
+        - columnheader "Що" [ref=f1e431]
+        - columnheader "Вердикт" [ref=f1e432]
+        - columnheader "Чому" [ref=f1e433]
+    - rowgroup [ref=f1e434]:
+      - row [ref=f1e435]:
+        - cell "Креатин, протеїн (ізолят), глутамін + лейцин, батончики з підсолоджувачами" [ref=f1e436]
+        - cell "Можна" [ref=f1e437]
+        - cell "Взаємодій не знайдено." [ref=f1e439]
+      - row [ref=f1e440]:
+        - cell "Магній, вітамін C, вітамін D, цинк, електроліти" [ref=f1e441]
+        - cell "Можна" [ref=f1e442]
+        - cell [ref=f1e444]:
+          - text: "Взаємодій із сертраліном немає. Електроліти навіть корисні: сертралін посилює пітливість і зрідка знижує натрій."
+          - link "джерело" [ref=f1e445] [cursor=pointer]:
+            - /url: https://www.medicines.org.uk/emc/product/1070/smpc
+      - row [ref=f1e446]:
+        - cell "Кава, кофеїн, гуарана" [ref=f1e447]
+        - cell "Можна" [ref=f1e448]
+        - cell [ref=f1e450]:
+          - text: Прямої взаємодії немає; великі дози посилюють тривогу, безсоння й тремтіння. Тримай помірно, до 13–14:00.
+          - link "джерело" [ref=f1e451] [cursor=pointer]:
+            - /url: https://www.goodrx.com/sertraline/foods-to-avoid
+      - row [ref=f1e452]:
+        - cell "Передтреніки з іншими стимуляторами (синефрин, йохімбін, DMAA/DMHA, «амфетаміноподібні»)" [ref=f1e453]
+        - cell "Уникати" [ref=f1e454]
+        - cell [ref=f1e456]:
+          - text: Листок сертраліну просить уникати поєднання з амфетамінами та іншими серотонінергічними засобами; такі стимулятори ще й підвищують тиск і пульс. Якщо береш передтренік — лише з кофеїном і коротким складом.
+          - link "джерело" [ref=f1e457] [cursor=pointer]:
+            - /url: https://www.medicines.org.uk/emc/product/1070/smpc
+      - row [ref=f1e458]:
+        - cell "Омега-3 (риб’ячий жир)" [ref=f1e459]
+        - cell "Можна" [ref=f1e460]
+        - cell [ref=f1e462]:
+          - text: "У звичайній дозі — ок (drugs.com: «взаємодій не знайдено»). Обережно, якщо понад 2–3 г EPA+DHA на день або разом з НПЗП чи аспірином (кровотечі)."
+          - link "джерело" [ref=f1e463] [cursor=pointer]:
+            - /url: https://www.drugs.com/drug-interactions/fish-oil-with-zoloft-1749-3873-2057-1348.html
+      - row [ref=f1e464]:
+        - cell "L-теанін" [ref=f1e465]
+        - cell "Можна" [ref=f1e466]
+        - cell [ref=f1e468]:
+          - text: Взаємодія лише теоретична («мінорна»); скажи лікарю перед стартом.
+          - link "джерело" [ref=f1e469] [cursor=pointer]:
+            - /url: https://hellopharmacist.com/drug-herbal-interactions/theanine-with-sertraline
+      - row [ref=f1e470]:
+        - cell "Мелатонін, меліса, гліцин" [ref=f1e471]
+        - cell "Можна" [ref=f1e472]
+        - cell [ref=f1e474]:
+          - text: Здебільшого лише додаткова сонливість.
+          - link "джерело" [ref=f1e475] [cursor=pointer]:
+            - /url: https://www.drugs.com/drug-interactions/melatonin.html
+      - row [ref=f1e476]:
+        - cell "Валеріана" [ref=f1e477]
+        - cell "З лікарем / обережно" [ref=f1e478]
+        - cell [ref=f1e480]:
+          - text: Додаткова сонливість (для СІЗЗС — «помірна» взаємодія).
+          - link "джерело" [ref=f1e481] [cursor=pointer]:
+            - /url: https://www.mskcc.org/cancer-care/integrative-medicine/herbs/valerian
+      - row [ref=f1e482]:
+        - cell "Ашваганда" [ref=f1e483]
+        - cell "З лікарем / обережно" [ref=f1e484]
+        - cell [ref=f1e486]:
+          - text: Сонливість, теоретично серотоніновий ефект; рідко шкодить печінці. Лише після розмови з лікарем.
+          - link "джерело" [ref=f1e487] [cursor=pointer]:
+            - /url: https://patient.info/medication-interactions/ashwagandha-and-sertraline-interaction
+      - row [ref=f1e488]:
+        - cell "Родіола" [ref=f1e489]
+        - cell "З лікарем / обережно" [ref=f1e490]
+        - cell [ref=f1e492]:
+          - text: Можливий серотоніновий ефект і вплив на MAO (докази слабкі). Лише після розмови з лікарем.
+          - link "джерело" [ref=f1e493] [cursor=pointer]:
+            - /url: https://discovery.ucl.ac.uk/10220060/1/Heinrich_Table%201.pdf
+      - row [ref=f1e494]:
+        - cell "CBD" [ref=f1e495]
+        - cell "З лікарем / обережно" [ref=f1e496]
+        - cell [ref=f1e498]:
+          - text: Підвищує рівень сертраліну (CYP2C19/3A4); є випадок низького натрію. Лише з лікарем.
+          - link "джерело" [ref=f1e499] [cursor=pointer]:
+            - /url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8307883
+      - row [ref=f1e500]:
+        - cell "Алкоголь" [ref=f1e501]
+        - cell "З лікарем / обережно" [ref=f1e502]
+        - cell [ref=f1e504]:
+          - text: У листку сертраліну — «не рекомендований».
+          - link "джерело" [ref=f1e505] [cursor=pointer]:
+            - /url: https://www.medicines.org.uk/emc/product/1070/smpc
+      - row [ref=f1e506]:
+        - cell "Сік грейпфрута" [ref=f1e507]
+        - cell "З лікарем / обережно" [ref=f1e508]
+        - cell [ref=f1e510]:
+          - text: Листок радить уникати (CYP3A4).
+          - link "джерело" [ref=f1e511] [cursor=pointer]:
+            - /url: https://www.medicines.org.uk/emc/product/1070/smpc
+      - row [ref=f1e512]:
+        - cell "5-HTP" [ref=f1e513]
+        - cell "Уникати" [ref=f1e514]
+        - cell [ref=f1e516]:
+          - text: Попередник серотоніну → ризик серотонінового синдрому.
+          - link "джерело" [ref=f1e517] [cursor=pointer]:
+            - /url: https://uofmhealth.org/health-library/hn-1491000
+      - row [ref=f1e518]:
+        - cell "L-триптофан" [ref=f1e519]
+        - cell "Уникати" [ref=f1e520]
+        - cell [ref=f1e522]:
+          - text: Прямо названий у листку сертраліну серед засобів, яких слід уникати.
+          - link "джерело" [ref=f1e523] [cursor=pointer]:
+            - /url: https://www.medicines.org.uk/emc/product/1070/smpc
+      - row [ref=f1e524]:
+        - cell "Звіробій (St John’s wort)" [ref=f1e525]
+        - cell "Уникати" [ref=f1e526]
+        - cell [ref=f1e528]:
+          - text: "Серотоніновий синдром + знижує рівень сертраліну. Листок: «уникати»."
+          - link "джерело" [ref=f1e529] [cursor=pointer]:
+            - /url: https://www.medicines.org.uk/emc/product/1070/smpc
+      - row [ref=f1e530]:
+        - cell "SAMe" [ref=f1e531]
+        - cell "Уникати" [ref=f1e532]
+        - cell [ref=f1e534]:
+          - text: Підвищує серотонін; описані випадки серотонінового синдрому й манії.
+          - link "джерело" [ref=f1e535] [cursor=pointer]:
+            - /url: https://www.nccih.nih.gov/health/sadenosylLmethionine-same-in-depth
+  - paragraph [ref=f1e536]: "Перевіряв за листком Lustral/Zoloft (SmPC на medicines.org.uk), NCCIH, drugs.com (сторінки не відкрились, лише результати пошуку), patient.info, MSKCC. Medscape і EMA не відкрились. «Взаємодій не знайдено» означає, що їх ніде не описано, а не що безпечність доведено. Тренування в спеку: сертралін посилює пітливість і зрідка знижує натрій (SIADH). На довгих тренуваннях пий за спрагою й бери електроліти. Ознаки, з якими варто звернутися до лікаря: головний біль, нудота, сплутаність, судоми після тренування."
+  - contentinfo [ref=f1e537]: "Дані з публічних сторінок swiatsupli.pl станом на 30.11.2026: ціни, знижки, смаки й залишки, оцінки й відгуки. Ціни можуть змінитися. Доставка безкоштовна від 249 zł, інакше від 13,99 zł; сума вгорі це враховує. Смаки: оцінки за смаками — з BodyWorld.eu (власний магазин BioTechUSA, без кількості голосів за смак), відгуки — з Świat Supli і Ceneo (Ceneo обмежив доступ після кількох сторінок). Про смаки на sfd.pl, kfd.pl, wykop і Reddit тем не знайшов. Термін придатності: Świat Supli показує дату лише для товарів, у яких він скоро спливає; для протеїну й креатину взяв дати партій з інших магазинів, для решти «≈ до …» — типовий термін, реально лишиться менше. Глутамін після відкриття: у виробника терміну немає; про стабільність сухого L-глутаміну й вплив вологи — Sigma-Aldrich і R&D Systems; про допустиме злежування — сторінки Olimp Xplode на doz.pl. Не перевірено: чи діє ваучер разом зі знижками; повний розклад групових у DH Wanda; адреса залу біля дому. Нічого не додано в кошик, без входу в акаунт, нічого не куплено."

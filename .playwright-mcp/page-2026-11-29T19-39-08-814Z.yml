@@ -1,0 +1,11 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - link [ref=e8] [cursor=pointer]:
+      - /url: /
+      - img "Ceneo - znajdź, porównaj, kup" [ref=e9]
+  - button "Przejdź dalej" [ref=e18] [cursor=pointer]
+  - contentinfo [ref=e90]:
+    - generic [ref=e92]:
+      - text: © 2005-2026 Ceneo.pl sp. z o.o. Korzystanie z serwisu oznacza akceptację
+      - link "regulaminu" [ref=e93] [cursor=pointer]:
+        - /url: http://info.ceneo.pl/regulamin
