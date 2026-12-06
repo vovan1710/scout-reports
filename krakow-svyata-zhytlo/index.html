@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Житло в Кракові на свята 2026/27</title>
+<style>  :root { --bg:#f2f6ef; --surface:#fff; --ink:#1d2421; --muted:#5b665f; --line:#dbe4d8; --accent:#5d8a4e; --amber:#a86f12; --good:#1f7a4d; --good-soft:#e2f2e7; --bad:#b3261e; --bad-soft:#fcebe9; --warn:#8f5800; --warn-soft:#fcf0d9; --link:#0b5bb7; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { color-scheme: dark; --bg:#141815; --surface:#1c211d; --ink:#e7ece8; --muted:#9faba3; --line:#2d3530; --accent:#8fbf7d; --amber:#e8b04a; --good:#62cf95; --good-soft:#15291f; --bad:#ff8a80; --bad-soft:#3a1714; --warn:#f0b03c; --warn-soft:#2f2410; --link:#7db4ff; } }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { background: var(--bg); color: var(--ink); font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; margin: 0; }
+  img { max-width: 100%; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 20px 16px 40px; display: grid; gap: 12px; border-top: 4px solid var(--accent); }
+  .meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; }
+  .eyebrow { font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); font-weight: 600; }
+  .upd { font-size: .8rem; color: var(--accent); font-weight: 600; }
+  h1 { font-size: 1.6rem; line-height: 1.15; margin: 0; }
+  .note { background: var(--warn-soft); border-left: 3px solid var(--warn); padding: 8px 12px; border-radius: 4px; font-size: .9rem; }
+  .note b { color: var(--warn); }
+    button { font: inherit; cursor: pointer; }
+  .mright { display: inline-flex; align-items: center; gap: 8px; }
+  .allbtn { display: inline-grid; place-items: center; width: 30px; height: 30px; padding: 0; background: var(--surface); color: var(--link); border: 1px solid var(--line); border-radius: 8px; }
+  .allbtn svg { width: 18px; height: 18px; transition: transform .2s; }
+  .allbtn[aria-pressed="true"] svg { transform: rotate(180deg); }
+  .ext { display: inline-grid; place-items: center; width: 30px; height: 30px; margin: -6px -4px; color: var(--link); border-radius: 8px; align-self: center; }
+  .ext svg { width: 17px; height: 17px; }
+  .ext:hover { background: var(--good-soft); }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 6px 12px; align-items: start; }
+  .card.pick { border-color: var(--good); box-shadow: 0 0 0 1px var(--good); }
+  .body { display: grid; gap: 5px; min-width: 0; overflow-wrap: anywhere; }
+  .top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+  .rank { font-weight: 800; color: var(--amber); font-size: 1.25rem; }
+  h2 { font-size: 1.1rem; margin: 0; }
+  .badge { background: var(--good-soft); color: var(--good); border-radius: 999px; padding: 1px 9px; font-size: .75rem; font-weight: 700; }
+  .badge.lowb { background: var(--warn-soft); color: var(--warn); }
+  .row { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; font-size: .9rem; }
+  .price { font-weight: 700; font-size: 1rem; }
+  .rate { display: inline-flex; gap: 6px; align-items: center; padding: 1px 8px; border-radius: 6px; font-size: .85rem; }
+  .rate.good { background: var(--good-soft); } .rate.mid { background: var(--warn-soft); }
+  .stars { position: relative; display: inline-block; color: #d6d0bf; letter-spacing: 1px; line-height: 1; white-space: nowrap; flex-shrink: 0; } .rate b { white-space: nowrap; flex-shrink: 0; }
+  .s-fill { position: absolute; left: 0; top: 0; overflow: hidden; white-space: nowrap; color: #e0a100; }
+  .note1 { margin: 0; font-size: .88rem; color: var(--muted); }
+  .hl { font-size: .86rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; }
+  .hl.bad { color: var(--bad); background: var(--bad-soft); } .hl.bad::before { content: "▼ "; }
+  .hl.good { color: var(--good); background: var(--good-soft); } .hl.good::before { content: "▲ "; }
+  .chips { display: flex; flex-wrap: wrap; gap: 4px; }
+  .chip { border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px 1px 5px; font-size: .8rem; white-space: nowrap; color: var(--ink); text-decoration: none; background: var(--surface); }
+  .chip::after { content: " ↗"; color: var(--link); font-size: .75em; }
+  .dot { display: inline-block; width: .75em; height: .75em; border-radius: 50%; margin-right: 4px; vertical-align: -1px; border: 1px solid #0003; }
+  .go { font-weight: 600; font-size: .85rem; color: var(--link); text-decoration: none; }
+  .toggle { grid-column: 1 / -1; background: transparent; border: 0; color: var(--link); font-weight: 600; font-size: .85rem; padding: 6px 0 0; text-align: left; min-height: 32px; }
+  .toggle { display: inline-flex; align-items: center; gap: 4px; justify-self: start; }
+  .chev { display: inline-grid; place-items: center; }
+  .chev svg { width: 22px; height: 22px; transition: transform .2s; }
+  .toggle[aria-expanded="true"] .chev svg { transform: rotate(180deg); }
+  .more { grid-column: 1 / -1; display: grid; gap: 8px; font-size: .88rem; min-width: 0; }
+  .more[hidden] { display: none; }
+  .fmt { margin: 0; }
+  .pc { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 16px; }
+  .pc h3 { font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; margin: 0 0 2px; }
+  .pc .plus { color: var(--good); } .pc .minus { color: var(--bad); }
+  .pc ul { margin: 0; padding-left: 1.1em; }
+  .rev { margin: 0; display: grid; gap: 4px; }
+  .rev div { display: grid; grid-template-columns: 8.5em 1fr; gap: 8px; }
+  .rev dt { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 700; padding-top: .15em; }
+  .rev dd { margin: 0; }
+  .gallery { position: relative; width: 100%; min-width: 0; }
+  .track { position: relative; display: flex; gap: 0; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; scrollbar-width: none; border-radius: 8px; }
+  .track::-webkit-scrollbar { display: none; }
+  .slide { flex: 0 0 100%; margin: 0; scroll-snap-align: start; }
+  .slide img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); display: block; }
+  .slide { position: relative; }
+  .slide figcaption { position: absolute; left: 5px; bottom: 5px; font-size: .68rem; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: #fff; background: #0008; padding: 2px 8px; border-radius: 999px; max-width: calc(100% - 16px); }
+  .gbtn { position: absolute; top: 50%; transform: translateY(-50%); width: 34px; height: 34px; border-radius: 50%; border: 0; background: rgba(255,255,255,.14); color: #fff; font-size: 1.6rem; font-weight: 300; line-height: 1; box-shadow: none; text-shadow: 0 1px 3px rgba(0,0,0,.65), 0 0 1px rgba(0,0,0,.5); border: 1px solid rgba(255,255,255,.35); -webkit-backdrop-filter: none; backdrop-filter: none; display: grid; place-items: center; padding: 0 0 3px; }
+  .gbtn.prev { left: 4px; } .gbtn.next { right: 4px; }
+  @media (hover: hover) { .gbtn:hover { background: rgba(255,255,255,.28); } }
+  .gbtn:disabled { opacity: 0; pointer-events: none; }
+  .gcount { position: absolute; top: 5px; right: 5px; font-size: .68rem; line-height: 1.3; color: #fff; background: #0008; padding: 2px 8px; border-radius: 999px; }
+  button:focus-visible, a:focus-visible, .track:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+  footer { color: var(--muted); font-size: .78rem; }
+  @media screen and (max-width: 640px) {
+    body { font-size: 16px; }
+    .wrap { padding: 14px 16px 32px; gap: 14px; }
+    h1 { font-size: 1.4rem; }
+    .card { grid-template-columns: minmax(0, 1fr); padding: 14px; }
+    .slide img { aspect-ratio: 4 / 3; }
+    .gbtn { width: 44px; height: 44px; font-size: 1.7rem; }
+    .gbtn.prev { left: 8px; } .gbtn.next { right: 8px; }
+    .gcount { top: 8px; right: 8px; font-size: .75rem; }
+    .slide figcaption { left: 8px; bottom: 8px; font-size: .78rem; }
+    h2 { font-size: 1.2rem; }
+    .row, .note1, .hl, .more { font-size: .95rem; }
+    .chips { gap: 8px; }
+    .chip { display: inline-flex; align-items: center; min-height: 44px; padding: 6px 12px 6px 10px; font-size: .9rem; white-space: normal; }
+    .toggle { min-height: 44px; font-size: 1rem; }
+    .allbtn, .ext { width: 44px; height: 44px; }
+    .ext { margin: -10px -8px; }
+    .pc { grid-template-columns: 1fr; }
+    .rev div { grid-template-columns: 1fr; gap: 0; }
+    .gallery { max-width: none; }
+    footer { font-size: .85rem; }
+  }
+  @media print {
+    :root, :root[data-theme] { color-scheme: light; --bg:#fff; --surface:#fff; --ink:#1d2421; --muted:#5b665f; --line:#dbe4d8; --accent:#5d8a4e; --good:#1f7a4d; --good-soft:#e2f2e7; --bad:#b3261e; --bad-soft:#fcebe9; --warn:#8f5800; --warn-soft:#fcf0d9; --link:#0b5bb7; }
+    @page { size: A4; margin: 9mm; }
+    body { font-size: 8.8pt; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .wrap { display: block; max-width: none; padding: 0; border: 0; }
+    .wrap > * { margin-bottom: 6px; }
+    .allbtn, .toggle, .gbtn, .gcount { display: none !important; }
+    .ext { width: 16px; height: 16px; margin: 0; } .ext svg { width: 11px; height: 11px; }
+    .gallery, .slide { position: static; }
+    .card { break-inside: avoid; box-shadow: none; grid-template-columns: 80px 1fr; padding: 7px 9px; gap: 3px 10px; }
+    .card.pick { border-width: 2px; box-shadow: none; }
+    .gallery { width: 80px; }
+    .slide img { width: 80px; height: 80px; aspect-ratio: auto; }
+    .more, .more[hidden] { display: grid !important; gap: 3px; font-size: 8.5pt; }
+    .more, .more[hidden] { grid-template-columns: 1fr 1fr; column-gap: 12px; }
+    .fmt { grid-column: 1 / -1; }
+    .pc { grid-template-columns: 1fr; gap: 2px; }
+    .rev div { grid-template-columns: 1fr; gap: 0; }
+    .rev dt { font-size: 7pt; }
+    .gallery { max-width: none; }
+    .track { overflow: hidden; }
+    .slide { flex: 0 0 100%; }
+    .slide ~ .slide { display: none; }
+    .slide figcaption { display: none; }
+    .slide img { border-radius: 3px; }
+    a { text-decoration: none; }
+  }
+
+  .tbl { overflow-x: auto; -webkit-overflow-scrolling: touch; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+  .tbl table { border-collapse: collapse; width: 100%; font-size: .84rem; min-width: 640px; }
+  .tbl th, .tbl td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .tbl th { font-size: .7rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+  .tbl tr.pick td { background: var(--good-soft); }
+  .tbl tr:last-child td { border-bottom: 0; }
+  .note.info { background: var(--good-soft); border-left-color: var(--good); }
+  .note.info b { color: var(--good); }
+  .facts { margin: 0; padding-left: 1.1em; }
+  .facts li { margin: 2px 0; }
+  .uv { color: var(--warn); font-weight: 600; font-size: .8em; }
+  .rate.none { background: var(--warn-soft); color: var(--warn); }
+
+  .q { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+  .q li { border-left: 3px solid var(--line); padding: 2px 0 2px 8px; }
+  .q li.p { border-color: var(--good); } .q li.m { border-color: var(--warn); } .q li.n { border-color: var(--bad); }
+  .q .src { color: var(--muted); font-size: .8rem; }
+  .facts { margin: 0; padding-left: 1.1em; }
+  .tbl table { min-width: 560px; }
+  .tbl td.incl { min-width: 260px; font-size: .8rem; }
+  .lnk { display: inline-block; font-size: .78em; font-weight: 700; color: var(--link); background: var(--surface); border: 1px solid var(--link); border-radius: 6px; padding: 0 6px; white-space: nowrap; }
+  .score { display: inline-block; font-weight: 800; font-size: .85rem; color: var(--good); background: var(--good-soft); border-radius: 6px; padding: 0 6px; white-space: nowrap; }
+  .why { display: block; margin-top: 2px; font-size: .9em; }
+
+
+  .card { grid-template-columns: 300px minmax(0, 1fr); }
+  .slide img { aspect-ratio: 4 / 3; }
+  .gbtn { background: rgba(255,255,255,.12); }
+  .kv { margin: 0; padding-left: 1.1em; display: grid; gap: 2px; font-size: .88rem; }
+  .kv li.warn b { color: var(--warn); } .kv li.good b { color: var(--good); }
+  .site { font-size: .75rem; font-weight: 700; border: 1px solid var(--line); border-radius: 999px; padding: 0 8px; color: var(--muted); }
+  .memb { font-size: .75rem; color: var(--warn); }
+  .chipsrow { display: flex; flex-wrap: wrap; gap: 6px; } .spec { border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 2px 10px; font-size: .82rem; }
+  h3.sub { font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; margin: 4px 0 0; }
+  .tbl td small { color: var(--muted); }
+  @media screen and (max-width: 640px) { .card { grid-template-columns: minmax(0, 1fr); } .kv { font-size: .95rem; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="meta"><span class="eyebrow">Scout · Booking.com + Airbnb · Краків</span><span class="mright"><span class="upd">Пошук: 06.12.2026 (Варшава)</span><button type="button" class="allbtn" data-all aria-label="Розгорнути всі картки" title="Розгорнути всі"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l5 5 5-5M7 13l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></span></div>
+  <h1>Житло для сім’ї в Кракові на свята: 5 варіантів</h1>
+  <div class="chipsrow"><span class="spec">23.12.2026 → 09.01.2027 (17 ночей)</span><span class="spec">2 дорослих + 3 дітей</span><span class="spec">Краків і передмістя</span><span class="spec">≥ 2 спальні</span><span class="spec">кухня</span><span class="spec">паркінг</span><span class="spec">Booking + Airbnb</span><span class="spec">ціни без логіну, PLN</span></div>
+  <p class="note1">Переглянув ~40 квартир на Booking і ~45 на Airbnb з фільтрами «вся квартира, 2+ спальні, паркінг», потім детально 15 кращих (умови, ліжка по кімнатах, паркінг, по ~5 середніх і ~5 поганих відгуків) і передмістя (Wieliczka, Zabierzów, Skawina, Niepołomice, Zielonki та ін.). Порядок — мій рейтинг: як сплять діти, паркінг, відгуки, ціна.</p>
+  <div class="note"><b>Головне:</b> на Різдво кращі квартири вже розібрані. На Airbnb 7 з 9 перевірених оголошень зайняті хоча б на частину дат (ціни в пошуку були застарілі), тому з Airbnb у п’ятірці лише один варіант. Кімнат, де всі троє дітей сплять на окремих ліжках, майже немає: таких лише №1, у №3 і №4 — двоспальне ліжко + диван/ліжко.
+  <br><b>Важливо:</b> з 23.12 до ранку 09.01 — це <b>17 ночей</b>, не 16; усі ціни за 17 ночей. На Booking вказано вік кожної дитини 10 років — з реальним віком ціна може змінитися.</div>
+  <div class="tbl"><table><thead><tr><th>#</th><th>Житло</th><th>Ціна</th><th>Оцінка · відгуки</th><th>Де сплять діти</th><th>Паркінг</th><th>До Ринку</th><th>Слабке місце</th></tr></thead><tbody>
+<tr class="pick"><td>1<br><span class=badge>Мій вибір</span></td><td><a href="https://www.booking.com/hotel/pl/apartment-szwed-sniadowskiej-residence.pl.html?checkin=2026-12-23&amp;checkout=2027-01-09&amp;group_adults=2&amp;group_children=3&amp;age=10&amp;age=10&amp;age=10&amp;no_rooms=1&amp;selected_currency=PLN">Apartment Szwed-Sniadowskiej Residence</a><br><small>Booking.com</small></td><td><b>9 487&nbsp;zł</b><br>558&nbsp;zł/ніч</td><td>9,1 · 33</td><td>3 ліжка-горища в дитячій</td><td>безкоштовно, вулиця</td><td>≈20–25 хв авто до Ринку</td><td>Немає свого паркомісця — увечері доведеться шукати місце на вулиці.</td></tr><tr><td>2</td><td><a href="https://www.booking.com/hotel/pl/rodzinny-apartament-dla-szesciu-osob.pl.html?checkin=2026-12-23&amp;checkout=2027-01-09&amp;group_adults=2&amp;group_children=3&amp;age=10&amp;age=10&amp;age=10&amp;no_rooms=1&amp;selected_currency=PLN">Rodzinny apartament dla sześciu osób z parkingiem prywatnym</a><br><small>Booking.com</small></td><td><b>18 176&nbsp;zł</b><br>1 069&nbsp;zł/ніч</td><td>9,2 · 35</td><td>2 ліжка + диван у вітальні</td><td>безкоштовно, свій гараж</td><td>≈15 хв авто; трамвай за 2 хв пішки</td><td>Третя дитина спить на дивані у вітальні; дорого і без повернення грошей.</td></tr><tr><td>3</td><td><a href="https://www.booking.com/hotel/pl/greenapartament.pl.html?checkin=2026-12-23&amp;checkout=2027-01-09&amp;group_adults=2&amp;group_children=3&amp;age=10&amp;age=10&amp;age=10&amp;no_rooms=1&amp;selected_currency=PLN">GreenApartament</a><br><small>Booking.com</small></td><td><b>7 872&nbsp;zł</b><br>463&nbsp;zł/ніч</td><td>8,3 · 30</td><td>двоспальне + диван у дитячій</td><td>безкоштовно, на території (бронь)</td><td>≈10–15 хв авто (≈25 хв пішки)</td><td>Квартира зношена, гості регулярно скаржаться на чистоту.</td></tr><tr><td>4</td><td><a href="https://www.booking.com/hotel/pl/apartament-294-w-cieniu-drzew.pl.html?checkin=2026-12-23&amp;checkout=2027-01-09&amp;group_adults=2&amp;group_children=3&amp;age=10&amp;age=10&amp;age=10&amp;no_rooms=1&amp;selected_currency=PLN">Apartament 294 W Cieniu Drzew by BookingHost</a><br><small>Booking.com</small></td><td><b>9 440&nbsp;zł</b><br>555&nbsp;zł/ніч</td><td>9,8 · 19</td><td>двоспальне + односпальне; батьки на футоні</td><td>безкоштовно, на ділянці</td><td>≈20–25 хв авто</td><td>Дорослі сплять на футоні або дивані.</td></tr><tr><td>5</td><td><a href="https://www.airbnb.pl/rooms/18422215?check_in=2026-12-23&amp;check_out=2027-01-09&amp;adults=2&amp;children=3&amp;currency=PLN">Stawowa PREMIUM apartament — garaż i sauna</a><br><small>Airbnb</small></td><td><b>22 459&nbsp;zł</b><br>1 321&nbsp;zł/ніч</td><td>4,86 · 228</td><td>2 ліжка + диван у вітальні</td><td>безкоштовно, свій гараж</td><td>≈20–25 хв авто</td><td>Дорого, і є свіжі скарги на чистоту та коди на вході.</td></tr>
+  </tbody></table></div>
+  <article class="card pick" id="c1">
+    <div class="gallery" data-gal><div class="track" tabindex="0" aria-label="Фото, гортай"><figure class="slide"><img src="img/szwed-1.jpg" alt="Кухня-їдальня" loading="lazy"><figcaption>Кухня-їдальня</figcaption></figure><figure class="slide"><img src="img/szwed-2.jpg" alt="Дитяча: 3 ліжка-горища" loading="lazy"><figcaption>Дитяча: 3 ліжка-горища</figcaption></figure><figure class="slide"><img src="img/szwed-3.jpg" alt="Спальня з шафами" loading="lazy"><figcaption>Спальня з шафами</figcaption></figure><figure class="slide"><img src="img/szwed-4.jpg" alt="Кухня з духовкою" loading="lazy"><figcaption>Кухня з духовкою</figcaption></figure><figure class="slide"><img src="img/szwed-5.jpg" alt="Ванна з пральною машиною" loading="lazy"><figcaption>Ванна з пральною машиною</figcaption></figure><figure class="slide"><img src="img/szwed-6.jpg" alt="План квартири" loading="lazy"><figcaption>План квартири</figcaption></figure></div><button type="button" class="gbtn prev" data-prev aria-label="Попереднє фото">‹</button><button type="button" class="gbtn next" data-next aria-label="Наступне фото">›</button><span class="gcount">1 / 6</span></div>
+    <div class="body">
+      <div class="top"><span class="rank">1</span><span class="badge">Мій вибір</span><h2>Apartment Szwed-Sniadowskiej Residence</h2><a class="ext" href="https://www.booking.com/hotel/pl/apartment-szwed-sniadowskiej-residence.pl.html?checkin=2026-12-23&amp;checkout=2027-01-09&amp;group_adults=2&amp;group_children=3&amp;age=10&amp;age=10&amp;age=10&amp;no_rooms=1&amp;selected_currency=PLN" aria-label="Відкрити на Booking.com" title="Відкрити на Booking.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      <div class="row"><span class="price">9 487 zł</span><span>558 zł/ніч · 17 ночей</span><span class="site">Booking.com</span><span class="memb">після входу в акаунт може бути дешевше</span></div>
+      <div class="row"><span class="rate good"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:91%">★★★★★</span></span><b>9,1/10</b> · 33 відгуків</span></div>
+      <ul class="kv"><li><b>Спальні:</b> Батьки: велике двоспальне ліжко. Діти: окрема кімната з 3 ліжками-горищами (у кожного своє ліжко, стіл і шафа знизу), балкон</li><li><b>Кухня:</b> повна: плита, духовка, посудомийка, мікрохвильовка; пральна машина</li><li class="warn"><b>Паркінг:</b> безкоштовно, на вулиці поруч, без бронювання; власного місця немає</li><li><b>Де:</b> Kliny / Swoszowice (південь Кракова), вул. Anny Szwed-Śniadowskiej 66 · ≈10 км, ≈20–25 хв авто до Ринку</li></ul>
+      <div class="hl good">Єдиний варіант, де кожна дитина має своє ліжко в окремій дитячій. Новий будинок (2019), чистота 9,3, комфорт 9,7, ціна/якість 9,7. Гість у грудні: «тихо й тепло».</div><div class="hl bad">Паркінг лише вуличний: після ~18:00 місце біля будинку важко знайти (повторюється у 5+ відгуках). Далеко від центру; 43 м² і 1 ванна на п’ятьох.</div>
+      <p class="note1"><b>Слабке місце:</b> Немає свого паркомісця — увечері доведеться шукати місце на вулиці.</p>
+    </div>
+    <button type="button" class="toggle" aria-expanded="false" aria-controls="c1-more">Деталі<span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+    <div class="more" id="c1-more" hidden>
+      <ul class="facts"><li>Ціна 9 487 zł — частково повертний тариф, збори й податки включені; варіант з кращими умовами скасування — 12 359 zł. Після входу в акаунт може бути нижча ціна «тільки для членів».</li><li>Діти від 6 років рахуються як дорослі — для 10-річних це вже в ціні.</li><li>43 м², 1 ванна з душем, опалення є, кондиціонера немає (взимку не важливо).</li><li>Субоцінки: чистота 9,3 · комфорт 9,7 · локація 8,7 · ціна/якість 9,7 · персонал 9,7.</li><li>Автобусна петля за 800 м.</li></ul>
+      <div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Ідеально для 3 дітей: 3 окремі ліжка-горища</li><li>Чисто, все нове, посудомийка й пралька</li><li>Дешево і високий рейтинг</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Лише вуличне паркування</li><li>≈20–25 хв до центру</li><li>Мала площа, 1 ванна</li></ul></div></div>
+      <h3 class="sub">Відгуки (переклад, скорочено)</h3>
+      <div class="hl bad">Що повторюється: Повторюється одне: паркування на вулиці увечері. Скарг на холод, шум, бруд чи господаря немає.</div>
+      <p class="fmt"><b>Середні:</b></p><ul class="q"><li class="m">«Чисто й охайно, є таблетки для посудомийки, але сковорідки пора замінити.» <span class="src">— Milosz, 8,0, 08.2025</span></li><li class="m">«Тихо й тепло, але після 18:00 важко знайти місце для авто.» <span class="src">— Piotr, 9,0, 01.2025</span></li><li class="m">«Усе працює, на кухні все є; увечері паркомісце треба шукати трохи далі.» <span class="src">— Hans, 9,0, 10.2025</span></li><li class="m">«Господар завжди на зв’язку, чисто, але влітку без кондиціонера спекотно.» <span class="src">— Suhail, 8,0, 08.2025</span></li><li class="m">«Добре жити, господар привітний, але немає ні кондиціонера, ні вентилятора.» <span class="src">— Vikas, 8,0, 08.2026</span></li></ul>
+      <p class="fmt"><b>Погані:</b> Інших оцінок нижче 8 немає: з 33 — одна 5,0, три 8,0, решта 9–10.</p><ul class="q"><li class="n">«Господар хороший, але паркінг переповнений — треба встигнути до 18:00; немає кондиціонера.» <span class="src">— Fahad, 5,0, 09.2026</span></li></ul>
+      <a class="go" href="https://www.booking.com/hotel/pl/apartment-szwed-sniadowskiej-residence.pl.html?checkin=2026-12-23&amp;checkout=2027-01-09&amp;group_adults=2&amp;group_children=3&amp;age=10&amp;age=10&amp;age=10&amp;no_rooms=1&amp;selected_currency=PLN">Відкрити на Booking.com ↗</a>
+    </div>
+  </article><article class="card" id="c2">
+    <div class="gallery" data-gal><div class="track" tabindex="0" aria-label="Фото, гортай"><figure class="slide"><img src="img/rodzinny-1.jpg" alt="Спальня з балконом" loading="lazy"><figcaption>Спальня з балконом</figcaption></figure><figure class="slide"><img src="img/rodzinny-2.jpg" alt="Дитяча, 2 ліжка" loading="lazy"><figcaption>Дитяча, 2 ліжка</figcaption></figure><figure class="slide"><img src="img/rodzinny-3.jpg" alt="Кухня з духовкою" loading="lazy"><figcaption>Кухня з духовкою</figcaption></figure><figure class="slide"><img src="img/rodzinny-4.jpg" alt="Вітальня з диваном" loading="lazy"><figcaption>Вітальня з диваном</figcaption></figure><figure class="slide"><img src="img/rodzinny-5.jpg" alt="Ванна з пральною машиною" loading="lazy"><figcaption>Ванна з пральною машиною</figcaption></figure><figure class="slide"><img src="img/rodzinny-6.jpg" alt="Будинок і паркінг" loading="lazy"><figcaption>Будинок і паркінг</figcaption></figure></div><button type="button" class="gbtn prev" data-prev aria-label="Попереднє фото">‹</button><button type="button" class="gbtn next" data-next aria-label="Наступне фото">›</button><span class="gcount">1 / 6</span></div>
+    <div class="body">
+      <div class="top"><span class="rank">2</span><h2>Rodzinny apartament dla sześciu osób z parkingiem prywatnym</h2><a class="ext" href="https://www.booking.com/hotel/pl/rodzinny-apartament-dla-szesciu-osob.pl.html?checkin=2026-12-23&amp;checkout=2027-01-09&amp;group_adults=2&amp;group_children=3&amp;age=10&amp;age=10&amp;age=10&amp;no_rooms=1&amp;selected_currency=PLN" aria-label="Відкрити на Booking.com" title="Відкрити на Booking.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      <div class="row"><span class="price">18 176 zł</span><span>1 069 zł/ніч · 17 ночей</span><span class="site">Booking.com</span><span class="memb">після входу в акаунт може бути дешевше</span></div>
+      <div class="row"><span class="rate good"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:92%">★★★★★</span></span><b>9,2/10</b> · 35 відгуків</span></div>
+      <ul class="kv"><li><b>Спальні:</b> Батьки: велике двоспальне ліжко. Діти: 2 односпальні ліжка; третя дитина — на розкладному дивані у вітальні</li><li><b>Кухня:</b> окрема повна кухня: духовка, посудомийка, плита, мікрохвильовка; пральна машина</li><li class="good"><b>Паркінг:</b> безкоштовно, своє місце в підземному гаражі, без бронювання</li><li><b>Де:</b> Чижини біля Tauron Arena (Booking пише Гжегужки), вул. Czyżyńska 21, 3-й поверх, ліфт · ≈4 км, ≈15 хв авто; трамвай за 2 хв пішки</li></ul>
+      <div class="hl good">Найспокійніший варіант: свій гараж, близько до центру, комфорт 9,6, локація 9,7. Відгуків нижче 7 немає взагалі.</div><div class="hl bad">Троє дітей не в одній кімнаті (2 ліжка + диван у вітальні). Дорого, лише безповоротний тариф. Кухня й посуд розраховані на ~4 людей.</div>
+      <p class="note1"><b>Слабке місце:</b> Третя дитина спить на дивані у вітальні; дорого і без повернення грошей.</p>
+    </div>
+    <button type="button" class="toggle" aria-expanded="false" aria-controls="c2-more">Деталі<span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+    <div class="more" id="c2-more" hidden>
+      <ul class="facts"><li>18 176 zł (знижка 10% від 20 196) — лише безповоротний тариф з оплатою онлайн; податки включені. Після входу в акаунт може бути нижча ціна «тільки для членів».</li><li>Площа: 72 м² у картці, 60 м² в описі власника. 1 ванна з душем, 2 балкони.</li><li>Прибирання й заміна білизни під час проживання — за окрему плату; зміна дат — 100 zł.</li><li>Субоцінки: чистота 9,3 · комфорт 9,6 · локація 9,7 · ціна/якість 8,8.</li></ul>
+      <div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Свій підземний гараж</li><li>≈15 хв до центру, трамвай поруч</li><li>Висока оцінка без поганих відгуків</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Діти розділені: 2 + 1 у вітальні</li><li>≈1 070 zł/ніч, безповоротно</li><li>Мало посуду для п’ятьох</li></ul></div></div>
+      <h3 class="sub">Відгуки (переклад, скорочено)</h3>
+      <div class="hl good">Що повторюється: Повторюються лише дрібниці: старі рушники, мало посуду, малі подушки. Скарг на холод, шум, бруд чи паркінг немає.</div>
+      <p class="fmt"><b>Середні:</b></p><ul class="q"><li class="m">«Чисто, тихо й просторо для п’ятьох, але подушки малі, а кухня не на 6 людей.» <span class="src">— Сергей, 8,0, 06.2025</span></li><li class="m">«Усе гаразд, тільки рушники пора замінити на нові.» <span class="src">— Grzegorz, 8,0, 06.2026</span></li><li class="m">«Просторо й чисто, але мало чашок і не працював чайник.» <span class="src">— Małgorzata, 9,0, 12.2024</span></li><li class="m">«Не сказали, де пульт від воріт паркінгу.» <span class="src">— Motieb, 9,0, 08.2026</span></li><li class="m">«Добре, плюс — розташування.» <span class="src">— Jacek, 7,0, 05.2026</span></li></ul>
+      <p class="fmt"><b>Погані:</b> Поганих відгуків немає: найнижча оцінка 7.</p>
+      <a class="go" href="https://www.booking.com/hotel/pl/rodzinny-apartament-dla-szesciu-osob.pl.html?checkin=2026-12-23&amp;checkout=2027-01-09&amp;group_adults=2&amp;group_children=3&amp;age=10&amp;age=10&amp;age=10&amp;no_rooms=1&amp;selected_currency=PLN">Відкрити на Booking.com ↗</a>
+    </div>
+  </article><article class="card" id="c3">
+    <div class="gallery" data-gal><div class="track" tabindex="0" aria-label="Фото, гортай"><figure class="slide"><img src="img/green-1.jpg" alt="Спальня" loading="lazy"><figcaption>Спальня</figcaption></figure><figure class="slide"><img src="img/green-2.jpg" alt="Розкладний диван" loading="lazy"><figcaption>Розкладний диван</figcaption></figure><figure class="slide"><img src="img/green-3.jpg" alt="Кухня зі столом" loading="lazy"><figcaption>Кухня зі столом</figcaption></figure><figure class="slide"><img src="img/green-4.jpg" alt="Тераса" loading="lazy"><figcaption>Тераса</figcaption></figure><figure class="slide"><img src="img/green-5.jpg" alt="Ванна" loading="lazy"><figcaption>Ванна</figcaption></figure><figure class="slide"><img src="img/green-6.jpg" alt="Будинок" loading="lazy"><figcaption>Будинок</figcaption></figure></div><button type="button" class="gbtn prev" data-prev aria-label="Попереднє фото">‹</button><button type="button" class="gbtn next" data-next aria-label="Наступне фото">›</button><span class="gcount">1 / 6</span></div>
+    <div class="body">
+      <div class="top"><span class="rank">3</span><h2>GreenApartament</h2><a class="ext" href="https://www.booking.com/hotel/pl/greenapartament.pl.html?checkin=2026-12-23&amp;checkout=2027-01-09&amp;group_adults=2&amp;group_children=3&amp;age=10&amp;age=10&amp;age=10&amp;no_rooms=1&amp;selected_currency=PLN" aria-label="Відкрити на Booking.com" title="Відкрити на Booking.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      <div class="row"><span class="price">7 872 zł</span><span>463 zł/ніч · 17 ночей</span><span class="site">Booking.com</span><span class="memb">після входу в акаунт може бути дешевше</span></div>
+      <div class="row"><span class="rate mid"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:83%">★★★★★</span></span><b>8,3/10</b> · 30 відгуків</span></div>
+      <ul class="kv"><li><b>Спальні:</b> Батьки: велике двоспальне ліжко. Діти: кімната-вітальня з великим двоспальним ліжком + розкладним диваном</li><li><b>Кухня:</b> повна: плита, посудомийка, мікрохвильовка, кавоварка, тостер; пральна машина (духовка не вказана)</li><li class="good"><b>Паркінг:</b> безкоштовно, приватний на території, треба забронювати; буває повний</li><li><b>Де:</b> Prądnik Biały, біля ст. Kraków Łobzów, вул. Pod Fortem 3, ліфт, тераса ≈15 м² · ≈3 км, ≈10–15 хв авто (≈25 хв пішки)</li></ul>
+      <div class="hl good">Найдешевший (463 zł/ніч), найближче до центру з цієї п’ятірки, свій безкоштовний паркінг, безкоштовне скасування до 18.12.</div><div class="hl bad">Чистота 7,6: скарги на бруд і зношеність повторюються (6+ відгуків) — старі меблі й посуд, скрипучі ліжка. Гість у грудні: було холодно, поки не прогріли радіатори.</div>
+      <p class="note1"><b>Слабке місце:</b> Квартира зношена, гості регулярно скаржаться на чистоту.</p>
+    </div>
+    <button type="button" class="toggle" aria-expanded="false" aria-controls="c3-more">Деталі<span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+    <div class="more" id="c3-more" hidden>
+      <ul class="facts"><li>7 872 zł (знижка 10% від 8 769), збори включені; безкоштовне скасування до 18.12.2026, оплата до 16.12. Після входу в акаунт показує ще нижчу ціну «тільки для членів».</li><li>45 м², 1 ванна, опалення, без кондиціонера.</li><li>Друга «спальня» — це кімната-вітальня з ліжком і диваном: діти там, окремої вітальні немає.</li><li>Поза платною зоною паркування; є й вуличні місця. Двічі писали, що паркінг був повний.</li><li>Субоцінки: чистота 7,6 · комфорт 7,8 · локація 9,1 · ціна/якість 8,2 · персонал 9,5.</li></ul>
+      <div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Найдешевше, з безкоштовним скасуванням</li><li>≈3 км до центру</li><li>Свій безкоштовний паркінг</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Чистота 7,6, зношено</li><li>Скрипучі ліжка</li><li>Взимку може бути холодно</li></ul></div></div>
+      <h3 class="sub">Відгуки (переклад, скорочено)</h3>
+      <div class="hl bad">Що повторюється: Повторюються бруд і зношеність (6+), холод узимку (1) і повний паркінг (2).</div>
+      <p class="fmt"><b>Середні:</b></p><ul class="q"><li class="m">«Добре обладнано, але холодно — тепло стало лише наступного дня; не найчистіше.» <span class="src">— Marek, 7,0, 12.2025</span></li><li class="m">«Паркінг і локація добрі, але брудно й старі меблі.» <span class="src">— Piotr, 7,0, 07.2025</span></li><li class="m">«Тихий район, трамвай близько, але неприємний запах і скрипуче ліжко.» <span class="src">— Макарова, 7,0, 08.2026</span></li><li class="m">«Паркінг є, але чистота могла б бути кращою, і паркінг був повний.» <span class="src">— Skachi, 7,0, 03.2026</span></li><li class="m">«Зручна локація, привітний господар, але квартира потребує оновлення.» <span class="src">— Karolina, 8,0, 07.2024</span></li></ul>
+      <p class="fmt"><b>Погані:</b> Інших оцінок нижче 6 немає.</p><ul class="q"><li class="n">«Брудно, старий посуд, скрипуче ліжко з продавленим матрацом, занедбана ванна.» <span class="src">— Katarzyna, 2,0, 01.2025</span></li><li class="n">«Чистоти немає взагалі.» <span class="src">— Olena, 6,0, 08.2025</span></li></ul>
+      <a class="go" href="https://www.booking.com/hotel/pl/greenapartament.pl.html?checkin=2026-12-23&amp;checkout=2027-01-09&amp;group_adults=2&amp;group_children=3&amp;age=10&amp;age=10&amp;age=10&amp;no_rooms=1&amp;selected_currency=PLN">Відкрити на Booking.com ↗</a>
+    </div>
+  </article><article class="card" id="c4">
+    <div class="gallery" data-gal><div class="track" tabindex="0" aria-label="Фото, гортай"><figure class="slide"><img src="img/giebultow-1.jpg" alt="Вітальня" loading="lazy"><figcaption>Вітальня</figcaption></figure><figure class="slide"><img src="img/giebultow-2.jpg" alt="Кухня під скосом" loading="lazy"><figcaption>Кухня під скосом</figcaption></figure><figure class="slide"><img src="img/giebultow-3.jpg" alt="Спальня" loading="lazy"><figcaption>Спальня</figcaption></figure><figure class="slide"><img src="img/giebultow-4.jpg" alt="Їдальня і сходи" loading="lazy"><figcaption>Їдальня і сходи</figcaption></figure><figure class="slide"><img src="img/giebultow-5.jpg" alt="Ванна" loading="lazy"><figcaption>Ванна</figcaption></figure><figure class="slide"><img src="img/giebultow-6.jpg" alt="Будинок серед зелені" loading="lazy"><figcaption>Будинок серед зелені</figcaption></figure></div><button type="button" class="gbtn prev" data-prev aria-label="Попереднє фото">‹</button><button type="button" class="gbtn next" data-next aria-label="Наступне фото">›</button><span class="gcount">1 / 6</span></div>
+    <div class="body">
+      <div class="top"><span class="rank">4</span><h2>Apartament 294 W Cieniu Drzew by BookingHost</h2><a class="ext" href="https://www.booking.com/hotel/pl/apartament-294-w-cieniu-drzew.pl.html?checkin=2026-12-23&amp;checkout=2027-01-09&amp;group_adults=2&amp;group_children=3&amp;age=10&amp;age=10&amp;age=10&amp;no_rooms=1&amp;selected_currency=PLN" aria-label="Відкрити на Booking.com" title="Відкрити на Booking.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      <div class="row"><span class="price">9 440 zł</span><span>555 zł/ніч · 17 ночей</span><span class="site">Booking.com</span><span class="memb">після входу в акаунт може бути дешевше</span></div>
+      <div class="row"><span class="rate good"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:98%">★★★★★</span></span><b>9,8/10</b> · 19 відгуків</span></div>
+      <ul class="kv"><li><b>Спальні:</b> Діти: спальня з двоспальним + односпальним ліжком. Батьки: друга «спальня» — футон (схоже, антресоль над сходами) або розкладний диван у вітальні</li><li><b>Кухня:</b> кухня: духовка, посудомийка, холодильник, кавоварка; пральна машина</li><li class="good"><b>Паркінг:</b> безкоштовно, приватний на ділянці, без бронювання</li><li><b>Де:</b> Giebułtów (гміна Zielonki), передмістя на північ; мансарда приватного будинку з садом · ≈11 км, ≈20–25 хв авто</li></ul>
+      <div class="hl good">Найвищий рейтинг (9,8; чистота 9,9, господарі 10), 88 м², сад і тиша, свій паркінг, безкоштовне скасування до 18.12.</div><div class="hl bad">Батькам немає нормального ліжка: футон або диван. Лише 19 відгуків. Мансарда зі скосами й крутими сходами; без авто нікуди.</div>
+      <p class="note1"><b>Слабке місце:</b> Дорослі сплять на футоні або дивані.</p>
+    </div>
+    <button type="button" class="toggle" aria-expanded="false" aria-controls="c4-more">Деталі<span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+    <div class="more" id="c4-more" hidden>
+      <ul class="facts"><li>9 440 zł (знижка 11% від 10 550), збори включені; безкоштовне скасування до 18.12.2026, оплата не раніше 16.12. Genius після входу — ще ~10%. Можлива застава за шкоду до 400 zł.</li><li>88 м², 1 ванна, опалення й кондиціонер.</li><li>Футон на антресолі видно лише на фото — не підтверджено.</li><li>Субоцінки: чистота 9,9 · комфорт 9,9 · локація 9,1 · ціна/якість 9,8 · персонал 10.</li><li>Аеропорт Балице — 13 км.</li></ul>
+      <div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Рейтинг 9,8, дуже чисто</li><li>Сад, тиша, 88 м²</li><li>Свій паркінг, дешево</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Батьки на футоні/дивані</li><li>Мало відгуків (19)</li><li>Мансарда, круті сходи</li></ul></div></div>
+      <h3 class="sub">Відгуки (переклад, скорочено)</h3>
+      <div class="hl good">Що повторюється: Скарг, що повторюються, немає. Двічі: без авто незручно і тісно маневрувати на паркінгу.</div>
+      <p class="fmt"><b>Середні:</b></p><ul class="q"><li class="m">«Близько до аеропорту, до Ринку 24 хв, усе відмінно.» <span class="src">— Abdulla, 8,0, 10.2025</span></li><li class="m">«Дуже затишно й продумано, господарі дуже допомагали.» <span class="src">— Lina, 9,0, 08.2026</span></li><li class="m">«Мало місця для маневру на паркуванні.» <span class="src">— Adam, 10, 08.2026</span></li><li class="m">«Без власного авто дістатися незручно.» <span class="src">— Joanna, 10, 09.2026</span></li></ul>
+      <p class="fmt"><b>Погані:</b> Середніх і поганих відгуків немає: усі 19 оцінок від 8,0 до 10.</p>
+      <a class="go" href="https://www.booking.com/hotel/pl/apartament-294-w-cieniu-drzew.pl.html?checkin=2026-12-23&amp;checkout=2027-01-09&amp;group_adults=2&amp;group_children=3&amp;age=10&amp;age=10&amp;age=10&amp;no_rooms=1&amp;selected_currency=PLN">Відкрити на Booking.com ↗</a>
+    </div>
+  </article><article class="card" id="c5">
+    <div class="gallery" data-gal><div class="track" tabindex="0" aria-label="Фото, гортай"><figure class="slide"><img src="img/stawowa-1.jpg" alt="Вітальня, диван" loading="lazy"><figcaption>Вітальня, диван</figcaption></figure><figure class="slide"><img src="img/stawowa-2.jpg" alt="Вітальня" loading="lazy"><figcaption>Вітальня</figcaption></figure><figure class="slide"><img src="img/stawowa-3.jpg" alt="Спальня" loading="lazy"><figcaption>Спальня</figcaption></figure><figure class="slide"><img src="img/stawowa-4.jpg" alt="Обідня зона" loading="lazy"><figcaption>Обідня зона</figcaption></figure><figure class="slide"><img src="img/stawowa-5.jpg" alt="Приватна сауна" loading="lazy"><figcaption>Приватна сауна</figcaption></figure><figure class="slide"><img src="img/stawowa-6.jpg" alt="Підземний гараж" loading="lazy"><figcaption>Підземний гараж</figcaption></figure></div><button type="button" class="gbtn prev" data-prev aria-label="Попереднє фото">‹</button><button type="button" class="gbtn next" data-next aria-label="Наступне фото">›</button><span class="gcount">1 / 6</span></div>
+    <div class="body">
+      <div class="top"><span class="rank">5</span><h2>Stawowa PREMIUM apartament — garaż i sauna</h2><a class="ext" href="https://www.airbnb.pl/rooms/18422215?check_in=2026-12-23&amp;check_out=2027-01-09&amp;adults=2&amp;children=3&amp;currency=PLN" aria-label="Відкрити на Airbnb" title="Відкрити на Airbnb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      <div class="row"><span class="price">22 459 zł</span><span>1 321 zł/ніч · 17 ночей</span><span class="site">Airbnb</span></div>
+      <div class="row"><span class="rate good"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:97%">★★★★★</span></span><b>4,86/5</b> · 228 відгуків</span></div>
+      <ul class="kv"><li><b>Спальні:</b> Діти: 2 односпальні ліжка + третя на розкладному дивані у вітальні (господар пише, що ліжка можна переставити — не підтверджено). Батьки: велике ліжко</li><li><b>Кухня:</b> повна: духовка, посудомийка, мікрохвильовка, кавоварка; пральна машина з сушаркою</li><li class="good"><b>Паркінг:</b> безкоштовно, місце в підземному гаражі (ліфт), без бронювання</li><li><b>Де:</b> Bronowice, біля ТЦ Bronowice (захід Кракова), закритий комплекс · ≈7 км, ≈20–25 хв авто</li></ul>
+      <div class="hl good">Найбільше відгуків (228), гараж, приватна сауна, 2 тераси, 69 м², дитячі речі й майданчик у комплексі. Безкоштовне скасування до 22.12.</div><div class="hl bad">Найдорожчий. Повторюються: складний вхід (багато кодів, чип гаража раз не спрацював), чистота не завжди, шум літаків. Кондиціонер лише у вітальні.</div>
+      <p class="note1"><b>Слабке місце:</b> Дорого, і є свіжі скарги на чистоту та коди на вході.</p>
+    </div>
+    <button type="button" class="toggle" aria-expanded="false" aria-controls="c5-more">Деталі<span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+    <div class="more" id="c5-more" hidden>
+      <ul class="facts"><li>17 × 1 335,79 zł − знижка за ранню бронь 249,50 = 22 459 zł разом; плати за прибирання чи сервісного збору в розрахунку немає. Туристичний податок не показано.</li><li>69 м², 1 ванна, приватна сауна, 2 великі тераси, кондиціонер лише у вітальні.</li><li>Є дитяче ліжечко, стільчик, іграшки, ігри; дитмайданчик у комплексі.</li><li>Субоцінки: чистота 4,8 · точність 4,9 · заселення 4,9 · локація 4,8 · ціна/якість 4,8.</li></ul>
+      <div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Гараж + сауна + тераси</li><li>228 відгуків, 4,86</li><li>Дитячі речі, майданчик</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>≈1 320 zł/ніч</li><li>Складні коди на вході</li><li>Шум літаків, далеко від центру</li></ul></div></div>
+      <h3 class="sub">Відгуки (переклад, скорочено)</h3>
+      <div class="hl bad">Що повторюється: Повторюються складний вхід (коди, ворота, чип гаража), чистота не завжди (волосся, пил) і шум літаків.</div>
+      <p class="fmt"><b>Середні:</b></p><ul class="q"><li class="m">«Тераса й сауна чудові, але спальні малі й задушливі, заважають літаки.» <span class="src">— Magdalena, 4★, 09.2026</span></li><li class="m">«Гарна квартира, але на ліжках чимало волосся; далеко від центру.» <span class="src">— Michal, 4★, 07.2026</span></li><li class="m">«Паркінг і сауна — мрія, але було не дуже чисто.» <span class="src">— Jan Philipp, 4★, 03.2026</span></li><li class="m">«Код від воріт не працював, щоразу хтось мусив пускати.» <span class="src">— Agatka, 5★, 09.2026</span></li><li class="m">«Кондиціонер лише у вітальні — у спеку важко спати.» <span class="src">— Nouf, 4★, 08.2026</span></li></ul>
+      <p class="fmt"><b>Погані:</b> </p><ul class="q"><li class="n">«Зношено, брудна підлога, павутиння, рушники й посуд нечисті.» <span class="src">— Ali, 1★, 11.2025</span></li><li class="n">«Пил, плями на наволочці; чип не відчиняв гараж — перелазили через огорожу.» <span class="src">— Adam, 1★, 10.2025</span></li><li class="n">«Постіль мала й пахла, багато пуху.» <span class="src">— Χρυσοβαλάντης, 4★, 01.2025</span></li><li class="n">«Гарно, але потрапити важко — коди як лабіринт.» <span class="src">— Metab, 4★, 09.2026</span></li></ul>
+      <a class="go" href="https://www.airbnb.pl/rooms/18422215?check_in=2026-12-23&amp;check_out=2027-01-09&amp;adults=2&amp;children=3&amp;currency=PLN">Відкрити на Airbnb ↗</a>
+    </div>
+  </article>
+  <section class="card" style="grid-template-columns:1fr"><div class="body"><h2>Що відкинув і чому</h2><ul class="kv">
+    <li><b>Airbnb, зайняті на наші дати:</b> Househost Retoryka (4,96·100), True Blue (4,88·92, вільно лише 23.12–02.01), Highlander 60 (5,0·29, вільно з 30.12; діти разом), 100 m² Fabryczna City (4,93·28, вільно з 28.12), «Pokój zabaw» Kazimierz (ще й паркінг 100 zł/добу), Boho House Zabierzów. Nowoczesny Apartament Łobzowska (4,96·119) — лише до 08.01 і без свого паркінгу.</li>
+    <li><b>Heyrent (Booking):</b> Eklsuzywny Apartament Dębniki (12 579 zł, 8,9) і Tauron Arena Premium (14 478 zł, 8,1) — діти лише на диванах і повторювані скарги на списання грошей після виїзду («тварини», «бруд», до 280 EUR). Osiedle Avia і Felińskiego — друга кімната з диваном або без місця для 3 дітей, скарги на оператора.</li>
+    <li><b>Łagiewniki Apartments (9,4·62):</b> 19 363 zł — це дві окремі однокімнатні квартири, не одна.</li>
+    <li><b>Rydlówka 44 (Airbnb, 4,51):</b> діти лише на скрипучих розкладних диванах, вузький в’їзд у гараж, скарги сусідів на шум дітей.</li>
+    <li><b>Передмістя:</b> Luna Et Sol Rząska — 26 228 zł і немає кімнати на 3 дітей; Salt Mine Bochnia — ≈40 хв; Villa Kozikowka — 31–36 тис. zł, 5–7 відгуків.</li>
+  </ul></div></section>
+  <footer>Пошук 06.12.2026 без входу в акаунт, ціни в PLN з усіма зборами, які показав сайт (туристичний податок на Airbnb не показано). Ціни й наявність змінюються щодня, на свята — швидко. Booking: вік дітей 10 років; там, де позначено, після входу може бути нижча ціна «тільки для членів». Нічого не бронював і не писав господарям. Час до Ринку — оцінка за відстанню, без заторів.</footer>
+</div>
+<script>(function () {
+  function setOpen(btn, open) {
+    var more = document.getElementById(btn.getAttribute('aria-controls'));
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    more.hidden = !open;
+  }
+  document.querySelectorAll('.toggle').forEach(function (btn) {
+    btn.addEventListener('click', function () { setOpen(btn, btn.getAttribute('aria-expanded') !== 'true'); });
+  });
+  var all = document.querySelector('[data-all]');
+  if (all) all.addEventListener('click', function () {
+    var btns = document.querySelectorAll('.toggle');
+    var open = [].some.call(btns, function (b) { return b.getAttribute('aria-expanded') !== 'true'; });
+    btns.forEach(function (b) { setOpen(b, open); });
+    all.setAttribute('aria-pressed', open ? 'true' : 'false'); all.setAttribute('aria-label', open ? 'Згорнути всі картки' : 'Розгорнути всі картки'); all.title = open ? 'Згорнути всі' : 'Розгорнути всі';
+  });
+  document.querySelectorAll('[data-gal]').forEach(function (g) {
+    var track = g.querySelector('.track'), slides = track.children, prev = g.querySelector('[data-prev]'), next = g.querySelector('[data-next]'), count = g.querySelector('.gcount'), cur = 0;
+    function show(i) { cur = i; count.textContent = (i + 1) + ' / ' + slides.length; prev.disabled = i === 0; next.disabled = i === slides.length - 1; }
+    // Snap index from scroll position, so a finger swipe updates the counter too.
+    function fromScroll() { var best = 0, d = Infinity; for (var i = 0; i < slides.length; i++) { var x = Math.abs(slides[i].offsetLeft - track.scrollLeft); if (x < d) { d = x; best = i; } } show(best); }
+    function go(step) { var i = Math.max(0, Math.min(slides.length - 1, cur + step)); show(i); track.scrollTo({ left: slides[i].offsetLeft, behavior: 'smooth' }); }
+    prev.addEventListener('click', function () { go(-1); });
+    next.addEventListener('click', function () { go(1); });
+    track.addEventListener('keydown', function (e) { if (e.key === 'ArrowRight') { e.preventDefault(); go(1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); } });
+    var t; track.addEventListener('scroll', function () { clearTimeout(t); t = setTimeout(fromScroll, 120); }, { passive: true });
+    show(0);
+  });
+  window.addEventListener('beforeprint', function () { document.querySelectorAll('.more').forEach(function (m) { m.hidden = false; }); });
+})();
+</script>
+
+</body>
+</html>
