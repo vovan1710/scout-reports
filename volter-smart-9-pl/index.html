@@ -53,6 +53,17 @@
   .cons { margin: 0; font-size: .86rem; color: var(--bad); padding-left: 1.1em; }
   .go { font-weight: 600; font-size: .88rem; color: var(--link); text-decoration: none; }
   .go:hover { text-decoration: underline; }
+  .toggle { grid-column: 1 / -1; display: flex; align-items: center; justify-content: center; gap: 4px; width: 100%; min-height: 36px; margin-top: 4px; padding: 5px 14px; background: var(--bg); color: var(--link); border: 1px solid var(--line); border-radius: 8px; font-weight: 600; font-size: .88rem; font-family: inherit; cursor: pointer; }
+  .toggle:hover { border-color: var(--link); }
+  .toggle .t-close, .toggle[aria-expanded="true"] .t-open { display: none; }
+  .toggle[aria-expanded="true"] .t-close { display: inline; }
+  .chev { display: inline-grid; place-items: center; }
+  .chev svg { width: 22px; height: 22px; transition: transform .2s; }
+  .toggle[aria-expanded="true"] .chev svg { transform: rotate(180deg); }
+  .more { grid-column: 1 / -1; display: grid; gap: 8px; font-size: .88rem; min-width: 0; }
+  .more[hidden] { display: none; }
+  .sum { font-size: .9rem; }
+  button:focus-visible, a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
   footer { font-size: .8rem; color: var(--muted); display: grid; gap: 4px; margin-top: 8px; }
   footer p { margin: 0; }
   @media (max-width: 620px) {
@@ -97,6 +108,12 @@
       <div class="top"><span class="rank">1</span><h2>Kemot MSER-15000 (URZ3426-15K)</h2><span class="badge">Мій вибір</span></div>
       <div class="rate">Рейтинг: на morele відгуків немає (0)</div>
       <div class="specs"><span>сервоприводний</span><span>15 кВА (у Вт не вказано)</span><span>1 фаза</span><span>вхід 140–300 В</span><span>±3 %</span><span>швидкодія: невідомо</span><span>монтаж: невідомо</span></div>
+      <div class="sum"><b>Разом до Кракова:</b> 2 100 zł · 23 179 грн (доставка 0 zł · 0 грн) · <span class="yes">є</span>, ~ср 16.12</div>
+      <ul class="cons"><li>Не працює нижче 140 В (Smart-9 тримає 110 В)</li><li>Сервопривід повільний і шумний; потужність більша, ніж треба (і корпус більший)</li></ul>
+      <a class="go" href="https://www.morele.net/kemot-automatyczny-stabilizator-napiecia-mser-15000-15000-va-serwomotor-urz3426-15k-14103446/" target="_blank" rel="noopener">Відкрити на morele.net ↗</a>
+    </div>
+    <button type="button" class="toggle" aria-expanded="false" aria-controls="c1-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+    <div class="more" id="c1-more" hidden>
       <dl class="del">
         <dt>Доставка до Кракова</dt><dd><span class="yes">так</span> (morele, по всій Польщі)</dd>
         <dt>Ціна</dt><dd class="price">2 100 zł <span class="uah">· 23 179 грн</span></dd>
@@ -105,8 +122,6 @@
         <dt>Наявність</dt><dd><span class="yes">є</span>: «Zamów teraz, aby odebrać za ok. 7 dni (środa)» → ~ср 16.12</dd>
       </dl>
       <p class="close"><b>Наскільки близько:</b> з усіх, що реально є в наявності, найкраще тримає високу напругу (до 300 В) і має запас потужності. Точність ±3 % проти ±0,5 %.</p>
-      <ul class="cons"><li>Не працює нижче 140 В (Smart-9 тримає 110 В)</li><li>Сервопривід повільний і шумний; потужність більша, ніж треба (і корпус більший)</li></ul>
-      <a class="go" href="https://www.morele.net/kemot-automatyczny-stabilizator-napiecia-mser-15000-15000-va-serwomotor-urz3426-15k-14103446/" target="_blank" rel="noopener">Відкрити на morele.net ↗</a>
     </div>
   </article>
 
@@ -116,6 +131,12 @@
       <div class="top"><span class="rank">2</span><h2>Volt Polska AVR PRO 10000VA 3% SERVO (5AVRZP9100)</h2><span class="badge w">на замовлення</span></div>
       <div class="rate">Рейтинг: магазин не показує</div>
       <div class="specs"><span>сервоприводний</span><span>10 кВА</span><span>1 фаза</span><span>вхід 100–260 В*</span><span>±3 %</span><span>швидкодія: невідомо</span><span>монтаж: невідомо</span><span>~24 кг у пакуванні</span></div>
+      <div class="sum"><b>Разом до Кракова:</b> ≥ 1 337 zł · ≥ 14 759 грн (доставка <span class="unk">невідома</span>) · <span class="unk">на замовлення</span></div>
+      <ul class="cons"><li>Верхня межа 260 В: при перенапрузі (наприклад від сусідських СЕС) відключиться раніше</li><li>*діапазон з даташиту виробника, не зі сторінки магазину</li></ul>
+      <a class="go" href="https://onninen.pl/produkt/VOLT-Stabilizator-napiecia-AVR-PRO-10000VA-3-SERVO-5AVRZP9100,348676" target="_blank" rel="noopener">Відкрити на onninen.pl ↗</a>
+    </div>
+    <button type="button" class="toggle" aria-expanded="false" aria-controls="c2-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+    <div class="more" id="c2-more" hidden>
       <dl class="del">
         <dt>Доставка до Кракова</dt><dd><span class="yes">так</span> (Onninen, оптовий магазин у PL; є й філії)</dd>
         <dt>Ціна</dt><dd class="price">1 337,18 zł <span class="uah">· 14 759 грн</span></dd>
@@ -124,8 +145,6 @@
         <dt>Наявність</dt><dd><span class="unk">«na zamówienie»</span>: дату не вказано</dd>
       </dl>
       <p class="close"><b>Наскільки близько:</b> найнижчий поріг знизу (100 В) і найдешевший. Але зверху лише 260 В.</p>
-      <ul class="cons"><li>Верхня межа 260 В: при перенапрузі (наприклад від сусідських СЕС) відключиться раніше</li><li>*діапазон з даташиту виробника, не зі сторінки магазину</li></ul>
-      <a class="go" href="https://onninen.pl/produkt/VOLT-Stabilizator-napiecia-AVR-PRO-10000VA-3-SERVO-5AVRZP9100,348676" target="_blank" rel="noopener">Відкрити на onninen.pl ↗</a>
     </div>
   </article>
 
@@ -135,6 +154,12 @@
       <div class="top"><span class="rank">3</span><h2>Delta SO-HO 10 kVA (M-D-SO-HO-10-2300)</h2><span class="badge w">на замовлення</span></div>
       <div class="rate">Рейтинг: відгуків немає</div>
       <div class="specs"><span>сервоприводний</span><span>10 кВА</span><span>1 фаза</span><span>вхід 180–270 В</span><span>±2 %</span><span>~90 В/с</span><span>монтаж: невідомо</span><span>~43 кг</span></div>
+      <div class="sum"><b>Разом до Кракова:</b> ≥ 1 981 zł · ≥ 21 865 грн (доставка від 12,99 zł · 143 грн) · <span class="unk">на замовлення</span></div>
+      <ul class="cons"><li>Нижче 180 В не стабілізує</li><li>Важкий (43 кг), підлоговий за вагою</li></ul>
+      <a class="go" href="https://abcelektro.pl/34359-stabilizator-napiecia-jednofazowy-180-270-v-ac-230-v-ac-2-10-kva-so-ho.html" target="_blank" rel="noopener">Відкрити на abcelektro.pl ↗</a>
+    </div>
+    <button type="button" class="toggle" aria-expanded="false" aria-controls="c3-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+    <div class="more" id="c3-more" hidden>
       <dl class="del">
         <dt>Доставка до Кракова</dt><dd><span class="yes">так</span> (abcelektro.pl, Польща)</dd>
         <dt>Ціна</dt><dd class="price">1 968 zł <span class="uah">· 21 722 грн</span></dd>
@@ -143,8 +168,6 @@
         <dt>Наявність</dt><dd><span class="unk">«Na zamówienie»</span>: дату не вказано</dd>
       </dl>
       <p class="close"><b>Наскільки близько:</b> найточніший серед доступних (±2 %), але вузький вхід.</p>
-      <ul class="cons"><li>Нижче 180 В не стабілізує</li><li>Важкий (43 кг), підлоговий за вагою</li></ul>
-      <a class="go" href="https://abcelektro.pl/34359-stabilizator-napiecia-jednofazowy-180-270-v-ac-230-v-ac-2-10-kva-so-ho.html" target="_blank" rel="noopener">Відкрити на abcelektro.pl ↗</a>
     </div>
   </article>
 
@@ -154,6 +177,12 @@
       <div class="top"><span class="rank">4</span><h2>Stabilizator 10 kVA przemysłowy 1/1 faza (бренд не вказано)</h2><span class="badge w">наявність невідома</span></div>
       <div class="rate">Рейтинг: магазин не показує</div>
       <div class="specs"><span>сервоприводний</span><span>10 кВА</span><span>1 фаза</span><span>±2 % при 160–250 В</span><span>працює 90–285 В</span><span>монтаж: невідомо</span><span>~55 кг</span></div>
+      <div class="sum"><b>Разом до Кракова:</b> ≥ 2 669 zł · ≥ 29 459 грн (доставка <span class="unk">невідома</span>) · <span class="unk">наявність не вказана</span></div>
+      <ul class="cons"><li>Найдорожчий і найважчий (55 кг)</li><li>Бренд не вказано; фото спільне для всієї серії</li></ul>
+      <a class="go" href="https://www.zasilaczups.pl/170,stabilizator-10kva-przemyslowy.html" target="_blank" rel="noopener">Відкрити на zasilaczups.pl ↗</a>
+    </div>
+    <button type="button" class="toggle" aria-expanded="false" aria-controls="c4-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+    <div class="more" id="c4-more" hidden>
       <dl class="del">
         <dt>Доставка до Кракова</dt><dd><span class="yes">так</span>, найімовірніше (zasilaczups.pl, Польща)</dd>
         <dt>Ціна</dt><dd class="price">2 669 zł <span class="uah">· 29 459 грн</span></dd>
@@ -162,8 +191,6 @@
         <dt>Наявність</dt><dd><span class="unk">не вказано</span>: на сторінці лише ціна й «Do koszyka»</dd>
       </dl>
       <p class="close"><b>Наскільки близько:</b> найширший робочий діапазон (90–285 В), але ±2 % лише при 160–250 В.</p>
-      <ul class="cons"><li>Найдорожчий і найважчий (55 кг)</li><li>Бренд не вказано; фото спільне для всієї серії</li></ul>
-      <a class="go" href="https://www.zasilaczups.pl/170,stabilizator-10kva-przemyslowy.html" target="_blank" rel="noopener">Відкрити на zasilaczups.pl ↗</a>
     </div>
   </article>
 
@@ -173,6 +200,12 @@
       <div class="top"><span class="rank">5</span><h2>Stabilizator napięcia automatyczny 10 kVA (LP TND)</h2><span class="badge w">закінчується</span></div>
       <div class="rate">Рейтинг: відгуків немає</div>
       <div class="specs"><span>тип не вказано</span><span>10 кВА (в описі 15)</span><span>1 фаза</span><span>вхід 230 В ±20 % (~184–276 В)</span><span>±2,5 %</span><span>45 А</span><span>монтаж: невідомо</span></div>
+      <div class="sum"><b>Разом до Кракова:</b> 1 625 zł · 17 936 грн (доставка 25 zł · 276 грн) · <span class="unk">закінчується</span>, відправка за 3 дні</div>
+      <ul class="cons"><li>У назві 10 кВА, в описі модель LP TND 15 кВА</li><li>Тип регулювання не вказано; вхід лише ±20 %</li></ul>
+      <a class="go" href="https://powercnc.pl/pl/p/Stabilizator-napiecia-automatyczny-10-kVA/1330" target="_blank" rel="noopener">Відкрити на powercnc.pl ↗</a>
+    </div>
+    <button type="button" class="toggle" aria-expanded="false" aria-controls="c5-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+    <div class="more" id="c5-more" hidden>
       <dl class="del">
         <dt>Доставка до Кракова</dt><dd><span class="yes">так</span> (powercnc.pl, кур’єр по PL)</dd>
         <dt>Ціна</dt><dd class="price">1 600 zł <span class="uah">· 17 660 грн</span></dd>
@@ -181,8 +214,6 @@
         <dt>Наявність</dt><dd><span class="unk">«na wyczerpaniu», «Wysyłka w: 3 dni»</span> → приблизно до 15–16.12 (оцінка)</dd>
       </dl>
       <p class="close"><b>Наскільки близько:</b> дешево і швидко, але вузький вхід і суперечливі дані.</p>
-      <ul class="cons"><li>У назві 10 кВА, в описі модель LP TND 15 кВА</li><li>Тип регулювання не вказано; вхід лише ±20 %</li></ul>
-      <a class="go" href="https://powercnc.pl/pl/p/Stabilizator-napiecia-automatyczny-10-kVA/1330" target="_blank" rel="noopener">Відкрити на powercnc.pl ↗</a>
     </div>
   </article>
 
@@ -194,6 +225,12 @@
       <div class="top"><h2>VOLTER Smart-9</h2><span class="badge b">не возять у Польщу</span></div>
       <div class="rate"><span class="stars">★★★★★</span> 5,0 · 6 відгуків (volter.ua)</div>
       <div class="specs"><span>інверторний</span><span>9 кВт / 11,7 кВА</span><span>110–380 В (за доплату 60–380 В)</span><span>±0,5 %</span><span>1 мс</span><span>настінний</span><span>13,9 кг</span></div>
+      <div class="sum"><b>До Кракова:</b> <span class="no">не возять</span> · 61 320 грн · 5 556 zł без доставки · передзамовлення 2–4 тиж.</div>
+      <ul class="cons"><li>Не купити в PL; гарантія й сервіс лише в Україні</li><li>При 110 В дає лише 4,4 кВт</li></ul>
+      <a class="go" href="https://volter.ua/product/volter-smart-9/" target="_blank" rel="noopener">volter.ua ↗</a> · <a class="go" href="https://prosun.in.ua/stabilizatory/volter-smart-9/" target="_blank" rel="noopener">prosun.in.ua ↗</a> · <a class="go" href="https://e-katalog.pl/VOLTER-SMART-9.htm" target="_blank" rel="noopener">e-katalog.pl (niedostępny) ↗</a>
+    </div>
+    <button type="button" class="toggle" aria-expanded="false" aria-controls="c6-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+    <div class="more" id="c6-more" hidden>
       <dl class="del">
         <dt>Доставка до Кракова</dt><dd><span class="no">ні</span>: volter.ua, prosun.in.ua, 220volt.com.ua возять лише по Україні</dd>
         <dt>Ціна</dt><dd>volter.ua: <span class="price">61 320 грн</span> <span class="uah">· 5 556 zł</span>; prosun / 220volt: 55 620 грн <span class="uah">· 5 039 zł</span></dd>
@@ -201,8 +238,6 @@
         <dt>Разом</dt><dd><span class="unk">невідомо</span> для Кракова</dd>
         <dt>Наявність</dt><dd>volter.ua: «Доступно для предзаказа», виготовлення 2–4 тижні; prosun: «на замовлення»; 220volt: «Немає в наявності»</dd>
       </dl>
-      <ul class="cons"><li>Не купити в PL; гарантія й сервіс лише в Україні</li><li>При 110 В дає лише 4,4 кВт</li></ul>
-      <a class="go" href="https://volter.ua/product/volter-smart-9/" target="_blank" rel="noopener">volter.ua ↗</a> · <a class="go" href="https://prosun.in.ua/stabilizatory/volter-smart-9/" target="_blank" rel="noopener">prosun.in.ua ↗</a> · <a class="go" href="https://e-katalog.pl/VOLTER-SMART-9.htm" target="_blank" rel="noopener">e-katalog.pl (niedostępny) ↗</a>
     </div>
   </article>
 
@@ -214,5 +249,17 @@
     <p>Нічого не додано в кошик, ніде не входив у акаунт.</p>
   </footer>
 </main>
+<script>(function () {
+  function setOpen(btn, open) {
+    var more = document.getElementById(btn.getAttribute('aria-controls'));
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    more.hidden = !open;
+  }
+  document.querySelectorAll('.toggle').forEach(function (btn) {
+    btn.addEventListener('click', function () { setOpen(btn, btn.getAttribute('aria-expanded') !== 'true'); });
+  });
+  window.addEventListener('beforeprint', function () { document.querySelectorAll('.more').forEach(function (m) { m.hidden = false; }); });
+})();
+</script>
 </body>
 </html>
