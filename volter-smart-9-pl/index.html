@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VOLTER Smart-9: чи є в Польщі і чим замінити</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%E2%9A%A1%3C/text%3E%3C/svg%3E">
+<style>
+  :root { --bg:#f2f5f8; --surface:#fff; --ink:#1d2228; --muted:#5b6570; --line:#d9e0e7; --accent:#3a6ea5; --amber:#a86f12; --good:#1f7a4d; --good-soft:#e2f2e7; --bad:#b3261e; --bad-soft:#fcebe9; --warn:#8f5800; --warn-soft:#fcf0d9; --link:#0b5bb7; }
+  @media (prefers-color-scheme: dark) { :root { color-scheme: dark; --bg:#13171b; --surface:#1b2127; --ink:#e6ebf0; --muted:#9ba7b3; --line:#2c353e; --accent:#7fb0e6; --amber:#e8b04a; --good:#62cf95; --good-soft:#15291f; --bad:#ff8a80; --bad-soft:#3a1714; --warn:#f0b03c; --warn-soft:#2f2410; --link:#7db4ff; } }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { background: var(--bg); color: var(--ink); font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; margin: 0; }
+  img { max-width: 100%; }
+  .wrap { max-width: 940px; margin: 0 auto; padding: 20px 16px 40px; display: grid; gap: 12px; border-top: 4px solid var(--accent); }
+  .eyebrow { font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); font-weight: 600; }
+  h1 { font-size: 1.6rem; line-height: 1.15; margin: 0; }
+  h2 { font-size: 1.1rem; margin: 0; }
+  h3.sec { font-size: .8rem; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); margin: 10px 0 0; }
+  .chips { display: flex; flex-wrap: wrap; gap: 5px; }
+  .chip { border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 2px 10px; font-size: .82rem; white-space: nowrap; }
+  .chip b { color: var(--accent); }
+  .note { background: var(--warn-soft); border-left: 3px solid var(--warn); padding: 8px 12px; border-radius: 4px; font-size: .92rem; }
+  .note.bad { background: var(--bad-soft); border-color: var(--bad); }
+  .note b { color: var(--warn); } .note.bad b { color: var(--bad); }
+  .note p { margin: 4px 0; }
+  .tbl { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; font-size: .85rem; }
+  th, td { padding: 6px 8px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+  th { font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+  td.n { white-space: nowrap; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px; display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 8px 14px; align-items: start; }
+  .card.pick { border-color: var(--good); box-shadow: 0 0 0 1px var(--good); }
+  .card.ref { border-style: dashed; }
+  .photo { width: 100%; aspect-ratio: 1; object-fit: contain; background: #fff; border-radius: 8px; border: 1px solid var(--line); display: block; }
+  .body { display: grid; gap: 6px; min-width: 0; overflow-wrap: anywhere; }
+  .top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+  .rank { font-weight: 800; color: var(--amber); font-size: 1.25rem; }
+  .badge { background: var(--good-soft); color: var(--good); border-radius: 999px; padding: 1px 9px; font-size: .75rem; font-weight: 700; }
+  .badge.w { background: var(--warn-soft); color: var(--warn); }
+  .badge.b { background: var(--bad-soft); color: var(--bad); }
+  .rate { font-size: .85rem; color: var(--muted); }
+  .stars { color: #e0a100; letter-spacing: 1px; }
+  .specs { display: flex; flex-wrap: wrap; gap: 4px; }
+  .specs span { background: var(--bg); border-radius: 6px; padding: 1px 7px; font-size: .8rem; }
+  .del { display: grid; grid-template-columns: max-content 1fr; gap: 2px 10px; font-size: .86rem; background: var(--bg); border-radius: 8px; padding: 6px 10px; margin: 0; }
+  .del dt { color: var(--muted); font-weight: 600; }
+  .del dd { margin: 0; }
+  .yes { color: var(--good); font-weight: 700; } .no { color: var(--bad); font-weight: 700; } .unk { color: var(--warn); font-weight: 700; }
+  .price { font-weight: 700; }
+  .uah { color: var(--muted); font-size: .9em; }
+  .close { margin: 0; font-size: .88rem; }
+  .cons { margin: 0; font-size: .86rem; color: var(--bad); padding-left: 1.1em; }
+  .go { font-weight: 600; font-size: .88rem; color: var(--link); text-decoration: none; }
+  .go:hover { text-decoration: underline; }
+  footer { font-size: .8rem; color: var(--muted); display: grid; gap: 4px; margin-top: 8px; }
+  footer p { margin: 0; }
+  @media (max-width: 620px) {
+    .card { grid-template-columns: 1fr; }
+    .photo { max-width: 220px; }
+    h1 { font-size: 1.35rem; }
+  }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="eyebrow">Scout · 9.12.2026 · Kraków</div>
+  <h1>Стабілізатор VOLTER Smart-9 (9 кВт): чи купити в Польщі і чим замінити</h1>
+
+  <div class="chips">
+    <span class="chip"><b>Тип:</b> інверторний (подвійне перетворення)</span>
+    <span class="chip"><b>Потужність:</b> 9 кВт / 11,7 кВА</span>
+    <span class="chip"><b>Фази:</b> 1</span>
+    <span class="chip"><b>Вхід робочий:</b> 110–380 В</span>
+    <span class="chip"><b>При 110 В:</b> лише 4,4 кВт</span>
+    <span class="chip"><b>Відключення:</b> &lt;90 В / &gt;380 В (220volt: 130 В)</span>
+    <span class="chip"><b>Точність:</b> ±0,5 %</span>
+    <span class="chip"><b>Ступені:</b> безступеневий</span>
+    <span class="chip"><b>Швидкодія:</b> 1 мс (220volt пише 20 мс)</span>
+    <span class="chip"><b>Монтаж:</b> настінний, IP20</span>
+    <span class="chip"><b>Струм:</b> 40 А</span>
+    <span class="chip"><b>Габарити:</b> 700×320×120 мм, 13,9 кг</span>
+    <span class="chip"><b>Гарантія:</b> довічна (виробник)</span>
+  </div>
+
+  <div class="note bad">
+    <p><b>Smart-9 у Польщі не продається.</b> Немає на Allegro (за пошуком), OLX, Ceneo, Amazon.pl і в EU-магазинах. e-katalog.pl має картку, але «Produkt jest niedostępny» (остання ціна 3 848 zł). Volter (volter.ua) і українські магазини возять лише по Україні. Тож замовити його з доставкою додому в Краків не можна. Можна лише купити в Україні й передати Новою Поштою (вартість і мито не перевіряв).</p>
+    <p><b>Інверторних аналогів на 9–10 кВт у польських магазинах теж немає.</b> Тому нижче найближчі сервоприводні (±2–3 %), а Smart-9 як орієнтир. Жоден із них не тримає 110 В і 380 В, як Smart-9. Вони повільніші, а підлогові ще й важчі.</p>
+    <p>Друге посилання (share.google) веде на ту саму сторінку prosun.in.ua/volter-smart-9 (реклама Google Shopping). Це та сама модель, тих самих специфікацій.</p>
+  </div>
+
+  <h3 class="sec">Коротко</h3>
+  <div class="tbl"><table>
+    <tr><th>#</th><th>Модель</th><th>Тип · вхід · точність</th><th>Ціна</th><th>Доставка</th><th>Разом</th><th>Наявність</th></tr>
+    <tr><td>1 ★</td><td>Kemot MSER-15000</td><td>серво · 140–300 В · ±3 %</td><td class="n">2 100 zł<br><span class="uah">23 179 грн</span></td><td class="n">0 zł</td><td class="n"><b>2 100 zł</b><br><span class="uah">23 179 грн</span></td><td>є, ~ср 16.12</td></tr>
+    <tr><td>2</td><td>Volt AVR PRO 10000VA SERVO</td><td>серво · 100–260 В · ±3 %</td><td class="n">1 337 zł<br><span class="uah">14 759 грн</span></td><td>невідомо</td><td>≥ 1 337 zł</td><td>на замовлення</td></tr>
+    <tr><td>3</td><td>Delta SO-HO 10 kVA</td><td>серво · 180–270 В · ±2 %</td><td class="n">1 968 zł<br><span class="uah">21 722 грн</span></td><td class="n">від 12,99 zł</td><td class="n">≥ 1 981 zł<br><span class="uah">≥ 21 865 грн</span></td><td>на замовлення</td></tr>
+    <tr><td>4</td><td>Stabilizator 10 kVA przemysłowy</td><td>серво · 90–285 (±2 % при 160–250) В</td><td class="n">2 669 zł<br><span class="uah">29 459 грн</span></td><td>невідомо</td><td>≥ 2 669 zł</td><td>не вказано</td></tr>
+    <tr><td>5</td><td>LP TND 10 kVA</td><td>тип не вказано · ~184–276 В · ±2,5 %</td><td class="n">1 600 zł<br><span class="uah">17 660 грн</span></td><td class="n">25 zł</td><td class="n"><b>1 625 zł</b><br><span class="uah">17 936 грн</span></td><td>na wyczerpaniu, відправка за 3 дні</td></tr>
+    <tr><td>—</td><td>VOLTER Smart-9</td><td>інвертор · 110–380 В · ±0,5 %</td><td class="n">61 320 грн<br><span class="uah">5 556 zł</span></td><td><span class="no">у PL не возять</span></td><td>—</td><td>передзамовлення 2–4 тиж.</td></tr>
+  </table></div>
+
+  <h3 class="sec">Варіанти в Польщі</h3>
+
+  <article class="card pick">
+    <img class="photo" src="kemot.jpg" alt="Kemot MSER-15000">
+    <div class="body">
+      <div class="top"><span class="rank">1</span><h2>Kemot MSER-15000 (URZ3426-15K)</h2><span class="badge">Мій вибір</span></div>
+      <div class="rate">Рейтинг: на morele відгуків немає (0)</div>
+      <div class="specs"><span>сервоприводний</span><span>15 кВА (у Вт не вказано)</span><span>1 фаза</span><span>вхід 140–300 В</span><span>±3 %</span><span>швидкодія: невідомо</span><span>монтаж: невідомо</span></div>
+      <dl class="del">
+        <dt>Доставка до Кракова</dt><dd><span class="yes">так</span> (morele, по всій Польщі)</dd>
+        <dt>Ціна</dt><dd class="price">2 100 zł <span class="uah">· 23 179 грн</span></dd>
+        <dt>Доставка</dt><dd>0 zł («Darmowa dostawa»)</dd>
+        <dt>Разом</dt><dd class="price">2 100 zł <span class="uah">· 23 179 грн</span></dd>
+        <dt>Наявність</dt><dd><span class="yes">є</span>: «Zamów teraz, aby odebrać za ok. 7 dni (środa)» → ~ср 16.12</dd>
+      </dl>
+      <p class="close"><b>Наскільки близько:</b> з усіх, що реально є в наявності, найкраще тримає високу напругу (до 300 В) і має запас потужності. Точність ±3 % проти ±0,5 %.</p>
+      <ul class="cons"><li>Не працює нижче 140 В (Smart-9 тримає 110 В)</li><li>Сервопривід повільний і шумний; потужність більша, ніж треба (і корпус більший)</li></ul>
+      <a class="go" href="https://www.morele.net/kemot-automatyczny-stabilizator-napiecia-mser-15000-15000-va-serwomotor-urz3426-15k-14103446/" target="_blank" rel="noopener">Відкрити на morele.net ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <img class="photo" src="volt.jpg" alt="Volt AVR PRO 10000VA SERVO">
+    <div class="body">
+      <div class="top"><span class="rank">2</span><h2>Volt Polska AVR PRO 10000VA 3% SERVO (5AVRZP9100)</h2><span class="badge w">на замовлення</span></div>
+      <div class="rate">Рейтинг: магазин не показує</div>
+      <div class="specs"><span>сервоприводний</span><span>10 кВА</span><span>1 фаза</span><span>вхід 100–260 В*</span><span>±3 %</span><span>швидкодія: невідомо</span><span>монтаж: невідомо</span><span>~24 кг у пакуванні</span></div>
+      <dl class="del">
+        <dt>Доставка до Кракова</dt><dd><span class="yes">так</span> (Onninen, оптовий магазин у PL; є й філії)</dd>
+        <dt>Ціна</dt><dd class="price">1 337,18 zł <span class="uah">· 14 759 грн</span></dd>
+        <dt>Доставка</dt><dd><span class="unk">невідомо</span>: на сторінці не вказана</dd>
+        <dt>Разом</dt><dd>≥ 1 337 zł <span class="uah">· ≥ 14 759 грн</span> + доставка</dd>
+        <dt>Наявність</dt><dd><span class="unk">«na zamówienie»</span>: дату не вказано</dd>
+      </dl>
+      <p class="close"><b>Наскільки близько:</b> найнижчий поріг знизу (100 В) і найдешевший. Але зверху лише 260 В.</p>
+      <ul class="cons"><li>Верхня межа 260 В: при перенапрузі (наприклад від сусідських СЕС) відключиться раніше</li><li>*діапазон з даташиту виробника, не зі сторінки магазину</li></ul>
+      <a class="go" href="https://onninen.pl/produkt/VOLT-Stabilizator-napiecia-AVR-PRO-10000VA-3-SERVO-5AVRZP9100,348676" target="_blank" rel="noopener">Відкрити на onninen.pl ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <img class="photo" src="delta.png" alt="Delta SO-HO 10 kVA">
+    <div class="body">
+      <div class="top"><span class="rank">3</span><h2>Delta SO-HO 10 kVA (M-D-SO-HO-10-2300)</h2><span class="badge w">на замовлення</span></div>
+      <div class="rate">Рейтинг: відгуків немає</div>
+      <div class="specs"><span>сервоприводний</span><span>10 кВА</span><span>1 фаза</span><span>вхід 180–270 В</span><span>±2 %</span><span>~90 В/с</span><span>монтаж: невідомо</span><span>~43 кг</span></div>
+      <dl class="del">
+        <dt>Доставка до Кракова</dt><dd><span class="yes">так</span> (abcelektro.pl, Польща)</dd>
+        <dt>Ціна</dt><dd class="price">1 968 zł <span class="uah">· 21 722 грн</span></dd>
+        <dt>Доставка</dt><dd>«Dostawa od 12,99 zł» <span class="uah">(143 грн)</span>; <span class="unk">для 43 кг, мабуть, дорожче — не перевірено</span></dd>
+        <dt>Разом</dt><dd>≥ 1 981 zł <span class="uah">· ≥ 21 865 грн</span></dd>
+        <dt>Наявність</dt><dd><span class="unk">«Na zamówienie»</span>: дату не вказано</dd>
+      </dl>
+      <p class="close"><b>Наскільки близько:</b> найточніший серед доступних (±2 %), але вузький вхід.</p>
+      <ul class="cons"><li>Нижче 180 В не стабілізує</li><li>Важкий (43 кг), підлоговий за вагою</li></ul>
+      <a class="go" href="https://abcelektro.pl/34359-stabilizator-napiecia-jednofazowy-180-270-v-ac-230-v-ac-2-10-kva-so-ho.html" target="_blank" rel="noopener">Відкрити на abcelektro.pl ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <img class="photo" src="bluesun.jpg" alt="Stabilizator 10 kVA przemysłowy">
+    <div class="body">
+      <div class="top"><span class="rank">4</span><h2>Stabilizator 10 kVA przemysłowy 1/1 faza (бренд не вказано)</h2><span class="badge w">наявність невідома</span></div>
+      <div class="rate">Рейтинг: магазин не показує</div>
+      <div class="specs"><span>сервоприводний</span><span>10 кВА</span><span>1 фаза</span><span>±2 % при 160–250 В</span><span>працює 90–285 В</span><span>монтаж: невідомо</span><span>~55 кг</span></div>
+      <dl class="del">
+        <dt>Доставка до Кракова</dt><dd><span class="yes">так</span>, найімовірніше (zasilaczups.pl, Польща)</dd>
+        <dt>Ціна</dt><dd class="price">2 669 zł <span class="uah">· 29 459 грн</span></dd>
+        <dt>Доставка</dt><dd><span class="unk">невідомо</span>: на сторінці немає</dd>
+        <dt>Разом</dt><dd>≥ 2 669 zł <span class="uah">· ≥ 29 459 грн</span></dd>
+        <dt>Наявність</dt><dd><span class="unk">не вказано</span>: на сторінці лише ціна й «Do koszyka»</dd>
+      </dl>
+      <p class="close"><b>Наскільки близько:</b> найширший робочий діапазон (90–285 В), але ±2 % лише при 160–250 В.</p>
+      <ul class="cons"><li>Найдорожчий і найважчий (55 кг)</li><li>Бренд не вказано; фото спільне для всієї серії</li></ul>
+      <a class="go" href="https://www.zasilaczups.pl/170,stabilizator-10kva-przemyslowy.html" target="_blank" rel="noopener">Відкрити на zasilaczups.pl ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <img class="photo" src="lptnd.jpg" alt="LP TND 10 kVA">
+    <div class="body">
+      <div class="top"><span class="rank">5</span><h2>Stabilizator napięcia automatyczny 10 kVA (LP TND)</h2><span class="badge w">закінчується</span></div>
+      <div class="rate">Рейтинг: відгуків немає</div>
+      <div class="specs"><span>тип не вказано</span><span>10 кВА (в описі 15)</span><span>1 фаза</span><span>вхід 230 В ±20 % (~184–276 В)</span><span>±2,5 %</span><span>45 А</span><span>монтаж: невідомо</span></div>
+      <dl class="del">
+        <dt>Доставка до Кракова</dt><dd><span class="yes">так</span> (powercnc.pl, кур’єр по PL)</dd>
+        <dt>Ціна</dt><dd class="price">1 600 zł <span class="uah">· 17 660 грн</span></dd>
+        <dt>Доставка</dt><dd>25 zł <span class="uah">· 276 грн</span> (кур’єр)</dd>
+        <dt>Разом</dt><dd class="price">1 625 zł <span class="uah">· 17 936 грн</span></dd>
+        <dt>Наявність</dt><dd><span class="unk">«na wyczerpaniu», «Wysyłka w: 3 dni»</span> → приблизно до 15–16.12 (оцінка)</dd>
+      </dl>
+      <p class="close"><b>Наскільки близько:</b> дешево і швидко, але вузький вхід і суперечливі дані.</p>
+      <ul class="cons"><li>У назві 10 кВА, в описі модель LP TND 15 кВА</li><li>Тип регулювання не вказано; вхід лише ±20 %</li></ul>
+      <a class="go" href="https://powercnc.pl/pl/p/Stabilizator-napiecia-automatyczny-10-kVA/1330" target="_blank" rel="noopener">Відкрити на powercnc.pl ↗</a>
+    </div>
+  </article>
+
+  <h3 class="sec">Орієнтир: сам VOLTER Smart-9 (лише Україна)</h3>
+
+  <article class="card ref">
+    <img class="photo" src="smart9.jpg" alt="VOLTER Smart-9">
+    <div class="body">
+      <div class="top"><h2>VOLTER Smart-9</h2><span class="badge b">не возять у Польщу</span></div>
+      <div class="rate"><span class="stars">★★★★★</span> 5,0 · 6 відгуків (volter.ua)</div>
+      <div class="specs"><span>інверторний</span><span>9 кВт / 11,7 кВА</span><span>110–380 В (за доплату 60–380 В)</span><span>±0,5 %</span><span>1 мс</span><span>настінний</span><span>13,9 кг</span></div>
+      <dl class="del">
+        <dt>Доставка до Кракова</dt><dd><span class="no">ні</span>: volter.ua, prosun.in.ua, 220volt.com.ua возять лише по Україні</dd>
+        <dt>Ціна</dt><dd>volter.ua: <span class="price">61 320 грн</span> <span class="uah">· 5 556 zł</span>; prosun / 220volt: 55 620 грн <span class="uah">· 5 039 zł</span></dd>
+        <dt>Доставка</dt><dd>по Україні безкоштовна; до Польщі — лише самому через Нову Пошту, <span class="unk">вартість і мито не перевірено</span></dd>
+        <dt>Разом</dt><dd><span class="unk">невідомо</span> для Кракова</dd>
+        <dt>Наявність</dt><dd>volter.ua: «Доступно для предзаказа», виготовлення 2–4 тижні; prosun: «на замовлення»; 220volt: «Немає в наявності»</dd>
+      </dl>
+      <ul class="cons"><li>Не купити в PL; гарантія й сервіс лише в Україні</li><li>При 110 В дає лише 4,4 кВт</li></ul>
+      <a class="go" href="https://volter.ua/product/volter-smart-9/" target="_blank" rel="noopener">volter.ua ↗</a> · <a class="go" href="https://prosun.in.ua/stabilizatory/volter-smart-9/" target="_blank" rel="noopener">prosun.in.ua ↗</a> · <a class="go" href="https://e-katalog.pl/VOLTER-SMART-9.htm" target="_blank" rel="noopener">e-katalog.pl (niedostępny) ↗</a>
+    </div>
+  </article>
+
+  <footer>
+    <p><b>Курс:</b> НБП, таблиця A 239/A/NBP/2026 від 09.12.2026: 1 UAH = 0,0906 PLN (1 zł ≈ 11,04 грн). Усі перерахунки за цим курсом, округлено.</p>
+    <p><b>Дата пошуку:</b> 09.12.2026. Ціни й наявність прочитані на сторінках магазинів у цей день і можуть змінитися. «Разом» = ціна + найдешевша доставка, яку показує сторінка; «≥» означає, що доставку не вдалося побачити.</p>
+    <p><b>Не вдалося перевірити:</b> Allegro і Ceneo блокують автоматичний браузер (captcha), тому там можуть бути пропозиції, яких тут немає. Спершу варто відкрити у звичайному браузері <a href="https://allegro.pl/listing?string=stabilizator%20napi%C4%99cia%20inwerterowy%2010%20kW" target="_blank" rel="noopener">Allegro: stabilizator napięcia inwerterowy 10 kW</a>.</p>
+    <p><b>Відкинуто:</b> Daewoo DW-TM12kVA (релейний ±8 %, 12 кВА, настінний; e-katalog «від 1 100 zł», але сторінку закриває Cloudflare, магазин і наявність не видно). Quant-9 і Snowiner HIS10000 (інверторні) — лише українські/китайські продавці без доставки в PL. Qoltec 10 kVA і Kemot PROavr-10k — трифазні. Volt AVR 10000VA (релейний ±8 %, ~600–850 zł) — якщо вистачить дешевого релейного.</p>
+    <p>Нічого не додано в кошик, ніде не входив у акаунт.</p>
+  </footer>
+</main>
+</body>
+</html>
