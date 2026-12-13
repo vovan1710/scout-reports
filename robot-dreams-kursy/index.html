@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>robot_dreams: Engineering Manager, AI Engineering, Software Architect, акція 1+1</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%8E%93%3C/text%3E%3C/svg%3E">
+<style>
+  :root { --bg:#f2f5f8; --surface:#fff; --ink:#1d2228; --muted:#5b6570; --line:#d9e0e7; --accent:#3a6ea5; --amber:#a86f12; --good:#1f7a4d; --good-soft:#e2f2e7; --bad:#b3261e; --bad-soft:#fcebe9; --warn:#8f5800; --warn-soft:#fcf0d9; --link:#0b5bb7; }
+  @media (prefers-color-scheme: dark) { :root { color-scheme: dark; --bg:#13171b; --surface:#1b2127; --ink:#e6ebf0; --muted:#9ba7b3; --line:#2c353e; --accent:#7fb0e6; --amber:#e8b04a; --good:#62cf95; --good-soft:#15291f; --bad:#ff8a80; --bad-soft:#3a1714; --warn:#f0b03c; --warn-soft:#2f2410; --link:#7db4ff; } }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { background: var(--bg); color: var(--ink); font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; margin: 0; }
+  img { max-width: 100%; }
+  .wrap { max-width: 940px; margin: 0 auto; padding: 20px 16px 40px; display: grid; gap: 12px; border-top: 4px solid var(--accent); }
+  .eyebrow { font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); font-weight: 600; }
+  h1 { font-size: 1.6rem; line-height: 1.15; margin: 0; }
+  h2 { font-size: 1.1rem; margin: 0; }
+  h3.sec { font-size: .8rem; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); margin: 10px 0 0; }
+  .chips { display: flex; flex-wrap: wrap; gap: 5px; }
+  .chip { border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 2px 10px; font-size: .82rem; white-space: nowrap; }
+  .chip b { color: var(--accent); }
+  .note { background: var(--warn-soft); border-left: 3px solid var(--warn); padding: 8px 12px; border-radius: 4px; font-size: .92rem; }
+  .note.bad { background: var(--bad-soft); border-color: var(--bad); }
+  .note b { color: var(--warn); } .note.bad b { color: var(--bad); }
+  .note p { margin: 4px 0; }
+  .tbl { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; font-size: .85rem; }
+  th, td { padding: 6px 8px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+  th { font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+  td.n { white-space: nowrap; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px; display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 8px 14px; align-items: start; }
+  .card.pick { border-color: var(--good); box-shadow: 0 0 0 1px var(--good); }
+  .card.ref { border-style: dashed; }
+  .photo { width: 100%; aspect-ratio: 1200/628; object-fit: cover; background: #fff; border-radius: 8px; border: 1px solid var(--line); display: block; }
+  .body { display: grid; gap: 6px; min-width: 0; overflow-wrap: anywhere; }
+  .top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+  .rank { font-weight: 800; color: var(--amber); font-size: 1.25rem; }
+  .badge { background: var(--good-soft); color: var(--good); border-radius: 999px; padding: 1px 9px; font-size: .75rem; font-weight: 700; }
+  .badge.w { background: var(--warn-soft); color: var(--warn); }
+  .badge.b { background: var(--bad-soft); color: var(--bad); }
+  .rate { font-size: .85rem; color: var(--muted); }
+  .stars { color: #e0a100; letter-spacing: 1px; }
+  .specs { display: flex; flex-wrap: wrap; gap: 4px; }
+  .specs span { background: var(--bg); border-radius: 6px; padding: 1px 7px; font-size: .8rem; }
+  .del { display: grid; grid-template-columns: max-content 1fr; gap: 2px 10px; font-size: .86rem; background: var(--bg); border-radius: 8px; padding: 6px 10px; margin: 0; }
+  .del dt { color: var(--muted); font-weight: 600; }
+  .del dd { margin: 0; }
+  .yes { color: var(--good); font-weight: 700; } .no { color: var(--bad); font-weight: 700; } .unk { color: var(--warn); font-weight: 700; }
+  .price { font-weight: 700; }
+  .uah { color: var(--muted); font-size: .9em; }
+  .close { margin: 0; font-size: .88rem; }
+  .cons { margin: 0; font-size: .86rem; color: var(--bad); padding-left: 1.1em; }
+  .go { font-weight: 600; font-size: .88rem; color: var(--link); text-decoration: none; }
+  .go:hover { text-decoration: underline; }
+  .toggle { grid-column: 1 / -1; display: flex; align-items: center; justify-content: center; gap: 4px; width: 100%; min-height: 36px; margin-top: 4px; padding: 5px 14px; background: var(--bg); color: var(--link); border: 1px solid var(--line); border-radius: 8px; font-weight: 600; font-size: .88rem; font-family: inherit; cursor: pointer; }
+  .toggle:hover { border-color: var(--link); }
+  .toggle .t-close, .toggle[aria-expanded="true"] .t-open { display: none; }
+  .toggle[aria-expanded="true"] .t-close { display: inline; }
+  .chev { display: inline-grid; place-items: center; }
+  .chev svg { width: 22px; height: 22px; transition: transform .2s; }
+  .toggle[aria-expanded="true"] .chev svg { transform: rotate(180deg); }
+  .more { grid-column: 1 / -1; display: grid; gap: 8px; font-size: .88rem; min-width: 0; }
+  .more[hidden] { display: none; }
+  .sum { font-size: .9rem; }
+  button:focus-visible, a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+  footer { font-size: .8rem; color: var(--muted); display: grid; gap: 4px; margin-top: 8px; }
+  footer p { margin: 0; }
+  @media (max-width: 620px) {
+    .card { grid-template-columns: 1fr; }
+    .photo { max-width: 100%; }
+    h1 { font-size: 1.35rem; }
+  }
+  .cons.pro { color: var(--good); }
+  .lbl { font-size:.72rem; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); font-weight:700; margin:2px 0 -2px; }
+  .more ul { margin:0; padding-left:1.1em; }
+  .more h4 { margin:4px 0 0; font-size:.8rem; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="eyebrow">Scout · 13.12.2026 · robotdreams.cc</div>
+  <h1>robot_dreams: що купити за акцією 1+1 на 2027 рік</h1>
+  <div class="chips"><span class="chip"><b>Акція:</b> Різдвяна 1+1</span><span class="chip"><b>Діє:</b> 07–31.12.2026</span><span class="chip"><b>Платиш:</b> 69 000 грн (EM) ≈ 6 300 zł</span><span class="chip"><b>Економія:</b> ≈ 55 500 грн ≈ 5 067 zł</span><span class="chip"><b>Активація 2-го курсу:</b> до 31.12.2027</span><span class="chip"><b>Повернення:</b> 14 днів до старту</span></div>
+  <div class="note"><p><b>Умови акції (правила від 07.12.2026):</b> платиш повну ціну дорожчого курсу, курс «такої ж або меншої вартості» безкоштовно. Ціни беруться з сайту на день оплати. Акція не сумується з іншими знижками. Подарунковий курс треба <b>активувати (записатись на потік) до 31.12.2027</b>. Дати стартів орієнтовні й можуть зсунутись, місць на потоці може не бути. Повернення — 14 днів від оплати, якщо жоден курс пари ще не почався. Перелік курсів-учасників на сторінці не показано, його надає менеджер, тож перед оплатою треба уточнити, що Engineering Manager і другий курс у переліку.</p>
+  <p><b>Курс злотого:</b> НБУ, офіційний курс на 14.12.2026: 1 zł = 10,9524 грн. Усі суми в zł перераховані за ним і округлені.</p>
+  <p><b>Що не збігається із завданням:</b> «Software Architect» на сайті — застаріла сторінка 2023 року, нових потоків не видно. Актуальний архітектурний курс — Highload Software Architecture (див. картку 3).</p></div>
+
+  <h3 class="sec">Курси</h3>
+  <article class="card pick">
+    <img class="photo" src="em.jpg" alt="Engineering Manager — обкладинка курсу">
+    <div class="body">
+      <div class="top"><h2>Engineering Manager</h2><span class="badge">Мій вибір</span> <span class="badge w">платний курс пари</span></div>
+      <div class="rate">Рейтинг: <b>окремого немає</b>. Відгуки: ithub.ua 5/5 (2 відгуки, один із них від 30.06.2026), DOU — 1 відгук без оцінки (потік іншого лектора). Відгуків саме про потік Кугота не знайшов.</div>
+      <div class="specs"><span>онлайн, 20 занять (2 на тиждень, вечір 19:00–19:30)</span><span>наступний старт: <b>серпень 2027</b> (точної дати немає)</span><span>30 PDU від PMI</span><span>домашки + дипломний проєкт</span></div>
+      <div class="sum"><b>Ціна:</b> <span class="price">69 000 грн</span> (11 500 × 6) · ≈ <b>6 300 zł</b> (курс НБУ на 14.12.2026: 1 zł = 10,9524 грн)</div>
+      <ul class="cons pro"><li>Лектор — практик: 10 років в Oracle, 7+ років EM, виростив 2 EM і 3 тімліди</li><li>Практичні артефакти: OKR, roadmap, плани розвитку, техборг, метрики</li><li>Дає саме те, що треба для переходу в менеджмент; PDU від PMI</li></ul>
+      <ul class="cons"><li>Про потік Кугота публічних відгуків майже нема (на сайті курсу відгуків теж немає)</li><li>Відгуки, що знайшлися, найімовірніше про попередній потік з іншим лектором</li><li>Дати 2027 лише «серпень», точної дати ще нема</li></ul>
+      <div><a class="go" href="https://robotdreams.cc/uk/course/2091-engineering-manager" target="_blank" rel="noopener">Сторінка курсу ↗</a></div>
+    </div>
+    <button type="button" class="toggle" aria-expanded="false" aria-controls="c1-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+    <div class="more" id="c1-more" hidden>
+      <dl class="del"><dt>Ціна на сайті</dt><dd>на сторінці курсу ціни немає; 69 000 грн = 11 500 × 6 (DOU, потік 3.11.2026) <span class="uah">· ≈ 6 300 zł</span></dd><dt>Старт 2027</dt><dd>«Старт курсу — серпень 2027» (сторінка robotdreams.cc). Потік 3.11.2026 — 28.01.2027 (20 занять, вівторок і четвер, з різдвяною перервою)</dd><dt>Формат</dt><dd>онлайн-лекції + домашки; записи доступні (за відгуками про платформу)</dd></dl>
+      <h4>Лектор</h4><p>Костянтин Кугот — Senior Software Engineering Manager в Oracle; 20+ років в IT, 10 з них в Oracle; раніше EM у Grammarly та Ciklum. Вів команду з 60 людей (B2B-продукт, $5 млн за перший рік), автор процесу Progressive Planning. У мережі виступів чи постів не знайшов.</p>
+<h4>Програма (скорочено)</h4><ul><li>Роль EM, влада і лідерство, культура команди</li><li>OKR/KPI, топологія команди, найм і адаптація</li><li>Зворотний зв’язок, делегування, комунікація, партнерства в організації</li><li>Roadmap, управління змінами, ризики і рішення</li><li>Метрики й дашборди, техборг, масштабування команд, особиста ефективність</li></ul>
+<h4>Що кажуть відгуки</h4><p>ithub.ua (30.06.2026, Кирило Кулаков, другий потік): структуровано, помірна складність, практичні домашки, застосовує на роботі. DOU (лютий 2025, потік Пономарчука): «дуже змістовно», найцінніше — обговорення з лектором. Повторюється одна скарга: багато домашок.</p>
+    </div>
+  </article>
+
+  <article class="card ">
+    <img class="photo" src="ai.jpg" alt="AI Engineering — обкладинка курсу">
+    <div class="body">
+      <div class="top"><h2>AI Engineering</h2><span class="badge w">подарунковий курс</span></div>
+      <div class="rate">Рейтинг: <b>окремого немає</b>. Відгуків саме про курс: <b>1</b> (DOU, 28.10, без оцінки, негативний). Відгуки про суміжні AI-курси школи — позитивні.</div>
+      <div class="specs"><span>онлайн, 18 занять (пн і чт, 19:30)</span><span>наступний старт: <b>квітень 2027</b> (точної дати немає)</span><span>4 великі кейси + наскрізний проєкт, Demo Day</span><span>потрібні Python і Git</span></div>
+      <div class="sum"><b>Ціна:</b> <span class="price">55 500 грн</span> (9 250 × 6, потік жовтня 2026) · ≈ <b>5 067 zł</b>. Ціни на 2027 на сайті немає</div>
+      <ul class="cons pro"><li>Актуальна програма: LLM, RAG, агенти, MCP, evals, безпека, production-API</li><li>Корисно для технічного керівника: розумієш межі AI-рішень</li><li>Найкраще лягає у календар: квітень–червень, не перетинається з EM</li></ul>
+      <ul class="cons"><li>Єдиний знайдений відгук про курс: «тонкий» зміст, багато Q&A у чаті, слабке викладання</li><li>Лектор менш відомий: AI Solution Architect у ZONE3000, публічних виступів не знайшов</li><li>Швидко застарілий домен, програма вже змінювалась (у березні 20 занять, у жовтні 18)</li></ul>
+      <div><a class="go" href="https://robotdreams.cc/uk/course/2619-ai-engineering-pipeline" target="_blank" rel="noopener">Сторінка курсу ↗</a> · <a class="go" href="https://dou.ua/calendar/58299/" target="_blank" rel="noopener">DOU, потік 12.10.2026 ↗</a></div>
+    </div>
+    <button type="button" class="toggle" aria-expanded="false" aria-controls="c2-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+    <div class="more" id="c2-more" hidden>
+      <dl class="del"><dt>Ціна</dt><dd>9 250 грн/міс × 6 = 55 500 грн (DOU, потік 12.10.2026; березневий потік — 7 333 × 6 = 44 000 грн) <span class="uah">· ≈ 5 067 zł</span></dd><dt>Старт 2027</dt><dd>«Старт курсу — квітень 2027 року»; на категорійній сторінці — «Нові дати незабаром»</dd><dt>У парі</dt><dd>ціна нижча за EM, тож за правилами акції це подарунковий курс</dd></dl>
+      <h4>Лектор</h4><p>Андрій Білоус — AI Solution Architect у ZONE3000; 12+ років в IT, 5+ у fullstack і AI; раніше EPAM, DataArt. Будує RAG, multi-agent системи, LLM-копілоти.</p>
+<h4>Програма</h4><ul><li>1–5: роль AI engineer, foundation models, інтеграція LLM, prompt engineering</li><li>6–10: chunking, embeddings, vector DB, production RAG, evals</li><li>11–14: агенти, tool calling, MCP, agentic RAG, coding-агенти</li><li>15–18: FastAPI, Redis, вартість і затримки, безпека, observability, system design, Demo Day</li></ul>
+<h4>Що кажуть відгуки</h4><p>Єдиний відгук (DOU, Сергій Сидоренко, 28.10, оновлено 24.11): курс «сирий», уроки здебільшого Q&A, повернення коштів відмовили за офертою; згодом школа запропонувала перейти на інші курси (MCP і RAG-агенти), їх він оцінив дуже високо. Суміжні AI-курси школи (Multi-Agent Systems, RAG, MCP) мають позитивні відгуки: практично, актуальний стек; мінус — щільний графік.</p>
+    </div>
+  </article>
+
+  <article class="card ">
+    <img class="photo" src="sa.jpg" alt="Software Architect — обкладинка курсу 2023">
+    <div class="body">
+      <div class="top"><h2>Software Architect (Агафонов)</h2><span class="badge b">схоже, не продається</span></div>
+      <div class="rate">Рейтинг: <b>відгуків не знайшов</b> (ні на сайті, ні на DOU, LinkedIn, Reddit).</div>
+      <div class="specs"><span>онлайн, 18 занять (вт і чт, 18:00)</span><span>розклад на сторінці — <b>2023 рік</b></span><span>дат 2027 немає</span></div>
+      <div class="sum"><b>Ціна:</b> на сторінці немає; DOU 2023 — від 8 818 грн/міс (≈ 805 zł/міс; скільки платежів, не підтверджено)</div>
+      <ul class="cons pro"><li>Лектор сильний на папері: В’ячеслав Агафонов, Senior Software Architect у Microsoft (12+ років архітектором)</li><li>Програма широка: атрибути якості, trade-off, документація, AI/blockchain/serverless</li></ul>
+      <ul class="cons"><li>Сторінка застаріла: розклад 2023, нових потоків і дат 2027 нема</li><li>Відгуків про цей курс не знайдено</li><li>У парі з EM ціна невідома, тож 1+1 за ним не порахувати</li></ul>
+      <div><a class="go" href="https://robotdreams.cc/uk/course/software-architect" target="_blank" rel="noopener">Сторінка курсу ↗</a> · <a class="go" href="https://dou.ua/calendar/48371/" target="_blank" rel="noopener">DOU, потік 2023 ↗</a></div>
+    </div>
+    <button type="button" class="toggle" aria-expanded="false" aria-controls="c3-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+    <div class="more" id="c3-more" hidden>
+      <dl class="del"><dt>Ціна</dt><dd>на сторінці немає; 2023: від 8 818 грн/міс <span class="uah">· ≈ 805 zł/міс</span></dd><dt>Старт 2027</dt><dd>не вказано; сторінка показує «Старт: 23 вересня» і лекції від 10.10.2023</dd></dl>
+      <h4>Найближчий актуальний аналог</h4><p><b>Highload Software Architecture</b> (Артем Дорохін, ex-Luxoft Solutions Architect, 15+ років, ex-SoftServe і EPAM): 19 занять, 18 домашок, 9 250 грн × 6 = 55 500 грн (≈ 5 067 zł), старт <b>вересень 2027</b>. Поточний потік стартував 10.09.2026. Окремих відгуків про курс не знайшов (на DOU про суміжний курс з мікросервісів відгуки змішані: один хвалить, інший пише, що багато теорії). Вересень 2027 збігається з EM (серпень 2027), тому ця пара виходить дуже щільною. <a class="go" href="https://robotdreams.cc/uk/course/arhitektura-visokoproduktivnih-sistem" target="_blank" rel="noopener">Сторінка Highload ↗</a></p>
+    </div>
+  </article>
+
+  <article class="card ref">
+    <div></div>
+    <div class="body">
+      <div class="top"><h2>Платформа robot_dreams загалом</h2><span class="badge w">контекст</span></div>
+      <div class="rate">Рейтинг: <b>4,7/5 · 526 відгуків</b> (Vidhuk.ua; рахується за 100 останніх, «вирішені» скарги не враховуються). DOU: <b>270 відгуків</b>, середньої оцінки сторінка не показує.</div>
+      <div class="specs"><span>відгуки свіжі (до грудня 2026)</span><span>компанія відповідає на негатив за 1–7 днів</span></div>
+      <div class="sum">Курсів у школі 70+; різдвяна акція 1+1 діє 07–31.12.2026</div>
+      <ul class="cons pro"><li>Лектори-практики, детальний фідбек по домашках, швидка підтримка</li><li>Записи лекцій лишаються доступними, зручна платформа</li></ul>
+      <ul class="cons"><li><b>Повернення коштів:</b> головна скарга; на акції 1+1 повернення лише протягом 14 днів і до старту будь-якого з курсів пари</li><li>Тиск у продажах («нав’язливо», на думку частини відгуків)</li><li>Окремі курси називають дорогими або поверхневими; у частини потоків скаржаться на щільні домашки та баги нової платформи, втрату диплома при міграції</li></ul>
+      <div><a class="go" href="https://jobs.dou.ua/companies/robot-dreams/reviews/" target="_blank" rel="noopener">DOU ↗</a> · <a class="go" href="https://www.vidhuk.ua/uk/robot_dreams" target="_blank" rel="noopener">Vidhuk ↗</a></div>
+    </div>
+    <button type="button" class="toggle" aria-expanded="false" aria-controls="c4-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+    <div class="more" id="c4-more" hidden>
+      <dl class="del"><dt>Рейтинг</dt><dd>Vidhuk 4,7 (526); skillpublic 4,5 (лише 4 відгуки, не показово)</dd><dt>Reddit, LinkedIn, Telegram, YouTube</dt><dd>змістовних обговорень знайти не вдалося</dd></dl>
+      <p>Сигналів фейкових відгуків прямо не бачив, але перевірки на автентичність не робив.</p>
+    </div>
+  </article>
+
+  <h3 class="sec">Висновок</h3>
+  <div class="note" style="background:var(--good-soft);border-color:var(--good)">
+    <p><b>Мій вибір: Engineering Manager (платиш) + AI Engineering (безкоштовно).</b> Разом 69 000 грн ≈ 6 300 zł замість 124 500 грн ≈ 11 367 zł (економія 55 500 грн ≈ 5 067 zł).</p>
+    <p><b>Чому цю пару:</b> EM прямо про твій перехід в менеджмент, лектор з реальним EM-досвідом. AI Engineering дає технічну опору й найкраще ляже в календар: квітень–червень 2027, потім EM у серпні–жовтні, без перетину. Пара з Highload (вересень 2027) збігається з EM майже повністю: два курси по 2 заняття на тиждень + домашки, за моєю грубою оцінкою це 10–15 годин на тиждень разом.</p>
+    <p><b>Чи варто взагалі:</b> так, якщо EM тобі справді потрібен, бо другий курс фактично безкоштовний. Ціну EM (≈ 6 300 zł) з альтернативами я детально не порівнював. Окремо EM за 69 000 грн я б брав обережніше: публічних відгуків саме про потік Кугота майже немає.</p>
+    <p><b>Головні ризики:</b> 1) мало відгуків про обидва курси; 2) повернення лише 14 днів, до старту курсів, а старти 2027 ще не призначені, тож гроші стають «заморожені» на пів року; 3) дати орієнтовні, серпень для EM і квітень для AI — лише місяць; 4) AI Engineering має один негативний відгук. Перед оплатою раджу в менеджера уточнити: точні дати потоків, перелік курсів-учасників, чи ціна фіксується на день оплати, і чи можна замінити курс до активації (правила це дозволяють).</p>
+  </div>
+  <footer>
+    <p><b>Дата пошуку:</b> 13.12.2026. Джерела: robotdreams.cc, DOU (календар і відгуки), Vidhuk.ua, ithub.ua, правила акції на robotdreams.cc/uk/christmas-cards-2026. Ціни на сайті школи не показані, суми взято зі сторінок DOU про останні потоки: на 2027 рік можуть змінитися.</p>
+    <p><b>Не знайшов:</b> відгуки на Reddit, LinkedIn, у Telegram, Facebook, YouTube про ці курси. На DOU прочитав лише першу третину сторінки відгуків (близько 100 тис. символів із 294 тис.).</p>
+    <p>Нічого не купував, не реєструвався, ні в що не входив і нікому не писав.</p>
+  </footer>
+</main>
+<script>(function () {
+  function setOpen(btn, open) {
+    var more = document.getElementById(btn.getAttribute('aria-controls'));
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    more.hidden = !open;
+  }
+  document.querySelectorAll('.toggle').forEach(function (btn) {
+    btn.addEventListener('click', function () { setOpen(btn, btn.getAttribute('aria-expanded') !== 'true'); });
+  });
+  window.addEventListener('beforeprint', function () { document.querySelectorAll('.more').forEach(function (m) { m.hidden = false; }); });
+})();
+</script>
+</body>
+</html>
