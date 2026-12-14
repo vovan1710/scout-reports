@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>IT-підробітки в Польщі: платформи</title><style>  :root { --bg:#f2f6ef; --surface:#fff; --ink:#1d2421; --muted:#5b665f; --line:#dbe4d8; --accent:#5d8a4e; --amber:#a86f12; --good:#1f7a4d; --good-soft:#e2f2e7; --bad:#b3261e; --bad-soft:#fcebe9; --warn:#8f5800; --warn-soft:#fcf0d9; --link:#0b5bb7; --drive:#5b3fa8; --drive-soft:#eee8fb; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { color-scheme: dark; --bg:#141815; --surface:#1c211d; --ink:#e7ece8; --muted:#9faba3; --line:#2d3530; --accent:#8fbf7d; --amber:#e8b04a; --good:#62cf95; --good-soft:#15291f; --bad:#ff8a80; --bad-soft:#3a1714; --warn:#f0b03c; --warn-soft:#2f2410; --link:#7db4ff; --drive:#c4b2ff; --drive-soft:#272040; } }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { background: var(--bg); color: var(--ink); font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; margin: 0; }
+  img { max-width: 100%; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 20px 16px 40px; display: grid; gap: 12px; border-top: 4px solid var(--accent); }
+  .meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; }
+  .eyebrow { font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); font-weight: 600; }
+  .upd { font-size: .8rem; color: var(--accent); font-weight: 600; }
+  h1 { font-size: 1.6rem; line-height: 1.15; margin: 0; }
+  .note { background: var(--warn-soft); border-left: 3px solid var(--warn); padding: 8px 12px; border-radius: 4px; font-size: .9rem; }
+  .note b { color: var(--warn); }
+    button { font: inherit; cursor: pointer; }
+  .mright { display: inline-flex; align-items: center; gap: 8px; }
+  .allbtn { display: inline-grid; place-items: center; width: 30px; height: 30px; padding: 0; background: var(--surface); color: var(--link); border: 1px solid var(--line); border-radius: 8px; }
+  .allbtn svg { width: 18px; height: 18px; transition: transform .2s; }
+  .allbtn[aria-pressed="true"] svg { transform: rotate(180deg); }
+  .ext { display: inline-grid; place-items: center; width: 30px; height: 30px; margin: -6px -4px; color: var(--link); border-radius: 8px; align-self: center; }
+  .ext svg { width: 17px; height: 17px; }
+  .ext:hover { background: var(--good-soft); }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 6px 12px; align-items: start; }
+  .card.pick { border-color: var(--good); box-shadow: 0 0 0 1px var(--good); }
+  .body { display: grid; gap: 5px; min-width: 0; overflow-wrap: anywhere; }
+  .top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+  .rank { font-weight: 800; color: var(--amber); font-size: 1.25rem; }
+  h2 { font-size: 1.1rem; margin: 0; }
+  .badge { background: var(--good-soft); color: var(--good); border-radius: 999px; padding: 1px 9px; font-size: .75rem; font-weight: 700; }
+  .badge.lowb { background: var(--warn-soft); color: var(--warn); }
+  .row { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; font-size: .9rem; }
+  .price { font-weight: 700; font-size: 1rem; }
+  .rate { display: inline-flex; gap: 6px; align-items: center; padding: 1px 8px; border-radius: 6px; font-size: .85rem; }
+  .rate.good { background: var(--good-soft); } .rate.mid { background: var(--warn-soft); }
+  .stars { position: relative; display: inline-block; color: #d6d0bf; letter-spacing: 1px; line-height: 1; white-space: nowrap; flex-shrink: 0; } .rate b { white-space: nowrap; flex-shrink: 0; }
+  .s-fill { position: absolute; left: 0; top: 0; overflow: hidden; white-space: nowrap; color: #e0a100; }
+  .note1 { margin: 0; font-size: .88rem; color: var(--muted); }
+  .hl { font-size: .86rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; }
+  .hl.bad { color: var(--bad); background: var(--bad-soft); } .hl.bad::before { content: "▼ "; }
+  .hl.good { color: var(--good); background: var(--good-soft); } .hl.good::before { content: "▲ "; }
+  .chips { display: flex; flex-wrap: wrap; gap: 4px; }
+  .chip { border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px 1px 5px; font-size: .8rem; white-space: nowrap; color: var(--ink); text-decoration: none; background: var(--surface); }
+  .chip::after { content: " ↗"; color: var(--link); font-size: .75em; }
+  .dot { display: inline-block; width: .75em; height: .75em; border-radius: 50%; margin-right: 4px; vertical-align: -1px; border: 1px solid #0003; }
+  .go { font-weight: 600; font-size: .85rem; color: var(--link); text-decoration: none; }
+  .toggle { grid-column: 1 / -1; display: flex; align-items: center; justify-content: center; gap: 4px; width: 100%; min-height: 36px; margin-top: 4px; padding: 5px 14px; background: var(--bg); color: var(--link); border: 1px solid var(--line); border-radius: 8px; font-weight: 600; font-size: .88rem; }
+  .toggle:hover { border-color: var(--link); }
+  .toggle .t-close, .toggle[aria-expanded="true"] .t-open { display: none; }
+  .toggle[aria-expanded="true"] .t-close { display: inline; }
+  .chev { display: inline-grid; place-items: center; }
+  .chev svg { width: 22px; height: 22px; transition: transform .2s; }
+  .toggle[aria-expanded="true"] .chev svg { transform: rotate(180deg); }
+  .more { grid-column: 1 / -1; display: grid; gap: 8px; font-size: .88rem; min-width: 0; }
+  .more[hidden] { display: none; }
+  .fmt { margin: 0; }
+  .pc { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 16px; }
+  .pc h3 { font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; margin: 0 0 2px; }
+  .pc .plus { color: var(--good); } .pc .minus { color: var(--bad); }
+  .pc ul { margin: 0; padding-left: 1.1em; }
+  .rev { margin: 0; display: grid; gap: 4px; }
+  .rev div { display: grid; grid-template-columns: 8.5em 1fr; gap: 8px; }
+  .rev dt { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 700; padding-top: .15em; }
+  .rev dd { margin: 0; }
+  .gallery { position: relative; width: 100%; min-width: 0; }
+  .track { position: relative; display: flex; gap: 0; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; scrollbar-width: none; border-radius: 8px; }
+  .track::-webkit-scrollbar { display: none; }
+  .slide { flex: 0 0 100%; margin: 0; scroll-snap-align: start; }
+  .slide img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); display: block; }
+  .slide { position: relative; }
+  .slide figcaption { position: absolute; left: 5px; bottom: 5px; font-size: .68rem; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: #fff; background: #0008; padding: 2px 8px; border-radius: 999px; max-width: calc(100% - 16px); }
+  .gbtn { position: absolute; top: 50%; transform: translateY(-50%); width: 34px; height: 34px; border-radius: 50%; border: 0; background: rgba(255,255,255,.14); color: #fff; font-size: 1.6rem; font-weight: 300; line-height: 1; box-shadow: none; text-shadow: 0 1px 3px rgba(0,0,0,.65), 0 0 1px rgba(0,0,0,.5); border: 1px solid rgba(255,255,255,.35); -webkit-backdrop-filter: none; backdrop-filter: none; display: grid; place-items: center; padding: 0 0 3px; }
+  .gbtn.prev { left: 4px; } .gbtn.next { right: 4px; }
+  @media (hover: hover) { .gbtn:hover { background: rgba(255,255,255,.28); } }
+  .gbtn:disabled { opacity: 0; pointer-events: none; }
+  .gcount { position: absolute; top: 5px; right: 5px; font-size: .68rem; line-height: 1.3; color: #fff; background: #0008; padding: 2px 8px; border-radius: 999px; }
+  button:focus-visible, a:focus-visible, .track:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+  footer { color: var(--muted); font-size: .78rem; }
+  @media screen and (max-width: 640px) {
+    body { font-size: 16px; }
+    .wrap { padding: 14px 16px 32px; gap: 14px; }
+    h1 { font-size: 1.4rem; }
+    .card { grid-template-columns: minmax(0, 1fr); padding: 14px; }
+    .slide img { aspect-ratio: 4 / 3; }
+    .gbtn { width: 44px; height: 44px; font-size: 1.7rem; }
+    .gbtn.prev { left: 8px; } .gbtn.next { right: 8px; }
+    .gcount { top: 8px; right: 8px; font-size: .75rem; }
+    .slide figcaption { left: 8px; bottom: 8px; font-size: .78rem; }
+    h2 { font-size: 1.2rem; }
+    .row, .note1, .hl, .more { font-size: .95rem; }
+    .chips { gap: 8px; }
+    .chip { display: inline-flex; align-items: center; min-height: 44px; padding: 6px 12px 6px 10px; font-size: .9rem; white-space: normal; }
+    .toggle { min-height: 44px; font-size: 1rem; }
+    .allbtn, .ext { width: 44px; height: 44px; }
+    .ext { margin: -10px -8px; }
+    .pc { grid-template-columns: 1fr; }
+    .rev div { grid-template-columns: 1fr; gap: 0; }
+    .gallery { max-width: none; }
+    footer { font-size: .85rem; }
+  }
+  @media print {
+    :root, :root[data-theme] { color-scheme: light; --bg:#fff; --surface:#fff; --ink:#1d2421; --muted:#5b665f; --line:#dbe4d8; --accent:#5d8a4e; --good:#1f7a4d; --good-soft:#e2f2e7; --bad:#b3261e; --bad-soft:#fcebe9; --warn:#8f5800; --warn-soft:#fcf0d9; --link:#0b5bb7; --drive:#5b3fa8; --drive-soft:#eee8fb; }
+    @page { size: A4; margin: 9mm; }
+    body { font-size: 8.8pt; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .wrap { display: block; max-width: none; padding: 0; border: 0; }
+    .wrap > * { margin-bottom: 6px; }
+    .allbtn, .toggle, .gbtn, .gcount { display: none !important; }
+    .ext { width: 16px; height: 16px; margin: 0; } .ext svg { width: 11px; height: 11px; }
+    .gallery, .slide { position: static; }
+    .card { break-inside: avoid; box-shadow: none; grid-template-columns: 80px 1fr; padding: 7px 9px; gap: 3px 10px; }
+    .card.pick { border-width: 2px; box-shadow: none; }
+    .gallery { width: 80px; }
+    .slide img { width: 80px; height: 80px; aspect-ratio: auto; }
+    .more, .more[hidden] { display: grid !important; gap: 3px; font-size: 8.5pt; }
+    .more, .more[hidden] { grid-template-columns: 1fr 1fr; column-gap: 12px; }
+    .fmt { grid-column: 1 / -1; }
+    .pc { grid-template-columns: 1fr; gap: 2px; }
+    .rev div { grid-template-columns: 1fr; gap: 0; }
+    .rev dt { font-size: 7pt; }
+    .gallery { max-width: none; }
+    .track { overflow: hidden; }
+    .slide { flex: 0 0 100%; }
+    .slide ~ .slide { display: none; }
+    .slide figcaption { display: none; }
+    .slide img { border-radius: 3px; }
+    a { text-decoration: none; }
+  }
+
+  .tbl { overflow-x: auto; -webkit-overflow-scrolling: touch; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+  .tbl table { border-collapse: collapse; width: 100%; font-size: .84rem; min-width: 640px; }
+  .tbl th, .tbl td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .tbl th { font-size: .7rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+  .tbl tr.pick td { background: var(--good-soft); }
+  .tbl tr:last-child td { border-bottom: 0; }
+  .note.info { background: var(--good-soft); border-left-color: var(--good); }
+  .note.info b { color: var(--good); }
+  .facts { margin: 0; padding-left: 1.1em; }
+  .facts li { margin: 2px 0; }
+  .uv { color: var(--warn); font-weight: 600; font-size: .8em; }
+  .rate.none { background: var(--warn-soft); color: var(--warn); }
+
+  .q { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+  .q li { border-left: 3px solid var(--line); padding: 2px 0 2px 8px; }
+  .q li.p { border-color: var(--good); } .q li.m { border-color: var(--warn); } .q li.n { border-color: var(--bad); }
+  .q .src { color: var(--muted); font-size: .8rem; }
+  .facts { margin: 0; padding-left: 1.1em; }
+  .tbl table { min-width: 560px; }
+  .tbl td.incl { min-width: 260px; font-size: .8rem; }
+  .lnk { display: inline-block; font-size: .78em; font-weight: 700; color: var(--link); background: var(--surface); border: 1px solid var(--link); border-radius: 6px; padding: 0 6px; white-space: nowrap; }
+  .score { display: inline-block; font-weight: 800; font-size: .85rem; color: var(--good); background: var(--good-soft); border-radius: 6px; padding: 0 6px; white-space: nowrap; }
+  .why { display: block; margin-top: 2px; font-size: .9em; }
+
+
+  .card { grid-template-columns: 300px minmax(0, 1fr); }
+  .slide img { aspect-ratio: 4 / 3; }
+  .gbtn { background: rgba(255,255,255,.12); }
+  .kv { margin: 0; padding-left: 1.1em; display: grid; gap: 2px; font-size: .88rem; }
+  .kv li.warn b { color: var(--warn); } .kv li.good b { color: var(--good); }
+  .site { font-size: .75rem; font-weight: 700; border: 1px solid var(--line); border-radius: 999px; padding: 0 8px; color: var(--muted); }
+  .memb { font-size: .75rem; color: var(--warn); }
+  .memb.ok { color: var(--muted); }
+  .eur { font-size: .85rem; color: var(--muted); font-weight: 600; }
+  .drive { justify-self: start; font-size: .9rem; font-weight: 700; color: var(--drive); background: var(--drive-soft); border-radius: 6px; padding: 2px 8px; }
+  .chipsrow { display: flex; flex-wrap: wrap; gap: 6px; } .spec { border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 2px 10px; font-size: .82rem; }
+  h3.sub { font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; margin: 4px 0 0; }
+  .tbl td small { color: var(--muted); }
+  @media screen and (max-width: 640px) { .card { grid-template-columns: minmax(0, 1fr); } .kv { font-size: .95rem; } }
+
+.card{grid-template-columns:84px minmax(0,1fr)}
+.logo{width:72px;height:72px;border-radius:14px;border:1px solid var(--line);background:#fff;display:grid;place-items:center}
+.logo img{width:48px;height:48px;border-radius:8px}
+.warnc{border-color:var(--bad);box-shadow:0 0 0 1px var(--bad)}
+.warnc h2{color:var(--bad)}
+.sec{margin:26px 4px 6px;font-size:1.3rem}
+.rk{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:.84rem;color:var(--muted)}
+.rk a{color:var(--link);text-decoration:none}
+.tag{font-size:.72rem;font-weight:700;border-radius:999px;padding:1px 9px;background:var(--warn-soft);color:var(--warn)}
+.red li{margin:3px 0}
+@media screen and (max-width:640px){.card{grid-template-columns:minmax(0,1fr)}}
+@media print{.more{display:grid!important}}
+</style></head><body><div class="wrap">
+<div class="meta"><span class="eyebrow">Scout · IT-підробітки · Польща</span><span class="mright"><span class="upd">Оновлено: 14.12.2026</span><button type="button" class="allbtn" data-all aria-label="Розгорнути всі картки" title="Розгорнути всі"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l5 5 5-5M7 13l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></span></div>
+<h1>Де IT-спеціалісту в Польщі шукати легальні платні консультації та підробітки</h1>
+<div class="chipsrow"><span class="spec">JDG, Краків</span><span class="spec">консультації / фріланс</span><span class="spec">без вступних платежів</span></div>
+<p class="note1">Лише відкриті джерела: нічого не реєстрував і не писав. Рейтинги — зі сторінок Trustpilot/G2 (багато цифр зі зведень пошуку, помічено «не перевірено»). Ставки з блогів — орієнтири, не офіційні. Умови виплат саме на польський JDG не підтверджені жодною платформою.</p>
+<article class="card warnc" id="intch">
+<div class="logo"><img src="img/intch.org.png" alt="Логотип Intch" loading="lazy"></div>
+<div class="body"><div class="top"><h2>⚠ Intch / consultantgigs.org</h2><span class="tag" style="background:var(--bad-soft);color:var(--bad)">не рекомендую</span></div>
+<div class="row"><span class="rate mid"><b>4,0</b> · <a href="https://uk.trustpilot.com/review/intch.org" style="color:inherit">Trustpilot intch.org · 2 121 відгук (43 % 5★, 32 % 1★)</a></span></div>
+<ul class="facts"><li><b>Перевірено:</b> consultantgigs.org відкриває онбординг-воронку того самого застосунку Intch (у коді сторінки: «one shell serves every funnel», картка за замовчуванням — Intch). Доступ платний, є paywall.</li><li><b>Trustpilot, 1★:</b> несподівані продовження підписки, списання після пробного періоду, блокування акаунта після оплати, важко скасувати. Тут же суперечність: один результат пошуку показував «рейтинг недоступний через порушення правил», а моя вибірка — звичайний рейтинг.</li><li><b>BBB:</b> профілю Intch/consultantgigs з оцінкою <b>F я не знайшов</b> — <span class="uv">твою «F» не підтверджено</span>. Знайшов лише запис у BBB Scam Tracker про intch.org: втрата $35 («online purchase»), бачив тільки у фрагменті.</li><li><b>Не знайшов:</b> ціну підписки, вік домену, Reddit.</li></ul>
+<div class="hl bad">Вердикт: платний доступ до «гігів» + скарги на підписки — класичний червоний прапор. Легальні мережі експертів не беруть плату з експерта.</div></div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="intch-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="intch-more" hidden><ul class="facts"><li>Схожі за назвою «-gigs.org» сайти (hiregigs.org, unitedgigs.org) позначені як шахрайські на ProZ/ScamAdviser, але це <b>не доказ</b> щодо consultantgigs.org.</li><li>Перед будь-якою оплатою: умови скасування, юридична особа (KRS/реєстр), чи є чесна пробна версія.</li></ul>
+<div class="rk">Джерела: <a href="https://uk.trustpilot.com/review/intch.org">Trustpilot</a><a href="https://www.bbb.org/scamtracker/lookupscam/924731">BBB Scam Tracker</a><a href="https://consultantgigs.org">сторінка consultantgigs.org (лише перегляд)</a></div></div></article>
+<h2 class="sec">Типові червоні прапори</h2><div class="card" style="grid-template-columns:1fr"><ul class="facts red"><li>Плата за доступ, «активацію», навчання чи обладнання до першої роботи (FTC, mBank: чесний роботодавець наперед не просить грошей).</li><li>Посередник бере гроші з кандидата, а не з замовника.</li><li>Підписка з пробним періодом, яку важко скасувати.</li><li>Чеки/«поверніть частину», перекази для «верифікації», нові рахунки в банку.</li><li>Оплата в крипті, готівкою чи через Zelle/PayPal.</li><li>Високі ставки без вимог, тиск «вирішуй сьогодні».</li><li>Немає регламенту, політики приватності, реєстрації (KRS/CEIDG), контакт лише через WhatsApp/Telegram.</li></ul></div>
+<h2 class="sec">Мережі експертів</h2><p class="note1" style="margin:0 4px 8px">Платять за дзвінок (за хвилину); з експерта грошей не беруть.</p><article class="card pick" id="glg">
+<div class="logo"><img src="img/glginsights.com.png" alt="Логотип GLG" loading="lazy"></div>
+<div class="body">
+<div class="top"><h2>GLG</h2><span class="badge">Мій вибір</span><a class="ext" href="https://glginsights.com/" aria-label="Відкрити GLG" title="Відкрити сайт"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="rate good"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:90%">★★★★★</span></span><b>4,5</b> · <a href="https://uk.trustpilot.com/review/glginsights.com" style="color:inherit">Trustpilot · 258 відгуків</a></span><span class="rate mid"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:84%">★★★★★</span></span><b>4,2</b> · <a href="https://www.g2.com/products/glg/reviews" style="color:inherit">G2 · 11 відгуків</a></span></div>
+<ul class="kv"><li><b>Модель:</b> Експертні дзвінки</li><li class="warn"><b>Комісія:</b> Комісії з експерта немає; оплата за хвилину дзвінка</li><li class="good"><b>Плата за доступ:</b> Безкоштовно</li></ul>
+<p class="note1">Найбільша мережа, найбільше запитів на IT-експертів; 1 година дзвінка — ідеальна підробіток.</p>
+<div class="hl good">Безкоштовно, оплата вчасно за відгуками, багато запитів для tech.</div><div class="hl bad">Багато нерелевантних запитів, обсяг не гарантований, жорсткий compliance.</div>
+</div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="glg-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="glg-more" hidden>
+<ul class="facts"><li><b>Виплати і JDG:</b> Виплата переказом, зазвичай ≈1–2 тижні. Для польського JDG: умови (який юрособа-контрагент, self-billing чи фактура, форми W-8BEN) на офіційних сторінках не знайшов — <span class='uv'>не перевірено</span>; уточнити в підтримці й бухгалтера. Загальне правило: послуги B2B неєвропейському клієнту — поза польським VAT, клієнту з ЄС — reverse charge (потрібен VAT-UE).</li><li><b>Поріг входу:</b> Онлайн-профіль і анкета; потрібен реальний досвід. Заборонено ділитися конфіденційним; пропуск дзвінків може призвести до блокування.</li><li><b>Шанс отримати роботу / ставки:</b> Загальна оцінка для мереж (блоги, не офіційно): IC $100–250/год, старші інженери/керівники $300–500/год. Запити приходять нерегулярно: автор блогу конвертує ≈1 із 5 проєктів.</li></ul>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Нуль плати за вхід</li><li>Великий попит на tech</li><li>Гнучко: 1 година, коли зручно</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Нерелевантні запити</li><li>Нерегулярний потік</li><li>Неоплачувані анкети</li></ul></div></div>
+<div class="rk">Джерела: <a href="https://uk.trustpilot.com/review/glginsights.com">Trustpilot</a><a href="https://www.g2.com/products/glg/reviews">G2</a><a href="https://expertopportunities.com/expert-network-guide/">Гайд (блог)</a></div>
+<a class="go" href="https://glginsights.com/">Відкрити GLG ↗</a>
+</div></article><article class="card" id="third">
+<div class="logo"><img src="img/thirdbridge.com.png" alt="Логотип Third Bridge" loading="lazy"></div>
+<div class="body">
+<div class="top"><h2>Third Bridge</h2><a class="ext" href="https://thirdbridge.com/" aria-label="Відкрити Third Bridge" title="Відкрити сайт"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="rate good"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:96%">★★★★★</span></span><b>4,8</b> · <a href="https://www.trustpilot.com/review/thirdbridge.com" style="color:inherit">Trustpilot · 654 відгуки</a></span></div>
+<ul class="kv"><li><b>Модель:</b> Експертні дзвінки</li><li class="warn"><b>Комісія:</b> Комісії з експерта немає</li><li class="good"><b>Плата за доступ:</b> Безкоштовно</li></ul>
+<p class="note1">Найвищий рейтинг серед мереж, зручний онбординг; але в відгуках є випадки зниженої ставки.</p>
+<div class="hl good">Професійна команда, швидка оплата за відгуками.</div><div class="hl bad">Ставку можуть знизити, затримки виплат, скринінг.</div>
+</div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="third-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="third-more" hidden>
+<ul class="facts"><li><b>Виплати і JDG:</b> Виплата переказом; платформні умови для польського JDG — <span class='uv'>не перевірено</span>. Один відгув: виплатили половину узгодженої ставки.</li><li><b>Поріг входу:</b> Профіль і скринінг-анкета; потрібен актуальний досвід у вузькій темі.</li><li><b>Шанс отримати роботу / ставки:</b> Ставка для IT не підтверджена; орієнтир по мережах $100–250/год (блоги). Потік запитів нерегулярний.</li></ul>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Високий Trustpilot</li><li>Добре організовані дзвінки</li><li>Простий онбординг</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Ставку можуть торгувати вниз</li><li>Скринінг</li><li>Не відповідають на негатив</li></ul></div></div>
+<div class="rk">Джерела: <a href="https://www.trustpilot.com/review/thirdbridge.com">Trustpilot</a></div>
+<a class="go" href="https://thirdbridge.com/">Відкрити Third Bridge ↗</a>
+</div></article><article class="card" id="alpha">
+<div class="logo"><img src="img/alphasights.com.png" alt="Логотип AlphaSights" loading="lazy"></div>
+<div class="body">
+<div class="top"><h2>AlphaSights</h2><a class="ext" href="https://www.alphasights.com/experts/" aria-label="Відкрити AlphaSights" title="Відкрити сайт"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="rate good"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:98%">★★★★★</span></span><b>4,9</b> · <a href="https://uk.trustpilot.com/review/alphasights.com" style="color:inherit">Trustpilot · ≈12 760 відгуків (кількість неточна)</a></span></div>
+<ul class="kv"><li><b>Модель:</b> Експертні дзвінки</li><li class="warn"><b>Комісія:</b> Комісії з експерта немає; оплата за хвилину</li><li class="good"><b>Плата за доступ:</b> Безкоштовно</li></ul>
+<p class="note1">Сильна репутація і активний аутріч; ставки в блогах найвищі, але це маркетинг.</p>
+<div class="hl good">Оплата вчасно, активний пошук експертів.</div><div class="hl bad">Нав’язливий аутріч, є скарги на зниження ставки без письмового підтвердження.</div>
+</div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="alpha-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="alpha-more" hidden>
+<ul class="facts"><li><b>Виплати і JDG:</b> Виплата переказом; для польського JDG — <span class='uv'>не перевірено</span>.</li><li><b>Поріг входу:</b> Профіль і скринінг; шукають релевантний нинішній досвід.</li><li><b>Шанс отримати роботу / ставки:</b> Блоги пишуть $250–500/год, старші >$1000 — маркетингова цифра, сприймати обережно. Більшість Trustpilot-відгуків, імовірно, від клієнтів/працівників.</li></ul>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Репутація</li><li>Оплата по хвилинах</li><li>Вони самі шукають</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Нав’язливі повідомлення</li><li>Без гарантії дзвінків</li><li>Скарги на зміну ставки</li></ul></div></div>
+<div class="rk">Джерела: <a href="https://uk.trustpilot.com/review/alphasights.com">Trustpilot</a><a href="https://expertopportunities.com/alphasights-review/">Огляд (блог)</a></div>
+<a class="go" href="https://www.alphasights.com/experts/">Відкрити AlphaSights ↗</a>
+</div></article><article class="card" id="guide">
+<div class="logo"><img src="img/guidepoint.com.png" alt="Логотип Guidepoint" loading="lazy"></div>
+<div class="body">
+<div class="top"><h2>Guidepoint</h2><a class="ext" href="https://www.guidepoint.com/" aria-label="Відкрити Guidepoint" title="Відкрити сайт"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="rate good"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:88%">★★★★★</span></span><b>4,4</b> · <a href="https://www.trustpilot.com/review/www.guidepoint.com" style="color:inherit">Trustpilot · 1 090 відгуків</a></span><span class="rate good"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:86%">★★★★★</span></span><b>4,3</b> · <a href="https://www.g2.com/products/guidepoint" style="color:inherit">G2 · 8 відгуків</a></span></div>
+<ul class="kv"><li><b>Модель:</b> Експертні дзвінки</li><li class="warn"><b>Комісія:</b> Комісії з експерта немає; оплата лише за час дзвінка</li><li class="good"><b>Плата за доступ:</b> Безкоштовно</li></ul>
+<p class="note1">Помітний потік запитів і швидка оплата (≈5 днів); підготовка до дзвінка не оплачується.</p>
+<div class="hl good">Швидка виплата, є запити.</div><div class="hl bad">Блоки по 30 хв, неоплачувані анкети, повтори запитів.</div>
+</div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="guide-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="guide-more" hidden>
+<ul class="facts"><li><b>Виплати і JDG:</b> Переказ ≈5 днів за відгуками; для польського JDG — <span class='uv'>не перевірено</span>. Для неоплачених дзвінків є адреса підтримки advisor.experience@guidepoint.com.</li><li><b>Поріг входу:</b> Профіль і анкета; стандартний compliance.</li><li><b>Шанс отримати роботу / ставки:</b> Орієнтир $100–200/год для початківців-експертів (блог), більше для старших. Відгуки різні: «багато матчів» проти «нерелевантно».</li></ul>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Швидка оплата</li><li>Є потік запитів</li><li>Підтримка для неоплат</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Підготовка не оплачується</li><li>Неоплачувані анкети</li><li>Нерелевантні запити</li></ul></div></div>
+<div class="rk">Джерела: <a href="https://www.trustpilot.com/review/www.guidepoint.com">Trustpilot</a><a href="https://www.g2.com/products/guidepoint">G2</a></div>
+<a class="go" href="https://www.guidepoint.com/">Відкрити Guidepoint ↗</a>
+</div></article>
+<h2 class="sec">Платформи талантів</h2><p class="note1" style="margin:0 4px 8px">Проєкти й відібрані мережі.</p><article class="card" id="upwork">
+<div class="logo"><img src="img/upwork.com.png" alt="Логотип Upwork" loading="lazy"></div>
+<div class="body">
+<div class="top"><h2>Upwork</h2><a class="ext" href="https://www.upwork.com/" aria-label="Відкрити Upwork" title="Відкрити сайт"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="rate mid"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:82%">★★★★★</span></span><b>≈4,0–4,1</b> · <a href="https://ca.trustpilot.com/review/upwork.com" style="color:inherit">Trustpilot · ≈13 000 відгуків</a></span></div>
+<ul class="kv"><li><b>Модель:</b> Відкритий маркетплейс проєктів і погодинки</li><li class="warn"><b>Комісія:</b> Комісія з фрілансера 0–15 % (≈10 % типово, фіксується в контракті); Connects ≈$0,15 за штуку; Freelancer Plus ≈$19,99/міс <span class='uv'>не перевірено</span></li><li class="warn"><b>Плата за доступ:</b> Платні Connects за відгуки на проєкти</li></ul>
+<p class="note1">Найлегший вхід і багато замовлень, але конкуренція й демпінг; для сеніора — стартовий майданчик.</p>
+<div class="hl good">Великий попит, без відбору, VAT reverse charge враховано.</div><div class="hl bad">Connects коштують грошей, демпінг, змінна комісія.</div>
+</div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="upwork-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="upwork-more" hidden>
+<ul class="facts"><li><b>Виплати і JDG:</b> З дійсним EU VAT ID Upwork не нараховує VAT і пише «VAT Reverse Charged» для клієнта з іншої країни ЄС; клієнт у Польщі — інакше, можливе самонарахування. Виведення (Wise/Payoneer/банк) і комісії за виведення — <span class='uv'>не перевірено</span>.</li><li><b>Поріг входу:</b> Відкрита реєстрація з перевіркою профілю; роботу отримують за пропозиціями.</li><li><b>Шанс отримати роботу / ставки:</b> Обсяг великий, але сеніорних ставок надійних цифр не знайшов. Реально: треба сильний профіль і відгуки спочатку.</li></ul>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Нульовий поріг</li><li>Великий обсяг</li><li>Є погодинна оплата та захист</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Платні Connects</li><li>Демпінг</li><li>Змінна комісія</li></ul></div></div>
+<div class="rk">Джерела: <a href="https://www.upwork.com/pricing">Тарифи Upwork</a><a href="https://ca.trustpilot.com/review/upwork.com">Trustpilot</a><a href="https://support.upwork.com/hc/en-us/articles/31395925201683--The-European-Union-VAT-for-clients">VAT в ЄС</a></div>
+<a class="go" href="https://www.upwork.com/">Відкрити Upwork ↗</a>
+</div></article><article class="card" id="toptal">
+<div class="logo"><img src="img/toptal.com.png" alt="Логотип Toptal" loading="lazy"></div>
+<div class="body">
+<div class="top"><h2>Toptal</h2><a class="ext" href="https://www.toptal.com/freelance-jobs" aria-label="Відкрити Toptal" title="Відкрити сайт"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="rate good"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:94%">★★★★★</span></span><b>≈4,7 (не підтверджено)</b> · <a href="https://www.trustpilot.com/review/www.toptal.com" style="color:inherit">Trustpilot · ≈2 301 відгук</a></span></div>
+<ul class="kv"><li><b>Модель:</b> Відібрана мережа: проєкти / ролі</li><li class="warn"><b>Комісія:</b> З фрілансера комісії немає (FAQ Toptal); клієнт платить надбавку</li><li class="good"><b>Плата за доступ:</b> Безкоштовно, але відбір довгий</li></ul>
+<p class="note1">Сильний бренд і клієнти, але відбір на 2+ тижні і матч не гарантований; для підробітку — тяжко.</p>
+<div class="hl good">Без комісії, без ставок-торгів.</div><div class="hl bad">Жорсткий відбір (≈3–5 % за сторонніми даними), очікування матчу.</div>
+</div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="toptal-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="toptal-more" hidden>
+<ul class="facts"><li><b>Виплати і JDG:</b> Toptal сам контрагент: питання, чия фактура і які реквізити для польського JDG, треба з’ясувати — <span class='uv'>не перевірено</span>. Загальне: для компанії з ЄС — VAT 0 % з «odwrotne obciążenie» (потрібен VAT-UE і перевірка у VIES).</li><li><b>Поріг входу:</b> Кілька етапів: мова/особистість, навички, live-скринінг, тестовий проєкт; зазвичай кілька років досвіду.</li><li><b>Шанс отримати роботу / ставки:</b> Орієнтир $60–230/год (сторонні, ширина діапазону = низька довіра). Багато ролей — повна зайнятість, це може не підходити для підробітку.</li></ul>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Без комісії</li><li>Преміум-клієнти</li><li>Без торгів ставкою</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Жорсткий довгий відбір</li><li>Матч не гарантовано</li><li>Часто повна зайнятість</li></ul></div></div>
+<div class="rk">Джерела: <a href="https://www.trustpilot.com/review/www.toptal.com">Trustpilot</a><a href="https://www.toptal.com/freelance-jobs/faq">FAQ Toptal</a><a href="https://dev.to/bparise/i-have-been-a-toptal-software-engineer-for-two-years-ask-me-anything-2e9k">Досвід (dev.to)</a></div>
+<a class="go" href="https://www.toptal.com/freelance-jobs">Відкрити Toptal ↗</a>
+</div></article><article class="card" id="lemon">
+<div class="logo"><img src="img/lemon.io.png" alt="Логотип Lemon.io" loading="lazy"></div>
+<div class="body">
+<div class="top"><h2>Lemon.io</h2><span class="tag">додатково</span><a class="ext" href="https://lemon.io/" aria-label="Відкрити Lemon.io" title="Відкрити сайт"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="rate good"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:96%">★★★★★</span></span><b>≈4,8 (не перевірено)</b> · <a href="https://au.trustpilot.com/review/lemon.io" style="color:inherit">Trustpilot · ≈272–313 відгуків</a></span></div>
+<ul class="kv"><li><b>Модель:</b> Відібрана мережа розробників</li><li class="warn"><b>Комісія:</b> Комісія з розробника — <span class='uv'>не перевірено</span></li><li class="good"><b>Плата за доступ:</b> Безкоштовно</li></ul>
+<p class="note1">Орієнтована на європейських розробників, відбір чесний, але прийнято ≈1 % заявників.</p>
+<div class="hl good">Європейський фокус, чіткий відбір.</div><div class="hl bad">Прийнято ≈1,2 % заявок, потрібна свобода на кілька годин на тиждень.</div>
+</div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="lemon-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="lemon-more" hidden>
+<ul class="facts"><li><b>Виплати і JDG:</b> Умови для польського JDG — <span class='uv'>не перевірено</span>.</li><li><b>Поріг входу:</b> Чотири етапи перевірки; ≈1,2 % прийому (власна стаття Lemon).</li><li><b>Шанс отримати роботу / ставки:</b> Орієнтир $55–95/год (цифра конкурента, низька довіра).</li></ul>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Європа</li><li>Відомий процес</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Дуже низький прийом</li><li>Дані про комісію невідомі</li></ul></div></div>
+<div class="rk">Джерела: <a href="https://au.trustpilot.com/review/lemon.io">Trustpilot</a><a href="https://docs.lemon.io/vetting-developers">Відбір</a></div>
+<a class="go" href="https://lemon.io/">Відкрити Lemon.io ↗</a>
+</div></article><article class="card" id="proxify">
+<div class="logo"><img src="img/proxify.io.png" alt="Логотип Proxify" loading="lazy"></div>
+<div class="body">
+<div class="top"><h2>Proxify</h2><span class="tag">додатково</span><a class="ext" href="https://proxify.io/" aria-label="Відкрити Proxify" title="Відкрити сайт"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="rate good"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:88%">★★★★★</span></span><b>4,4</b> · <a href="https://au.trustpilot.com/review/proxify.io" style="color:inherit">Trustpilot · ≈297 відгуків</a></span></div>
+<ul class="kv"><li><b>Модель:</b> Відібрана європейська мережа розробників</li><li class="warn"><b>Комісія:</b> Комісія з розробника — <span class='uv'>не перевірено</span></li><li class="good"><b>Плата за доступ:</b> Безкоштовно</li></ul>
+<p class="note1">Схожа на Lemon.io: європейський контекст, довгий відбір.</p>
+<div class="hl good">Рейтинг 4,4 з майже 300 відгуків.</div><div class="hl bad">Прийом ≈1–3 % (сторонні), довгий відбір.</div>
+</div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="proxify-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="proxify-more" hidden>
+<ul class="facts"><li><b>Виплати і JDG:</b> Умови для польського JDG — <span class='uv'>не перевірено</span>.</li><li><b>Поріг входу:</b> Багатоетапний відбір (≈1–3 % прийому, сторонні дані).</li><li><b>Шанс отримати роботу / ставки:</b> Ставки $35–55/год — цифра конкурента, низька довіра.</li></ul>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Європейський фокус</li><li>Помірна кількість відгуків</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Високий поріг</li><li>Непрозорі умови для фрілансера</li></ul></div></div>
+<div class="rk">Джерела: <a href="https://au.trustpilot.com/review/proxify.io">Trustpilot</a></div>
+<a class="go" href="https://proxify.io/">Відкрити Proxify ↗</a>
+</div></article><article class="card" id="ateam">
+<div class="logo"><img src="img/a.team.png" alt="Логотип A.Team" loading="lazy"></div>
+<div class="body">
+<div class="top"><h2>A.Team</h2><a class="ext" href="https://a.team/" aria-label="Відкрити A.Team" title="Відкрити сайт"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="rate none">Trustpilot / G2 не знайдено</span></div>
+<ul class="kv"><li><b>Модель:</b> Командні проєкти (мережа за запрошенням / запитом)</li><li class="warn"><b>Комісія:</b> З вашої ставки нічого не знімають; клієнтська платформна комісія 15 % (10 % для власного таланту)</li><li class="good"><b>Плата за доступ:</b> Безкоштовно</li></ul>
+<p class="note1">Командні проєкти, часто довші; незалежних рейтингів немає, непрозоро.</p>
+<div class="hl good">Ваша ставка = ваша.</div><div class="hl bad">Закрита, немає відгуків, про попит невідомо.</div>
+</div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="ateam-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="ateam-more" hidden>
+<ul class="facts"><li><b>Виплати і JDG:</b> Умови для польського JDG — <span class='uv'>не перевірено</span>.</li><li><b>Поріг входу:</b> Багатоетапний відбір за запрошенням; кажуть <2 % (не підтверджено).</li><li><b>Шанс отримати роботу / ставки:</b> Невідомо: незалежних даних про ставки і попит не знайшов.</li></ul>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Без утримання зі ставки</li><li>Кураторські команди</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Непрозоро</li><li>Закрита</li><li>Немає незалежних відгуків</li></ul></div></div>
+<div class="rk">Джерела: <a href="https://a.team/how-it-works">Як це працює</a></div>
+<a class="go" href="https://a.team/">Відкрити A.Team ↗</a>
+</div></article><article class="card" id="arc">
+<div class="logo"><img src="img/arc.dev.png" alt="Логотип Arc.dev" loading="lazy"></div>
+<div class="body">
+<div class="top"><h2>Arc.dev</h2><a class="ext" href="https://arc.dev/" aria-label="Відкрити Arc.dev" title="Відкрити сайт"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="rate good"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:100%">★★★★★</span></span><b>5,0 (підозріло ідеально)</b> · <a href="https://ie.trustpilot.com/review/arc.dev" style="color:inherit">Trustpilot · ≈194 відгуки</a></span></div>
+<ul class="kv"><li><b>Модель:</b> Відібрана платформа віддалених розробників (контракти і повна зайнятість)</li><li class="warn"><b>Комісія:</b> Комісія з фрілансера — <span class='uv'>не перевірено</span></li><li class="good"><b>Плата за доступ:</b> Безкоштовно</li></ul>
+<p class="note1">Віддалені ролі, але ідеальні 5,0 і невідома комісія — діяти обережно.</p>
+<div class="hl good">Віддалені контракти.</div><div class="hl bad">Невідома комісія, низький прийом (≈2,3 % за конкурентом).</div>
+</div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="arc-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="arc-more" hidden>
+<ul class="facts"><li><b>Виплати і JDG:</b> Умови для польського JDG — <span class='uv'>не перевірено</span>.</li><li><b>Поріг входу:</b> Відбір; ≈2,3 % (конкурент A.Team, не підтверджено).</li><li><b>Шанс отримати роботу / ставки:</b> $60–100/год (конкурент, не підтверджено).</li></ul>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Віддалена робота</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Непрозора комісія</li><li>Низький прийом</li><li>Підозріло ідеальний рейтинг</li></ul></div></div>
+<div class="rk">Джерела: <a href="https://ie.trustpilot.com/review/arc.dev">Trustpilot</a></div>
+<a class="go" href="https://arc.dev/">Відкрити Arc.dev ↗</a>
+</div></article><article class="card" id="braintrust">
+<div class="logo"><img src="img/usebraintrust.com.png" alt="Логотип Braintrust" loading="lazy"></div>
+<div class="body">
+<div class="top"><h2>Braintrust</h2><a class="ext" href="https://www.usebraintrust.com/" aria-label="Відкрити Braintrust" title="Відкрити сайт"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="rate mid"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:34%">★★★★★</span></span><b>1,7</b> · <a href="https://au.trustpilot.com/review/usebraintrust.com" style="color:inherit">Trustpilot · 18–20 відгуків</a></span><span class="rate good"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:88%">★★★★★</span></span><b>4,4</b> · <a href="https://g2.com/products/braintrust-air/reviews" style="color:inherit">G2 · 739 (продукт AIR, клієнтський бік)</a></span></div>
+<ul class="kv"><li><b>Модель:</b> Маркетплейс талантів</li><li class="warn"><b>Комісія:</b> З таланту — 0 % (не підтверджено); клієнт ≈15 %</li><li class="good"><b>Плата за доступ:</b> Безкоштовно</li></ul>
+<p class="note1">Слабкий Trustpilot і мало даних про попит — не пріоритет.</p>
+<div class="hl good">Імовірно без комісії з таланту.</div><div class="hl bad">Trustpilot 1,7; незрозуміло з попитом.</div>
+</div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="braintrust-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="braintrust-more" hidden>
+<ul class="facts"><li><b>Виплати і JDG:</b> Умови для польського JDG — <span class='uv'>не перевірено</span>.</li><li><b>Поріг входу:</b> Заявка і перевірка профілю; деталі не знайшов.</li><li><b>Шанс отримати роботу / ставки:</b> Нечітко: даних про ставки й попит немає.</li></ul>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Ймовірно без комісії з таланту</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Слабкий Trustpilot</li><li>Мало інформації</li></ul></div></div>
+<div class="rk">Джерела: <a href="https://au.trustpilot.com/review/usebraintrust.com">Trustpilot</a><a href="https://g2.com/products/braintrust-air/reviews">G2</a></div>
+<a class="go" href="https://www.usebraintrust.com/">Відкрити Braintrust ↗</a>
+</div></article><article class="card" id="contra">
+<div class="logo"><img src="img/contra.com.png" alt="Логотип Contra" loading="lazy"></div>
+<div class="body">
+<div class="top"><h2>Contra</h2><a class="ext" href="https://contra.com/" aria-label="Відкрити Contra" title="Відкрити сайт"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="rate mid"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:46%">★★★★★</span></span><b>≈2,1–2,5</b> · <a href="https://nl-be.trustpilot.com/review/contra.com" style="color:inherit">Trustpilot · 48–62 відгуки</a></span></div>
+<ul class="kv"><li><b>Модель:</b> Портфоліо і маркетплейс для незалежних</li><li class="warn"><b>Комісія:</b> Комісії немає, але на безкоштовному тарифі фіксовані збори за платіж ≈$15–29 (не підтверджено); Pro — $199/рік</li><li class="good"><b>Плата за доступ:</b> Безкоштовно / Pro $199/рік</li></ul>
+<p class="note1">Більше дизайн і маркетинг, ніж інженерія; скарги на неоплату.</p>
+<div class="hl good">Без комісії, інструменти фактур.</div><div class="hl bad">Скарги на спори й неоплату, слабкий попит на сеніорів.</div>
+</div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="contra-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="contra-more" hidden>
+<ul class="facts"><li><b>Виплати і JDG:</b> Умови для польського JDG — <span class='uv'>не перевірено</span>.</li><li><b>Поріг входу:</b> Відкрита реєстрація.</li><li><b>Шанс отримати роботу / ставки:</b> Попит зсунутий у креатив (власний висновок).</li></ul>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Без комісії у явному вигляді</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Низький рейтинг</li><li>Збори за платіж</li><li>Слабко для сеніор-розробки</li></ul></div></div>
+<div class="rk">Джерела: <a href="https://nl-be.trustpilot.com/review/contra.com">Trustpilot</a><a href="https://contra.com/commission-free">Контра: комісії</a></div>
+<a class="go" href="https://contra.com/">Відкрити Contra ↗</a>
+</div></article><article class="card" id="malt">
+<div class="logo"><img src="img/malt.com.png" alt="Логотип Malt" loading="lazy"></div>
+<div class="body">
+<div class="top"><h2>Malt</h2><a class="ext" href="https://www.malt.com/" aria-label="Відкрити Malt" title="Відкрити сайт"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="rate none">Trustpilot є, рейтинг не зчитав</span></div>
+<ul class="kv"><li><b>Модель:</b> Європейський маркетплейс фрілансерів</li><li class="warn"><b>Комісія:</b> 5–10 % (Франція, Іспанія, Бельгія, станом на 07.2026); 0 % у Британії/Нідерландах; 2 % зі своїх клієнтів <span class='uv'>не перевірено</span></li><li class="good"><b>Плата за доступ:</b> Безкоштовно</li></ul>
+<p class="note1">Сильний у Франції й Німеччині; польський ринок не підтверджено, попит франкомовний.</p>
+<div class="hl good">Невелика комісія, ЄС-інвойсинг.</div><div class="hl bad">Польща не підтверджена, потрібна французька.</div>
+</div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="malt-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="malt-more" hidden>
+<ul class="facts"><li><b>Виплати і JDG:</b> Інвойс на клієнта з ЄС — reverse charge; польський ринок Malt <span class='uv'>не перевірено</span>.</li><li><b>Поріг входу:</b> Перевірка профілю.</li><li><b>Шанс отримати роботу / ставки:</b> Нечітко для Польщі.</li></ul>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Низька комісія</li><li>Європа</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Польща не підтверджена</li><li>Часто французька</li></ul></div></div>
+<div class="rk">Джерела: <a href="https://help.malt.com/hc/en-150/articles/29539691425938-Fees-at-Malt">Комісії Malt</a></div>
+<a class="go" href="https://www.malt.com/">Відкрити Malt ↗</a>
+</div></article>
+<h2 class="sec">Польські</h2><p class="note1" style="margin:0 4px 8px">Useme — гіги; justjoin/NoFluff — вакансії з B2B.</p><article class="card" id="useme">
+<div class="logo"><img src="img/useme.com.png" alt="Логотип Useme" loading="lazy"></div>
+<div class="body">
+<div class="top"><h2>Useme</h2><a class="ext" href="https://useme.com/pl/" aria-label="Відкрити Useme" title="Відкрити сайт"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="rate mid"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:83%">★★★★★</span></span><b>≈4,0–4,3</b> · <a href="https://ca.trustpilot.com/review/www.useme.com" style="color:inherit">Trustpilot · ≈1 078 відгуків</a></span><span class="rate good"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:92%">★★★★★</span></span><b>4,6</b> · <a href="https://www.g2.com/products/useme" style="color:inherit">G2 · 5–6 (профіль вендора)</a></span></div>
+<ul class="kv"><li><b>Модель:</b> Польський маркетплейс з виставленням рахунків</li><li class="warn"><b>Комісія:</b> Комісія ≈10 % з клієнтського платежу (одне порівняння: 9,8 %, мінімум ≈19 zł) <span class='uv'>не перевірено</span></li><li class="good"><b>Плата за доступ:</b> Безкоштовно</li></ul>
+<p class="note1">Зручна паперова частина для Польщі, але дрібні замовлення; для сеніор-IT — рідко.</p>
+<div class="hl good">Простий документообіг, без вступу.</div><div class="hl bad">Дешеві замовлення, комісія ≈10 %.</div>
+</div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="useme-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="useme-more" hidden>
+<ul class="facts"><li><b>Виплати і JDG:</b> Useme виставляє рахунок і виплачує; точні умови для JDG (VAT/ZUS) не перевірив — з бухгалтером.</li><li><b>Поріг входу:</b> Безкоштовний акаунт.</li><li><b>Шанс отримати роботу / ставки:</b> Каталог переважно копірайтинг і графіка; висновок власний.</li></ul>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Простий документообіг</li><li>Нуль вступних</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Дрібні замовлення</li><li>≈10 % комісії</li></ul></div></div>
+<div class="rk">Джерела: <a href="https://ca.trustpilot.com/review/www.useme.com">Trustpilot</a><a href="https://quasa.io/pl/media/useme-czy-upwork-dla-polskiego-freelancera-klient-decyduje-o-koszcie">Тарифи (порівняння)</a></div>
+<a class="go" href="https://useme.com/pl/">Відкрити Useme ↗</a>
+</div></article><article class="card" id="justjoin">
+<div class="logo"><img src="img/justjoin.it.png" alt="Логотип justjoin.it" loading="lazy"></div>
+<div class="body">
+<div class="top"><h2>justjoin.it</h2><a class="ext" href="https://justjoin.it/" aria-label="Відкрити justjoin.it" title="Відкрити сайт"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="rate none">Відгуків не знайшов</span></div>
+<ul class="kv"><li><b>Модель:</b> Дошка вакансій (B2B-контракти)</li><li class="warn"><b>Комісія:</b> З кандидата нічого (не перевірено)</li><li class="good"><b>Плата за доступ:</b> Безкоштовно для кандидата (не перевірено)</li></ul>
+<p class="note1">Не підробіток, а ринкові ставки B2B — гарний орієнтир для переговорів.</p>
+<div class="hl good">Обов’язкові вилки ЗП в оголошеннях.</div><div class="hl bad">Це роботи на повну зайнятість, ринок після корекції.</div>
+</div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="justjoin-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="justjoin-more" hidden>
+<ul class="facts"><li><b>Виплати і JDG:</b> B2B-ставки нетто, без VAT; ZUS/податок залежить від форми на JDG — бухгалтер.</li><li><b>Поріг входу:</b> Безкоштовний профіль.</li><li><b>Шанс отримати роботу / ставки:</b> B2B нетто на місяць (звіт 2025): мід ≈18 900, сеніор ≈24 800 zł; ≈150 zł/год — моя арифметика (÷160 год).</li></ul>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Прозорі вилки</li><li>Реальні ринкові цифри</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Не гіг</li><li>Ринок не бумовий</li></ul></div></div>
+<div class="rk">Джерела: <a href="https://justjoin.it/salary-report/salary-statistics">Звіт про ЗП</a><a href="https://itwiz.pl/polski-rynek-it-po-korekcie-stabilizacja-zamiast-boomu-data-i-ai-na-pierwszym-planie/">Ринок</a></div>
+<a class="go" href="https://justjoin.it/">Відкрити justjoin.it ↗</a>
+</div></article><article class="card" id="nofluff">
+<div class="logo"><img src="img/nofluffjobs.com.png" alt="Логотип NoFluffJobs" loading="lazy"></div>
+<div class="body">
+<div class="top"><h2>NoFluffJobs</h2><a class="ext" href="https://nofluffjobs.com/pl" aria-label="Відкрити NoFluffJobs" title="Відкрити сайт"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="rate none">Відгуків не знайшов</span></div>
+<ul class="kv"><li><b>Модель:</b> Дошка вакансій (B2B-контракти)</li><li class="warn"><b>Комісія:</b> З кандидата нічого (не перевірено)</li><li class="good"><b>Плата за доступ:</b> Безкоштовно для кандидата (не перевірено)</li></ul>
+<p class="note1">Те саме, що justjoin.it: довгі B2B-контракти, не короткі гіги.</p>
+<div class="hl good">Обов’язкові вилки ЗП.</div><div class="hl bad">Не підробіток.</div>
+</div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="nofluff-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="nofluff-more" hidden>
+<ul class="facts"><li><b>Виплати і JDG:</b> Як вище: B2B нетто, бухгалтер.</li><li><b>Поріг входу:</b> Безкоштовний профіль.</li><li><b>Шанс отримати роботу / ставки:</b> Архітектор B2B >32 000 zł, fullstack/backend >20 000 zł нетто (вторинні медіа; загальної медіани не знайшов).</li></ul>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Прозорі вилки</li><li>Багато B2B</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Не гіг</li><li>Дані вторинні</li></ul></div></div>
+<div class="rk">Джерела: <a href="https://antyweb.pl/zarobki-w-it-2025">Огляд ЗП 2025</a></div>
+<a class="go" href="https://nofluffjobs.com/pl">Відкрити NoFluffJobs ↗</a>
+</div></article>
+<h2 class="sec">Рекомендація</h2>
+<article class="card pick" style="grid-template-columns:1fr"><div class="body">
+<ul class="facts"><li><span class="badge">Мій вибір</span> <b>GLG</b> — найбільша мережа, безкоштовна, 1 година дзвінка добре лягає в підробіток; зареєструйся першим.</li><li><b>Third Bridge</b> і <b>AlphaSights</b> — ті самі умови (без плати), різні потоки запитів: у мережах дзвінки випадкові, тому реєструйся у 2–3 одночасно.</li><li><b>Upwork</b> — єдиний «широкий» варіант з нульовим порогом, EU VAT reverse charge враховано; але Connects платні, а конкуренція висока.</li><li><b>Пропустити:</b> Intch/consultantgigs (платний доступ), Contra і Braintrust (слабкі відгуки), Malt (Польща не підтверджена), Arc (5,0 і невідома комісія). justjoin/NoFluff — не гіги, лише орієнтир ставок.</li><li>Перед першою фактурою: VAT-UE на JDG (reverse charge) і бухгалтер — умови виплат у польському JDG на жодному сайті не підтвердив.</li></ul></div></article>
+<footer>Пошук 14.12.2026, відкриті сторінки. Ставки й комісії можуть змінитися. Не взяв: Codementor (даних не знайшов), Expert360, Catalant. Логотипи — favicon сайтів.</footer>
+</div><script>(function () {
+  function setOpen(btn, open) {
+    var more = document.getElementById(btn.getAttribute('aria-controls'));
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    more.hidden = !open;
+  }
+  document.querySelectorAll('.toggle').forEach(function (btn) {
+    btn.addEventListener('click', function () { setOpen(btn, btn.getAttribute('aria-expanded') !== 'true'); });
+  });
+  var all = document.querySelector('[data-all]');
+  if (all) all.addEventListener('click', function () {
+    var btns = document.querySelectorAll('.toggle');
+    var open = [].some.call(btns, function (b) { return b.getAttribute('aria-expanded') !== 'true'; });
+    btns.forEach(function (b) { setOpen(b, open); });
+    all.setAttribute('aria-pressed', open ? 'true' : 'false'); all.setAttribute('aria-label', open ? 'Згорнути всі картки' : 'Розгорнути всі картки'); all.title = open ? 'Згорнути всі' : 'Розгорнути всі';
+  });
+  window.addEventListener('beforeprint', function () { document.querySelectorAll('.more').forEach(function (m) { m.hidden = false; }); });
+})();
+</script></body></html>
