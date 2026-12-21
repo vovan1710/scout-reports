@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EM та AI Engineering: англомовні альтернативи robot_dreams</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%8E%93%3C/text%3E%3C/svg%3E">
+<style>
+  :root { --bg:#f2f5f8; --surface:#fff; --ink:#1d2228; --muted:#5b6570; --line:#d9e0e7; --accent:#3a6ea5; --amber:#a86f12; --good:#1f7a4d; --good-soft:#e2f2e7; --bad:#b3261e; --bad-soft:#fcebe9; --warn:#8f5800; --warn-soft:#fcf0d9; --link:#0b5bb7; }
+  @media (prefers-color-scheme: dark) { :root { color-scheme: dark; --bg:#13171b; --surface:#1b2127; --ink:#e6ebf0; --muted:#9ba7b3; --line:#2c353e; --accent:#7fb0e6; --amber:#e8b04a; --good:#62cf95; --good-soft:#15291f; --bad:#ff8a80; --bad-soft:#3a1714; --warn:#f0b03c; --warn-soft:#2f2410; --link:#7db4ff; } }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { background: var(--bg); color: var(--ink); font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; margin: 0; }
+  img { max-width: 100%; }
+  .wrap { max-width: 940px; margin: 0 auto; padding: 20px 16px 40px; display: grid; gap: 12px; border-top: 4px solid var(--accent); }
+  .eyebrow { font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); font-weight: 600; }
+  h1 { font-size: 1.6rem; line-height: 1.15; margin: 0; }
+  h2 { font-size: 1.1rem; margin: 0; }
+  h3.sec { font-size: .8rem; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); margin: 10px 0 0; }
+  .chips { display: flex; flex-wrap: wrap; gap: 5px; }
+  .chip { border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 2px 10px; font-size: .82rem; white-space: nowrap; }
+  .chip b { color: var(--accent); }
+  .note { background: var(--warn-soft); border-left: 3px solid var(--warn); padding: 8px 12px; border-radius: 4px; font-size: .92rem; }
+  .note.bad { background: var(--bad-soft); border-color: var(--bad); }
+  .note b { color: var(--warn); } .note.bad b { color: var(--bad); }
+  .note p { margin: 4px 0; }
+  .tbl { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; font-size: .85rem; }
+  th, td { padding: 6px 8px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+  th { font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+  td.n { white-space: nowrap; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px; display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 8px 14px; align-items: start; }
+  .card.pick { border-color: var(--good); box-shadow: 0 0 0 1px var(--good); }
+  .card.ref { border-style: dashed; }
+  .photo { width: 100%; aspect-ratio: 1200/628; object-fit: cover; background: #fff; border-radius: 8px; border: 1px solid var(--line); display: block; }
+  .body { display: grid; gap: 6px; min-width: 0; overflow-wrap: anywhere; }
+  .top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+  .rank { font-weight: 800; color: var(--amber); font-size: 1.25rem; }
+  .badge { background: var(--good-soft); color: var(--good); border-radius: 999px; padding: 1px 9px; font-size: .75rem; font-weight: 700; }
+  .badge.w { background: var(--warn-soft); color: var(--warn); }
+  .badge.b { background: var(--bad-soft); color: var(--bad); }
+  .rate { font-size: .85rem; color: var(--muted); }
+  .stars { color: #e0a100; letter-spacing: 1px; }
+  .specs { display: flex; flex-wrap: wrap; gap: 4px; }
+  .specs span { background: var(--bg); border-radius: 6px; padding: 1px 7px; font-size: .8rem; }
+  .del { display: grid; grid-template-columns: max-content 1fr; gap: 2px 10px; font-size: .86rem; background: var(--bg); border-radius: 8px; padding: 6px 10px; margin: 0; }
+  .del dt { color: var(--muted); font-weight: 600; }
+  .del dd { margin: 0; }
+  .yes { color: var(--good); font-weight: 700; } .no { color: var(--bad); font-weight: 700; } .unk { color: var(--warn); font-weight: 700; }
+  .price { font-weight: 700; }
+  .uah { color: var(--muted); font-size: .9em; }
+  .close { margin: 0; font-size: .88rem; }
+  .cons { margin: 0; font-size: .86rem; color: var(--bad); padding-left: 1.1em; }
+  .go { font-weight: 600; font-size: .88rem; color: var(--link); text-decoration: none; }
+  .go:hover { text-decoration: underline; }
+  .toggle { grid-column: 1 / -1; display: flex; align-items: center; justify-content: center; gap: 4px; width: 100%; min-height: 36px; margin-top: 4px; padding: 5px 14px; background: var(--bg); color: var(--link); border: 1px solid var(--line); border-radius: 8px; font-weight: 600; font-size: .88rem; font-family: inherit; cursor: pointer; }
+  .toggle:hover { border-color: var(--link); }
+  .toggle .t-close, .toggle[aria-expanded="true"] .t-open { display: none; }
+  .toggle[aria-expanded="true"] .t-close { display: inline; }
+  .chev { display: inline-grid; place-items: center; }
+  .chev svg { width: 22px; height: 22px; transition: transform .2s; }
+  .toggle[aria-expanded="true"] .chev svg { transform: rotate(180deg); }
+  .more { grid-column: 1 / -1; display: grid; gap: 8px; font-size: .88rem; min-width: 0; }
+  .more[hidden] { display: none; }
+  .sum { font-size: .9rem; }
+  button:focus-visible, a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+  footer { font-size: .8rem; color: var(--muted); display: grid; gap: 4px; margin-top: 8px; }
+  footer p { margin: 0; }
+  @media (max-width: 620px) {
+    .card { grid-template-columns: 1fr; }
+    .photo { max-width: 100%; }
+    h1 { font-size: 1.35rem; }
+  }
+  .cons.pro { color: var(--good); }
+  .lbl { font-size:.72rem; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); font-weight:700; margin:2px 0 -2px; }
+  .more ul { margin:0; padding-left:1.1em; }
+  .more h4 { margin:4px 0 0; font-size:.8rem; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="eyebrow">Scout · 21.12.2026 · англомовні курси</div>
+  <h1>EM та AI Engineering англійською: чи є що взяти замість robot_dreams 1+1</h1>
+  <div class="chips"><span class="chip"><b>Еталон:</b> robot_dreams 1+1 = 69 000 грн ≈ 6 300 zł ≈ $1 520</span><span class="chip"><b>EM окремо:</b> ≈ 6 300 zł</span><span class="chip"><b>AI окремо:</b> ≈ 5 067 zł</span><span class="chip"><b>Курс:</b> 1 USD = 4,1420 zł (НБП, 21.12.2026)</span><span class="chip"><b>Карток:</b> 10 (5 + 5)</span></div>
+  <div class="note"><p><b>Загальний висновок:</b> англомовного аналога з тим самим інженерним EM-змістом (OKR, roadmap, найм, техборг, масштабування) за таку ціну немає. Усі live-когорти AI Engineering коштують стільки ж або більше, ніж весь пакет robot_dreams 1+1 (від ≈ 7 451 до 12 426 zł за <i>один</i> курс). Дешевшими англомовні варіанти виходять лише self-paced.</p>
+  <p><b>Рекомендована англомовна комбінація:</b> EM Survival Guide ($799 до 08.01.2027 ≈ 3 309 zł) + DeepLearning.AI Pro ($300/рік ≈ 1 243 zł) ≈ <b>4 552 zł</b>, тобто ≈ 1 750 zł дешевше за 1+1, але без live-занять і з вужчим покриттям. Найкраща live-пара — Kline + SwirlAI ≈ 13 047 zł, у 2 рази дорожче за 1+1. <b>Якщо live і програма важливі, robot_dreams 1+1 залишається вигіднішим.</b></p>
+  <p>Відгуки: на Maven не показують оцінки окремих відгуків і майже не видно 1–3★ текстів, тож середні й погані відгуки для більшості когорт «публічно недоступні», я їх не вигадував. Reforge (сторінка Engineering Leadership — 404), LeadDev Together (404) і Plato (закрита 12.2025) виключені.</p></div>
+
+  <h3 class="sec">Трек 1: Engineering Manager</h3>
+  <article class="card">
+    <img class="photo" src="img/em-kline-mgmt-fundamentals.jpg" alt="MGMT Fundamentals — Dave &amp; Marsden Kline (Maven) — зображення зі сторінки курсу" loading="lazy">
+    <div class="body">
+      <div class="top"><span class="rank">1.1</span><h2>MGMT Fundamentals — Dave &amp; Marsden Kline (Maven)</h2><span class="badge ">найкращий live</span> <span class="badge w">live-когорта</span> </div>
+      <div class="rate">Maven: <b>4,6 · 130 оцінок</b></div>
+      <div class="specs"><span>15 live-занять, вечір 18:00 CET (вт/ср/чт)</span><span>старт <b>19.01 – 04.02.2027</b></span><span>≈ 4 год live + 1–2 год проєкту на тиждень</span><span>сертифікат, спільнота, записи назавжди</span></div>
+      <div class="sum"><b>Ціна:</b> <span class="price">$950</span> ≈ <b>3 935 zł</b> (податок не вказано)</div>
+      <ul class="cons pro"><li>Найбільше соціальних доказів серед live-варіантів, підтверджена дата 2027</li><li>Практичні фреймворки (делегування, low performers, складні розмови) + групове коучингове заняття</li><li>Дешевше за EM від robot_dreams майже на 40%</li></ul>
+      <ul class="cons"><li>Загальний people-менеджмент, не інженерний: немає OKR, roadmap, техборгу, масштабування</li><li>Лише 2,5 тижні замість 20 занять; частина про побудову AI-асистентів</li></ul>
+      <div class="sum"><b>Проти robot_dreams 1+1:</b> дешевше за EM (3 935 vs 6 300 zł), але покриває лише «людську» половину програми.</div>
+      <div><a class="go" href="https://maven.com/dave-kline/mgmt-fundamentals" target="_blank" rel="noopener">Сторінка курсу ↗</a></div>
+    </div>
+    <button type="button" class="toggle" aria-expanded="false" aria-controls="c1-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+    <div class="more" id="c1-more" hidden>
+      <dl class="del"><dt>Лектори</dt><dd>Dave Kline — засновник MGMT, 20+ років керував підрозділами в Bridgewater і Moody’s; Marsden Kline — співзасновниця MGMT, коуч</dd><dt>Повернення</dt><dd>Maven Guarantee — до середини курсу (для курсів до 4 тижнів), за довідкою Maven; не перевіряв на самій сторінці</dd><dt>Програма</dt><dd>керування собою, потенціал, performance, конфлікти, метрики й рішення, manage up, 3 AI-інструменти</dd></dl>
+      <h4>Відгуки</h4><p><b>Середні (~3★):</b> частіше пишуть, що другий тиждень «поспішний» і теоретичний, бракує реальних прикладів; лектори багато беруть приклади зі своєї компанії.</p><p><b>Погані (1–2★):</b> 1–2★ тексти публічно не видно (Maven не показує оцінки окремих відгуків; прочитано ≈ 90 відгуків). Критичні: AI-частини не завжди пасують до enterprise.</p>
+    </div>
+  </article>
+  <article class="card">
+    <img class="photo" src="img/em-em-survival-guide.jpg" alt="EM Survival Guide — Cate Huston &amp; Jean Hsu — зображення зі сторінки курсу" loading="lazy">
+    <div class="body">
+      <div class="top"><span class="rank">1.2</span><h2>EM Survival Guide — Cate Huston &amp; Jean Hsu</h2><span class="badge w">async-когорта, без live</span> </div>
+      <div class="rate">Рейтингу <b>публічно немає</b>; лише один анонімний відгук на сторінці</div>
+      <div class="specs"><span>8 тижнів, 60–90 хв на тиждень</span><span>відкриття когорти <b>08.02.2027</b></span><span>особистий письмовий фідбек від обох авторів</span><span>live-дзвінків немає</span></div>
+      <div class="sum"><b>Ціна:</b> <span class="price">$799</span> early-bird до 08.01.2027, далі <span class="price">$899</span> ≈ <b>3 309 / 3 724 zł</b></div>
+      <ul class="cons pro"><li>Найбільш інженерний зміст серед англомовних: автори The Engineering Leader, VP Engineering</li><li>Особистий фідбек на кожне виконане завдання за невелику ціну</li><li>Мале тижневе навантаження</li></ul>
+      <ul class="cons"><li>Немає live, немає живої когорти для обговорень</li><li>Публічних відгуків немає (друга когорта); сертифікат і умови повернення не вказані</li></ul>
+      <div class="sum"><b>Проти robot_dreams 1+1:</b> ≈ 53–59% ціни EM, зміст сильніший за людьми й стратегією, але без OKR, найму, техборгу як окремих модулів.</div>
+      <div><a class="go" href="https://www.driyourcareer.com/em-survival-guide" target="_blank" rel="noopener">Сторінка курсу ↗</a> · <a class="go" href="https://cate.blog/2026/02/03/announcing-the-engineering-manager-survival-guide/" target="_blank" rel="noopener">Анонс ↗</a></div>
+    </div>
+    <button type="button" class="toggle" aria-expanded="false" aria-controls="c2-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+    <div class="more" id="c2-more" hidden>
+      <dl class="del"><dt>Лектори</dt><dd>Cate Huston — автор «The Engineering Leader», ex-DuckDuckGo, Automattic; Jean Hsu — VP Engineering, ex-Medium, Pulse, Range</dd><dt>Програма</dt><dd>4 модулі: енергія й межі, фідбек, чіткий напрям (стратегія), розширення лідерського діапазону</dd><dt>Сертифікат / спільнота / повернення</dt><dd>не вказано публічно</dd></dl>
+      <h4>Відгуки</h4><p><b>Середні (~3★):</b> відгуків немає, тому оцінити не можна.</p><p><b>Погані (1–2★):</b> відгуків немає. Це головний ризик: якість підтверджена лише іменами лекторів.</p>
+    </div>
+  </article>
+  <article class="card">
+    <img class="photo" src="img/em-em-accelerator.jpg" alt="EM Accelerator — Ryan Murphy — зображення зі сторінки курсу" loading="lazy">
+    <div class="body">
+      <div class="top"><span class="rank">1.3</span><h2>EM Accelerator — Ryan Murphy</h2><span class="badge ">найкращий self-paced</span> </div>
+      <div class="rate">Незалежних відгуків <b>не знайшов</b>; рейтинг лише на власному сайті</div>
+      <div class="specs"><span>self-paced, 9 модулів, 48 уроків, ≈ 2–3 год на тиждень</span><span>2 відео-1:1 з ментором + щомісячні live office hours</span><span>сертифікат після capstone</span><span>тиждень безкоштовно</span></div>
+      <div class="sum"><b>Ціна:</b> <span class="price">$599</span> разово («обмежений час», було $899) ≈ <b>2 481 zł</b>; VIP $1 999 ≈ 8 280 zł</div>
+      <ul class="cons pro"><li>Найдешевша програма з живим ментором і спільнотою</li><li>Створена саме для перших EM; ризик малий (тиждень безкоштовно + 7 днів на повернення)</li><li>Є AI-симуляції складних розмов</li></ul>
+      <ul class="cons"><li>Продукт одного автора, незалежних відгуків немає</li><li>Лише «людська» сторона: немає OKR, roadmap, найму, техборгу, масштабування</li><li>Ціна «limited time» може змінитись</li></ul>
+      <div class="sum"><b>Проти robot_dreams 1+1:</b> ≈ 40% ціни EM; доброго рівня для переходу в менеджмент, слабко для процесів і стратегії.</div>
+      <div><a class="go" href="https://www.emaccelerator.com/" target="_blank" rel="noopener">Сторінка курсу ↗</a></div>
+    </div>
+    <button type="button" class="toggle" aria-expanded="false" aria-controls="c3-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+    <div class="more" id="c3-more" hidden>
+      <dl class="del"><dt>Лектор</dt><dd>Ryan Murphy — ≈ 20 років в IT, ≈ 5 років лідерства в Yelp, спікер LeadDev/CTO Craft</dd><dt>Повернення</dt><dd>7 днів після оплати; VIP не повертається</dd></dl>
+      <h4>Відгуки</h4><p><b>Середні (~3★):</b> незалежних відгуків не знайшов.</p><p><b>Погані (1–2★):</b> незалежних відгуків не знайшов (Reddit, Trustpilot, Class Central порожні).</p>
+    </div>
+  </article>
+  <article class="card">
+    <img class="photo" src="img/em-educative-effective-em.jpg" alt="Become an Effective Software Engineering Manager — Educative — зображення зі сторінки курсу" loading="lazy">
+    <div class="body">
+      <div class="top"><span class="rank">1.4</span><h2>Become an Effective Software Engineering Manager — Educative</h2><span class="badge w">self-paced, текст</span> </div>
+      <div class="rate">Курс: <b>4,85 · 51 оцінка</b>. Платформа на Trustpilot: <b>2,7 · 64 відгуки</b></div>
+      <div class="specs"><span>≈ 10 год 45 хв тексту, 20 модулів, 170 уроків</span><span>оновлено 03.04.2026</span><span>сертифікат, AI-тьютор</span><span>за мотивами книги James Stanier (2020)</span></div>
+      <div class="sum"><b>Ціна:</b> підписка Standard <span class="price">$104/рік</span> (розпродаж кінця року, було $274) ≈ <b>431 zł</b></div>
+      <ul class="cons pro"><li>Найдешевше за все в звіті; охоплює найм, performance reviews, кар’єрні драбини</li><li>Підписка відкриває й курси з system design та AI (корисно для треку 2)</li></ul>
+      <ul class="cons"><li>Лише текст, жодної live-взаємодії; база з 2020–21</li><li>Скарги на платформу: автопродовження, відмови в поверненні, повільна підтримка</li></ul>
+      <div class="sum"><b>Проти robot_dreams 1+1:</b> ≈ 7% ціни EM; як довідник чудово, як заміна практики — ні.</div>
+      <div><a class="go" href="https://www.educative.io/courses/become-an-effective-engineering-manager" target="_blank" rel="noopener">Сторінка курсу ↗</a> · <a class="go" href="https://www.trustpilot.com/review/www.educative.io" target="_blank" rel="noopener">Trustpilot ↗</a></div>
+    </div>
+    <button type="button" class="toggle" aria-expanded="false" aria-controls="c4-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+    <div class="more" id="c4-more" hidden>
+      <dl class="del"><dt>Повернення</dt><dd>підписку не повертають; можна лише вимкнути автопродовження</dd><dt>Рейтинг Trustpilot</dt><dd>48% — 1★, 6% — 2★, 2% — 3★</dd></dl>
+      <h4>Відгуки</h4><p><b>Середні (~3★):</b> книжка за змістом спокійна, але «з застереженнями»; частина вважає матеріал загальним і текстово важким.</p><p><b>Погані (1–2★):</b> повторюється: автопродовження без нагадування, відмова повернути гроші, повільна підтримка (2025 – листопад 2026).</p>
+    </div>
+  </article>
+  <article class="card">
+    <img class="photo" src="img/em-plumeria-leadership-accelerator.jpg" alt="Leadership Accelerator — Cody Wright &amp; Clare Gobel (Plumeria, Maven) — зображення зі сторінки курсу" loading="lazy">
+    <div class="body">
+      <div class="top"><span class="rank">1.5</span><h2>Leadership Accelerator — Cody Wright &amp; Clare Gobel (Plumeria, Maven)</h2><span class="badge b">дорого</span> <span class="badge w">live-когорта</span> </div>
+      <div class="rate">Maven: <b>4,4 · 7 оцінок</b> (малий зразок)</div>
+      <div class="specs"><span>20 live-занять, 10 тижнів, 2 × 1 год на тиждень, 18:00 CET</span><span><b>12.01 – 20.03.2027</b></span><span>сертифікат, спільнота, записи</span></div>
+      <div class="sum"><b>Ціна:</b> <span class="price">$2 250</span> ≈ <b>9 320 zł</b></div>
+      <ul class="cons pro"><li>Найближчий за форматом до robot_dreams (20 занять, щотижневе застосування)</li><li>Лектор з Apple University, коучинг-група кожну п’ятницю</li></ul>
+      <ul class="cons"><li>Загальне лідерство, нічого інженерного; багато HR/ops-учасників</li><li>Лише 7 оцінок; дорожче за весь 1+1</li></ul>
+      <div class="sum"><b>Проти robot_dreams 1+1:</b> ≈ 1,5× ціни одного EM, більше за весь пакет 1+1; має сенс тільки якщо платить роботодавець.</div>
+      <div><a class="go" href="https://maven.com/plumeria/leadershipaccelerator" target="_blank" rel="noopener">Сторінка курсу ↗</a></div>
+    </div>
+    <button type="button" class="toggle" aria-expanded="false" aria-controls="c5-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+    <div class="more" id="c5-more" hidden>
+      <dl class="del"><dt>Лектори</dt><dd>Cody Wright — 10+ років в Apple University, засновник Plumeria; Clare Gobel — засновниця Rethink Skills, 20+ років HR у стартапах</dd><dt>Повернення</dt><dd>Maven Guarantee — до кінця 2-го тижня (довідка Maven)</dd></dl>
+      <h4>Відгуки</h4><p><b>Середні (~3★):</b> хотіли більше кейсів і реальних прикладів; користь лише якщо приносити власні ситуації.</p><p><b>Погані (1–2★):</b> 1–2★ публічно не видно.</p>
+    </div>
+  </article>
+
+  <h3 class="sec">Трек 2: AI Engineering</h3>
+  <article class="card">
+    <img class="photo" src="img/ai-swirlai.jpg" alt="End-to-End AI Engineering Bootcamp — Aurimas Griciunas (SwirlAI, Maven) — зображення зі сторінки курсу" loading="lazy">
+    <div class="body">
+      <div class="top"><span class="rank">2.1</span><h2>End-to-End AI Engineering Bootcamp — Aurimas Griciunas (SwirlAI, Maven)</h2><span class="badge ">найкращий live</span> <span class="badge w">live-когорта</span> </div>
+      <div class="rate">Maven: <b>4,9 · 125 відгуків</b></div>
+      <div class="specs"><span>8 тижнів, 2 live-блоки по 2 год на тиждень (11:00–13:00 EST = 17:00–19:00 Варшава)</span><span>старт <b>18.01 – 14.03.2027</b></span><span>10–17 год на тиждень (сторінка суперечить сама собі)</span><span>ментор, сертифікат, $500 Modal-кредитів</span></div>
+      <div class="sum"><b>Ціна:</b> <span class="price">$2 200</span> ≈ <b>9 112 zł</b> (податок не вказано)</div>
+      <ul class="cons pro"><li>Програма майже 1:1 з robot_dreams: LLM API, RAG, агенти, MCP + A2A, evals з CI-гейтами, FastAPI/Docker/Kubernetes</li><li>Найвищий рейтинг при 100+ відгуках, пряме менторство</li><li>Лектор — ex-CPO Neptune.ai</li></ul>
+      <ul class="cons"><li>≈ 1,45× ціни всього 1+1 за один курс</li><li>Велике навантаження (10–17 год/тиждень)</li></ul>
+      <div class="sum"><b>Проти robot_dreams 1+1:</b> дорожче за весь пакет 1+1; виправдано лише якщо потрібні англійська, глибина production і менторство.</div>
+      <div><a class="go" href="https://maven.com/swirl-ai/end-to-end-ai-engineering" target="_blank" rel="noopener">Сторінка курсу ↗</a></div>
+    </div>
+    <button type="button" class="toggle" aria-expanded="false" aria-controls="c6-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+    <div class="more" id="c6-more" hidden>
+      <dl class="del"><dt>Лектор</dt><dd>Aurimas Griciunas — засновник SwirlAI, ex-CPO Neptune.ai, 10+ років DS/ML/SWE</dd><dt>Додатково</dt><dd>30+ год відео, 200+ сторінок читання, SwirlAI Talent Collective</dd><dt>Повернення</dt><dd>Maven Guarantee — до кінця 2-го тижня (довідка Maven)</dd></dl>
+      <h4>Відгуки</h4><p><b>Середні (~3★):</b> середніх відгуків публічно немає; з відгуків згадують «реальні часові витрати».</p><p><b>Погані (1–2★):</b> 1–2★ публічно немає. Загальні скарги на Maven: ціна й нерівна якість між лекторами.</p>
+    </div>
+  </article>
+  <article class="card pick">
+    <img class="photo" src="img/ai-deeplearningai-agentic.jpg" alt="DeepLearning.AI Pro: «Agentic AI» (Andrew Ng) + «Retrieval Augmented Generation» — зображення зі сторінки курсу" loading="lazy">
+    <div class="body">
+      <div class="top"><span class="rank">2.2</span><h2>DeepLearning.AI Pro: «Agentic AI» (Andrew Ng) + «Retrieval Augmented Generation»</h2><span class="badge ">Мій вибір</span> <span class="badge w">self-paced</span> </div>
+      <div class="rate">Coursera: Agentic AI <b>4,2 · 22 відгуки</b>; RAG <b>4,8 · 228 відгуків</b></div>
+      <div class="specs"><span>Agentic AI ≈ 10 год, оновлено 14.12.2026</span><span>RAG ≈ 26 год (≈ 5 год на тиждень), оновлено 15.12.2026</span><span>графовані лаби, сертифікат (Pro), форум</span><span>7 днів безкоштовно</span></div>
+      <div class="sum"><b>Ціна:</b> Pro <span class="price">$300/рік</span> ($25/міс при річній оплаті) ≈ <b>1 243 zł</b>, або $30/міс ≈ 124 zł/міс, + податки. Аудит відео безкоштовно</div>
+      <ul class="cons pro"><li>Найкраща ціна: ≈ 1/5 всього пакета 1+1 і весь каталог на рік</li><li>Свіжі курси (грудень 2026): агенти, MCP, RAG, evals</li><li>Фреймворк-агностичні патерни від Andrew Ng</li></ul>
+      <ul class="cons"><li>Без live, ментора й код-рев’ю</li><li>Production і безпека — на вступному рівні; у лабах бувають 429/квоти</li></ul>
+      <div class="sum"><b>Проти robot_dreams 1+1:</b> ≈ 20% вартості пакета 1+1; не замінює живу дисципліну, але закриває більшість тем AI-курсу.</div>
+      <div><a class="go" href="https://www.deeplearning.ai/courses/agentic-ai/" target="_blank" rel="noopener">Agentic AI ↗</a> · <a class="go" href="https://www.deeplearning.ai/courses/retrieval-augmented-generation-rag/" target="_blank" rel="noopener">RAG ↗</a> · <a class="go" href="https://www.coursera.org/learn/dlai-agentic-ai/reviews" target="_blank" rel="noopener">Відгуки Coursera ↗</a></div>
+    </div>
+    <button type="button" class="toggle" aria-expanded="false" aria-controls="c7-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+    <div class="more" id="c7-more" hidden>
+      <dl class="del"><dt>Лектори</dt><dd>Andrew Ng; RAG — Zain Hasan (Together.ai)</dd><dt>Умови</dt><dd>Pro-підписка за сторонніми відгуками не повертається при поновленні</dd></dl>
+      <h4>Відгуки</h4><p><b>Середні (~3★):</b> Agentic AI: 0% трійок; у RAG мало середніх: бракує інструкції для локального запуску на Windows, платити знову після закінчення доступу.</p><p><b>Погані (1–2★):</b> «Дуже складно», «не працює»; незалежний огляд: вступ, а не production-плейбук, поверхневі автоперевірки, спільний API-ключ дає 429.</p>
+    </div>
+  </article>
+  <article class="card">
+    <img class="photo" src="img/ai-grigorev-buildcamp.jpg" alt="AI Engineering Buildcamp: From RAG to Agents — Alexey Grigorev (Maven) — зображення зі сторінки курсу" loading="lazy">
+    <div class="body">
+      <div class="top"><span class="rank">2.3</span><h2>AI Engineering Buildcamp: From RAG to Agents — Alexey Grigorev (Maven)</h2><span class="badge w">live-когорта</span> </div>
+      <div class="rate">Maven: <b>4,8 · 58 відгуків</b></div>
+      <div class="specs"><span>≈ 6–7 тижнів, 8 live-занять по 1 год (17:00 Варшава)</span><span>старт <b>25.01 – 15.03.2027</b></span><span>≥ 5 год на тиждень + проєкт, demo day</span><span>можна й self-paced за ту саму ціну</span></div>
+      <div class="sum"><b>Ціна:</b> <span class="price">$1 799</span> ≈ <b>7 451 zł</b></div>
+      <ul class="cons pro"><li>Найдешевший live із трьох; проєктний підхід і demo day</li><li>Дуже авторитетний лектор: DataTalks.Club, Zoomcamps (100k+ учнів)</li><li>Покриває LLM, RAG, агентів, evals, моніторинг, деплой</li></ul>
+      <ul class="cons"><li>Лише 1 год live на тиждень, переважно самостійна робота</li><li>MCP — необов’язковий модуль; мала база відгуків</li></ul>
+      <div class="sum"><b>Проти robot_dreams 1+1:</b> ≈ 1,2× всього пакета 1+1 за один курс і значно менше live, ніж у robot_dreams.</div>
+      <div><a class="go" href="https://maven.com/alexey-grigorev/from-rag-to-agents" target="_blank" rel="noopener">Сторінка курсу ↗</a></div>
+    </div>
+    <button type="button" class="toggle" aria-expanded="false" aria-controls="c8-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+    <div class="more" id="c8-more" hidden>
+      <dl class="del"><dt>Лектор</dt><dd>Alexey Grigorev — засновник DataTalks.Club, Kaggle Master, автор «Machine Learning Bookcamp»</dd><dt>Сертифікат</dt><dd>для live-когорт, видає AI Shipping Labs</dd></dl>
+      <h4>Відгуки</h4><p><b>Середні (~3★):</b> середніх відгуків публічно немає.</p><p><b>Погані (1–2★):</b> 1–2★ публічно немає; незалежних відгуків не знайшов.</p>
+    </div>
+  </article>
+  <article class="card">
+    <img class="photo" src="img/ai-aimakerspace.jpg" alt="The AI Engineering Bootcamp — AI Makerspace (Maven) — зображення зі сторінки курсу" loading="lazy">
+    <div class="body">
+      <div class="top"><span class="rank">2.4</span><h2>The AI Engineering Bootcamp — AI Makerspace (Maven)</h2><span class="badge b">дорого</span> <span class="badge w">live-когорта</span> </div>
+      <div class="rate">Maven: <b>4,8 · 127 відгуків</b></div>
+      <div class="specs"><span>6 тижнів, 2 live-заняття по 2 год (20:00–22:00 Варшава)</span><span>когорти <b>11.01 – 11.02</b> і <b>22.02 – 24.03.2027</b></span><span>≥ 10 год на тиждень</span><span>книга Wiley у комплекті</span></div>
+      <div class="sum"><b>Ціна:</b> <span class="price">$3 000</span> ≈ <b>12 426 zł</b> + ≈ $100 на API</div>
+      <ul class="cons pro"><li>Найстаріший AI Eng-буткемп на Maven (з 2024), дві когорти у Q1 2027</li><li>Глибина в агентах і evals</li></ul>
+      <ul class="cons"><li>Найдорожчий з огляду; ≈ 2× ціни всього 1+1</li><li>MCP і API-деплой не видно в публічній програмі; пізній вечір</li></ul>
+      <div class="sum"><b>Проти robot_dreams 1+1:</b> ≈ 2× пакета 1+1 за один курс; невигідно, якщо не платить роботодавець.</div>
+      <div><a class="go" href="https://maven.com/aimakerspace/ai-eng-bootcamp" target="_blank" rel="noopener">Сторінка курсу ↗</a></div>
+    </div>
+    <button type="button" class="toggle" aria-expanded="false" aria-controls="c9-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+    <div class="more" id="c9-more" hidden>
+      <dl class="del"><dt>Лектори</dt><dd>Greg Loughnane (засновник AI Makerspace), Dragos Crintea (Director of AI Enablement, LSEG)</dd></dl>
+      <h4>Відгуки</h4><p><b>Середні (~3★):</b> середніх відгуків публічно немає.</p><p><b>Погані (1–2★):</b> 1–2★ публічно немає; незалежних відгуків не знайшов.</p>
+    </div>
+  </article>
+  <article class="card">
+    <img class="photo" src="img/ai-hf-agents.jpg" alt="AI Agents Course — Hugging Face — зображення зі сторінки курсу" loading="lazy">
+    <div class="body">
+      <div class="top"><span class="rank">2.5</span><h2>AI Agents Course — Hugging Face</h2><span class="badge w">безкоштовно, self-paced</span> </div>
+      <div class="rate">Агрегованого рейтингу <b>немає</b>; є сторонні огляди</div>
+      <div class="specs"><span>4 розділи + 3 бонуси, ≈ 20–30 год (оцінка сторонніх)</span><span>сертифікати Fundamentals і Completion</span><span>Discord, GitHub</span></div>
+      <div class="sum"><b>Ціна:</b> <span class="price">безкоштовно</span> = <b>0 zł</b></div>
+      <ul class="cons pro"><li>Безкоштовно із сертифікатом, практика в HF Spaces</li><li>Кілька фреймворків: smolagents, LlamaIndex, LangGraph</li></ul>
+      <ul class="cons"><li>Лише агенти: без production-API та MCP</li><li>Баги в квізах, слабкий сигнал сертифіката для роботодавців</li></ul>
+      <div class="sum"><b>Проти robot_dreams 1+1:</b> безкоштовне доповнення, не заміна.</div>
+      <div><a class="go" href="https://huggingface.co/learn/agents-course" target="_blank" rel="noopener">Сторінка курсу ↗</a></div>
+    </div>
+    <button type="button" class="toggle" aria-expanded="false" aria-controls="c10-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+    <div class="more" id="c10-more" hidden>
+      <dl class="del"><dt>Примітка</dt><dd>Anthropic Academy (безкоштовні курси про Claude API та MCP) існує, але список курсів не перевірено: сайт віддав 403 автоматичному читанню</dd></dl>
+      <h4>Відгуки</h4><p><b>Середні (~3★):</b> скаржаться, що потрібен добрий Python.</p><p><b>Погані (1–2★):</b> фінальний Unit 4 дає мало підказок; зламаний квіз Unit 2 (GitHub, 03.2026); визнано обман у лідерборді.</p>
+    </div>
+  </article>
+
+  <footer>
+    <p><b>Дата пошуку:</b> 21.12.2026. Курс НБП (таблиця 247/A/NBP/2026): 1 USD = 4,1420 zł, 1 EUR = 4,4290 zł; суми округлені. Ціни можуть змінитися; Maven і Educative не вказують, чи податок включено. Умови повернення Maven — зі сторонніх підсумків і довідки Maven, на самих сторінках курсів не перевіряв.</p>
+    <p><b>Не знайшов:</b> середніх і поганих відгуків про Maven-когорти та EM Accelerator на Reddit, Trustpilot, Course Report, Class Central. Anthropic Academy не перевірено (403). Виключені за браком 2027-когорти: Kelly Vaughn, manager.dev, Management Deltas, Tim Inman; Berkeley ELPP ($12 800) — надто дорого; Hamel Husain і Shreya Shankar «AI Evals» ($4 500) — вузько й дорого.</p>
+    <p>Нічого не купував, не реєструвався, ні в що не входив і нікому не писав.</p>
+  </footer>
+</main>
+<script>(function () {
+  function setOpen(btn, open) {
+    var more = document.getElementById(btn.getAttribute('aria-controls'));
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    more.hidden = !open;
+  }
+  document.querySelectorAll('.toggle').forEach(function (btn) {
+    btn.addEventListener('click', function () { setOpen(btn, btn.getAttribute('aria-expanded') !== 'true'); });
+  });
+  window.addEventListener('beforeprint', function () { document.querySelectorAll('.more').forEach(function (m) { m.hidden = false; }); });
+})();
+</script>
+</body>
+</html>
