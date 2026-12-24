@@ -1,0 +1,689 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mounjaro (тирзепатид): ризики для органів і що з ними робити (24.12)</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%A9%BA%3C/text%3E%3C/svg%3E">
+<style>
+:root{--bg:#f3f5f7;--surface:#fff;--ink:#1c2228;--muted:#5a6570;--line:#dde3e8;--accent:#3d6a8c;--good:#1f7a4d;--good-soft:#e2f2e7;--bad:#b3261e;--bad-soft:#fcebe9;--warn:#8f5800;--warn-soft:#fcf0d9;--link:#0b5bb7}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#13171b;--surface:#1b2026;--ink:#e6ebef;--muted:#9ca8b3;--line:#2c343c;--accent:#86b3d6;--good:#62cf95;--good-soft:#15291f;--bad:#ff8a80;--bad-soft:#3a1714;--warn:#e8b04a;--warn-soft:#332611;--link:#8ab8f5}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;margin:0;overflow-x:hidden}
+.wrap{max-width:860px;margin:0 auto;padding:20px 16px 40px;display:grid;grid-template-columns:minmax(0,1fr);gap:12px;border-top:4px solid var(--accent)}
+.wrap>*{min-width:0}
+.eyebrow{font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);font-weight:600}
+h1{font-size:1.5rem;line-height:1.2;margin:0}
+h2{font-size:1.15rem;margin:0;line-height:1.3}
+h2.part{margin:18px 2px 0;font-size:1.3rem}
+h3{font-size:.95rem;margin:10px 0 2px}
+p{margin:4px 0}
+a{color:var(--link);overflow-wrap:anywhere}
+ul,ol{margin:4px 0;padding-left:1.15em}li{margin:3px 0}
+.note{background:var(--warn-soft);border-left:3px solid var(--warn);padding:8px 12px;border-radius:4px;font-size:.92rem}
+.note.bad{background:var(--bad-soft);border-color:var(--bad)}
+.note.info{background:var(--good-soft);border-color:var(--good)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;display:grid;grid-template-columns:minmax(0,1fr);gap:8px;overflow-wrap:anywhere;scroll-margin-top:8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:2px 10px;font-size:.8rem}
+a.chip{text-decoration:none;color:var(--link);display:inline-flex;align-items:center;min-height:32px}
+.badges{display:flex;flex-wrap:wrap;gap:6px}
+.tag{display:inline-block;font-size:.74rem;font-weight:700;border-radius:999px;padding:2px 9px}
+.g{background:var(--good-soft);color:var(--good)}.w{background:var(--warn-soft);color:var(--warn)}.b{background:var(--bad-soft);color:var(--bad)}.n{background:var(--bg);color:var(--muted);border:1px solid var(--line)}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:6px}
+.num{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:.78rem;color:var(--muted);line-height:1.35}
+.num b{display:block;font-size:1.15rem;color:var(--ink);line-height:1.3}
+.flag{font-size:.9rem;background:var(--bad-soft);border-radius:6px;padding:6px 10px}
+.flag b{color:var(--bad)}
+.toggle{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;min-height:40px;padding:6px 14px;background:var(--bg);color:var(--link);border:1px solid var(--line);border-radius:8px;font:600 .9rem system-ui,-apple-system,sans-serif;cursor:pointer}
+.toggle:hover{border-color:var(--link)}
+.toggle .t-close,.toggle[aria-expanded="true"] .t-open{display:none}
+.toggle[aria-expanded="true"] .t-close{display:inline}
+.toggle svg{width:20px;height:20px;transition:transform .2s}
+.toggle[aria-expanded="true"] svg{transform:rotate(180deg)}
+.more{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;font-size:.92rem;min-width:0}
+.more[hidden]{display:none}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:.86rem}
+th,td{border-bottom:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+th{font-size:.72rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+td.r,th.r{text-align:right;white-space:nowrap}
+.ev{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:6px 10px;margin:0}
+.ev dt{font-weight:600}.ev dd{margin:0}
+.src{font-size:.8rem;color:var(--muted)}
+footer{color:var(--muted);font-size:.8rem}
+a:focus-visible,button:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+@media (max-width:640px){body{font-size:16px}h1{font-size:1.3rem}.ev{grid-template-columns:minmax(0,1fr)}.ev dt{margin-top:6px}.toggle{min-height:44px}a.chip{min-height:44px;font-size:.9rem}.more{font-size:.95rem}
+table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}table.stack thead{display:none}table.stack tr{border-bottom:1px solid var(--line);padding:6px 0}table.stack td{border:0;padding:1px 0;text-align:left;white-space:normal}table.stack td[data-l]::before{content:attr(data-l) ": ";color:var(--muted);font-size:.8rem}}
+</style>
+</head>
+<body><main class="wrap">
+<div class="eyebrow">Огляд доказів · станом на 24.12.2026</div>
+<h1>Mounjaro (тирзепатид): ризики для кожної системи органів і що реально допомагає</h1>
+<div class="chips">
+<span class="chip">Агоніст GIP + GLP-1</span><span class="chip">1 укол на тиждень</span><span class="chip">старт 2,5 мг → крок +2,5 мг не частіше ніж раз на 4 тижні → макс. 15 мг</span><span class="chip">T½ ≈ 5 днів</span><span class="chip">вага −15…−21% за 72 тижні (без діабету)</span>
+</div>
+
+<div class="note"><b>Не медична порада.</b> Це освітній огляд досліджень та офіційних інструкцій. Дозу, аналізи, добавки й ліки вирішуй з лікарем.</div>
+
+<section class="card">
+<h2>Коротко</h2>
+<ul>
+<li><b>Найчастіше страждає ШКТ.</b> Нудота, діарея, блювання, закреп: переважно легкі чи помірні, під час підвищення дози. Приблизно кожен 26-й на 15 мг припиняє лікування через це понад плацебо.</li>
+<li><b>Нечасте, але серйозне:</b> панкреатит, гострий холецистит, ураження нирок від зневоднення, аспірація під наркозом, раптова втрата зору (NAION), тяжка алергія.</li>
+<li><b>Наслідки швидкого схуднення:</b> втрата нежирової маси, зокрема м’язів (≈¼ скинутої ваги), випадіння волосся (жінки 7% проти 1%), «впале» обличчя, камені в жовчному.</li>
+<li><b>Пероральні контрацептиви</b> можуть діяти слабше: бар’єрний метод 4 тижні після старту й після кожного підвищення дози або непероральний метод (з грудня 2026 це радять і в ЄС).</li>
+<li><b>Найсильніший доказ захисту:</b> силові тренування 3 рази на тиждень (РКД на тирзепатиді). <b>Колаген</b> від випадіння волосся не доведений.</li>
+</ul>
+</section>
+
+<nav class="chips" aria-label="Зміст">
+<a class="chip" href="#base">Препарат і дослідження</a><a class="chip" href="#contra">Протипоказання й взаємодії</a><a class="chip" href="#gi">ШКТ</a><a class="chip" href="#gall">Жовчний</a><a class="chip" href="#panc">Підшлункова</a><a class="chip" href="#endo">Щитоподібна й цукор</a><a class="chip" href="#muscle">М’язи й кістки</a><a class="chip" href="#hair">Волосся й шкіра</a><a class="chip" href="#kidney">Нирки</a><a class="chip" href="#cv">Серце</a><a class="chip" href="#eyes">Очі</a><a class="chip" href="#nerve">Нерви й психіка</a><a class="chip" href="#repro">Репродукція</a><a class="chip" href="#anes">Наркоз</a><a class="chip" href="#fix">Що робити</a><a class="chip" href="#flags">Червоні прапорці</a><a class="chip" href="#sources">Джерела</a>
+</nav>
+
+<h2 class="part">1. Препарат</h2>
+
+<section class="card" id="base">
+<h2>Як працює і на чому тримаються докази</h2>
+<p>Тирзепатид одночасно активує рецептори двох гормонів кишківника, <b>GIP і GLP-1</b>. Він посилює виділення інсуліну, коли цукор високий, знижує глюкагон, зменшує апетит і сповільнює спорожнення шлунка (найсильніше після першої дози, далі ефект слабшає). <a href="https://pi.lilly.com/us/mounjaro-uspi.pdf">Інструкція FDA</a></p>
+<p>У США <b>Mounjaro</b> призначають при діабеті 2 типу, а той самий препарат під назвою <b>Zepbound</b> при ожирінні. У ЄС <b>Mounjaro</b> має обидва показання: діабет 2 типу (з 10 років) і контроль ваги в дорослих (ІМТ ≥30 або 27–30 із супутньою хворобою). <a href="https://www.ema.europa.eu/en/medicines/human/EPAR/mounjaro">EMA</a></p>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="more-base"><span class="t-open">Ключові клінічні дослідження</span><span class="t-close">Згорнути</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="more" id="more-base" hidden>
+<p>Усі основні дослідження фінансував виробник (Eli Lilly). Відсотки ваги: аналіз усіх рандомізованих. EMA наводить вищі цифри (лише для тих, хто приймав препарат), не порівнюй їх напряму.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Дослідження</th><th>Хто і з чим порівнювали</th><th>Головний результат</th></tr></thead><tbody>
+<tr><td><a href="https://pubmed.ncbi.nlm.nih.gov/34186022/"><b>SURPASS-1</b></a></td><td data-l="Дизайн">478, діабет 2, плацебо, 40 тиж.</td><td data-l="Результат">HbA1c −1,87…−2,07% проти +0,04; вага −7…−9,5 кг</td></tr>
+<tr><td><a href="https://pubmed.ncbi.nlm.nih.gov/34170647/"><b>SURPASS-2</b></a></td><td data-l="Дизайн">1879, семаглутид 1 мг, 40 тиж.</td><td data-l="Результат">HbA1c −2,01…−2,30 проти −1,86; додаткові −1,9…−5,5 кг</td></tr>
+<tr><td><a href="https://pubmed.ncbi.nlm.nih.gov/34370970/"><b>SURPASS-3</b></a></td><td data-l="Дизайн">1444, інсулін деглюдек, 52 тиж.</td><td data-l="Результат">HbA1c −1,93…−2,37 проти −1,34; вага −7,5…−12,9 кг проти +2,3</td></tr>
+<tr><td><a href="https://pubmed.ncbi.nlm.nih.gov/34672967/"><b>SURPASS-4</b></a></td><td data-l="Дизайн">2002, високий серцевий ризик, інсулін гларгін</td><td data-l="Результат">кращий контроль цукру, менше гіпоглікемій; серцеві події HR 0,74 (незначуще)</td></tr>
+<tr><td><a href="https://pubmed.ncbi.nlm.nih.gov/35133415/"><b>SURPASS-5</b></a></td><td data-l="Дизайн">475, додаток до гларгіну, 40 тиж.</td><td data-l="Результат">HbA1c −2,11…−2,40 проти −0,86; вага −5,4…−8,8 кг проти +1,6</td></tr>
+<tr><td><a href="https://pubmed.ncbi.nlm.nih.gov/41406444/"><b>SURPASS-CVOT</b></a></td><td data-l="Дизайн">13 299, діабет 2 + атеросклероз, дулаглутид, ≈4 роки</td><td data-l="Результат">інфаркт/інсульт/серцева смерть HR 0,92 (0,83–1,01): не гірше, але й не краще</td></tr>
+<tr><td><a href="https://pubmed.ncbi.nlm.nih.gov/35658024/"><b>SURMOUNT-1</b></a></td><td data-l="Дизайн">2539, ожиріння без діабету, 72 тиж.</td><td data-l="Результат">вага −15,0 / −19,5 / −20,9% (5/10/15 мг) проти −3,1%</td></tr>
+<tr><td><a href="https://pubmed.ncbi.nlm.nih.gov/39536238/"><b>SURMOUNT-1, 3 роки</b></a></td><td data-l="Дизайн">1032 з переддіабетом, 176 тиж.</td><td data-l="Результат">вага −12,3 / −18,7 / −19,7% проти −1,3%; діабет 1,3% проти 13,3%; нових сигналів безпеки немає</td></tr>
+<tr><td><a href="https://pubmed.ncbi.nlm.nih.gov/37385275/"><b>SURMOUNT-2</b></a></td><td data-l="Дизайн">938, ожиріння + діабет 2</td><td data-l="Результат">вага −12,8 / −14,7% (10/15 мг) проти −3,2%</td></tr>
+<tr><td><a href="https://pubmed.ncbi.nlm.nih.gov/37840095/"><b>SURMOUNT-3</b></a></td><td data-l="Дизайн">579, після схуднення ≥5% на дієті</td><td data-l="Результат">ще −18,4% проти +2,5%</td></tr>
+<tr><td><a href="https://pubmed.ncbi.nlm.nih.gov/38078870/"><b>SURMOUNT-4</b></a></td><td data-l="Дизайн">670 після 36 тиж.: далі препарат чи плацебо</td><td data-l="Результат">продовжили −5,5%, припинили +14,0% за рік</td></tr>
+<tr><td><a href="https://pubmed.ncbi.nlm.nih.gov/40353578/"><b>SURMOUNT-5</b></a></td><td data-l="Дизайн">751, семаглутид, відкрите, 72 тиж.</td><td data-l="Результат">вага −20,2% проти −13,7%</td></tr>
+<tr><td><a href="https://pubmed.ncbi.nlm.nih.gov/42119587/"><b>SURMOUNT-MAINTAIN</b></a></td><td data-l="Дизайн">378, підтримка після 60 тиж. (Lancet 2026)</td><td data-l="Результат">на 112 тиж.: повна доза −21,9%, 5 мг −16,6%, плацебо −9,9%</td></tr>
+<tr><td><a href="https://pubmed.ncbi.nlm.nih.gov/38912654/"><b>SURMOUNT-OSA</b></a></td><td data-l="Дизайн">469, апное сну (2 дослідження), 52 тиж.</td><td data-l="Результат">індекс апное −25,3 проти −5,3 та −29,3 проти −5,5 подій/год</td></tr>
+<tr><td><a href="https://pubmed.ncbi.nlm.nih.gov/39555826/"><b>SUMMIT</b></a></td><td data-l="Дизайн">731, серцева недостатність зі збереженою фракцією + ожиріння</td><td data-l="Результат">серцева смерть або погіршення СН: HR 0,62</td></tr>
+<tr><td><a href="https://pubmed.ncbi.nlm.nih.gov/38856224/"><b>SYNERGY-NASH</b></a></td><td data-l="Дизайн">190, жирова хвороба печінки з фіброзом, фаза 2</td><td data-l="Результат">зникнення запалення 44–62% проти 10% (показання ще немає)</td></tr>
+</tbody></table></div>
+</div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="more-freq"><span class="t-open">Частота побічних ефектів за EMA (офіційні категорії)</span><span class="t-close">Згорнути</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="more" id="more-freq" hidden>
+<dl class="ev">
+<dt>Дуже часто (≥1 з 10)</dt><dd>нудота, діарея, блювання, біль у животі, закреп, втома, зниження апетиту (при діабеті), гіпоглікемія разом із сульфонілсечовиною чи інсуліном</dd>
+<dt>Часто (1–10 зі 100)</dt><dd>диспепсія, здуття, відрижка, гази, рефлюкс, випадіння волосся, запаморочення, низький тиск, алергія, реакції в місці уколу, прискорений пульс, підвищення ліпази, амілази, кальцитоніну</dd>
+<dt>Нечасто (1–10 з 1000)</dt><dd>камені в жовчному, холецистит, гострий панкреатит, сповільнене спорожнення шлунка, порушення смаку, дизестезія (печіння, чутлива шкіра)</dd>
+<dt>Рідко (1–10 з 10 000)</dt><dd>анафілаксія, ангіоневротичний набряк</dd>
+<dt>Після виходу на ринок (FDA)</dt><dd>непрохідність кишківника, тяжкий закреп із каловими каменями, аспірація під наркозом; частота невідома</dd>
+</dl>
+<p class="src"><a href="https://www.ema.europa.eu/en/documents/product-information/mounjaro-epar-product-information_en.pdf">SmPC Mounjaro (EMA)</a> · <a href="https://pi.lilly.com/us/mounjaro-uspi.pdf">Mounjaro PI (FDA, 12/2026)</a> · <a href="https://pi.lilly.com/us/zepbound-uspi.pdf">Zepbound PI (FDA, 12/2026)</a></p>
+</div>
+</section>
+
+<section class="card" id="contra">
+<h2>Протипоказання й взаємодії з ліками</h2>
+<div class="flag"><b>Не можна:</b> тяжка алергія на тирзепатид чи допоміжні речовини. За FDA також: медулярний рак щитоподібної залози (МРЩЗ) у себе чи в родині або синдром MEN 2.</div>
+<p><b>Вагітність:</b> не застосовувати. <b>Тяжкий гастропарез:</b> FDA не рекомендує. <b>Панкреатит у минулому:</b> обережно, не досліджено.</p>
+<p class="src">Європейська інструкція формально називає протипоказанням лише алергію і не має «чорної рамки» про щитоподібну залозу. США суворіші; орієнтуватися на суворішу вимогу безпечніше.</p>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="more-inter"><span class="t-open">Взаємодії з ліками</span><span class="t-close">Згорнути</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="more" id="more-inter" hidden>
+<dl class="ev">
+<dt>Інсулін, сульфонілсечовина <span class="tag b">гіпоглікемія</span></dt><dd>Лікар зазвичай знижує їхню дозу на старті.</dd>
+<dt>Пероральні контрацептиви <span class="tag b">слабша дія</span></dt><dd>Після однієї дози 5 мг пік етинілестрадіолу −59%, загальна експозиція −20%. Бар’єрний метод 4 тижні після старту й після кожного підвищення дози, або перехід на непероральний метод.</dd>
+<dt>Усі таблетки <span class="tag w">увага</span></dt><dd>Шлунок спорожнюється повільніше: пік парацетамолу після першої дози був на 50% нижчий, після 4 тижнів ефект майже зникав.</dd>
+<dt>Варфарин, дигоксин <span class="tag w">контроль</span></dt><dd>Вузький терапевтичний діапазон: стежити за рівнем чи МНВ. PRAC у квітні 2026 не знайшов достатніх доказів причинності щодо варфарину (<a href="https://www.ema.europa.eu/en/documents/minutes/minutes-prac-meeting-7-10-april-2026_en.pdf">протокол</a>).</dd>
+<dt>Літій <span class="tag w">новий сигнал</span></dt><dd>У жовтні 2026 PRAC визнав сигнал підвищення рівня літію на GLP-1-препаратах, зокрема тирзепатиді; готуються зміни в інструкції (<a href="https://www.ema.europa.eu/en/documents/prac-recommendation/prac-recommendations-signals-adopted-26-29-october-2026-prac-meeting_en.pdf">PRAC</a>).</dd>
+<dt>Левотироксин <span class="tag n">вивчається</span></dt><dd>EMA запросила окремий огляд взаємодії; ТТГ варто перевірити (<a href="https://www.ema.europa.eu/en/documents/minutes/minutes-prac-meeting-24-27-november-2025_en.pdf">PRAC, 11/2025</a>).</dd>
+<dt>Інші GLP-1 <span class="tag b">не поєднувати</span></dt><dd>Не застосовувати з іншим тирзепатидом чи будь-яким агоністом GLP-1.</dd>
+</dl>
+<p>Ручка KwikPen містить бензиловий спирт (5,4 мг на дозу): при вагітності, годуванні, хворобах печінки чи нирок скажи лікарю.</p>
+</div>
+</section>
+
+<h2 class="part">2. Ризики за системами органів</h2>
+<p class="src">Відсотки «препарат проти плацебо». «Вага» = об’єднані SURMOUNT-1 і 2 (інструкція Zepbound), «діабет» = SURPASS-1 і 5 (інструкція Mounjaro). Дози 5 / 10 / 15 мг.</p>
+
+<section class="card" id="gi">
+<h2>Шлунково-кишковий тракт</h2>
+<div class="badges"><span class="tag b">Дуже часто</span><span class="tag g">докази: сильні (РКД)</span></div>
+<div class="nums">
+<div class="num"><b>25–29%</b>нудота (плацебо 8%)</div>
+<div class="num"><b>19–23%</b>діарея (8%)</div>
+<div class="num"><b>8–13%</b>блювання (2%)</div>
+<div class="num"><b>11–17%</b>закреп (5%)</div>
+<div class="num"><b>1,7–3,1%</b>тяжкі ШКТ-ефекти (1%)</div>
+<div class="num"><b>1,9–4,3%</b>припинили через ШКТ (0,5%)</div>
+</div>
+<p><b>Чому:</b> дія на центри нудоти й ситості в мозку плюс повільніше спорожнення шлунка.</p>
+<div class="flag"><b>До лікаря:</b> не вдається пити й утримувати рідину понад добу; сильний чи постійний біль; здутий живіт, не відходять гази й немає випорожнень; блювання їжею, з’їденою багато годин тому. <b>112:</b> блювання кров’ю чи чорний дьогтеподібний стілець.</div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="more-gi"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="more" id="more-gi" hidden>
+<div class="scroll"><table><thead><tr><th>Симптом (вага)</th><th class="r">плацебо</th><th class="r">5 мг</th><th class="r">10 мг</th><th class="r">15 мг</th></tr></thead><tbody>
+<tr><td>Нудота</td><td class="r">8</td><td class="r">25</td><td class="r">29</td><td class="r">28</td></tr>
+<tr><td>Діарея</td><td class="r">8</td><td class="r">19</td><td class="r">21</td><td class="r">23</td></tr>
+<tr><td>Блювання</td><td class="r">2</td><td class="r">8</td><td class="r">11</td><td class="r">13</td></tr>
+<tr><td>Закреп</td><td class="r">5</td><td class="r">17</td><td class="r">14</td><td class="r">11</td></tr>
+<tr><td>Біль у животі</td><td class="r">5</td><td class="r">9</td><td class="r">9</td><td class="r">10</td></tr>
+<tr><td>Диспепсія</td><td class="r">4</td><td class="r">9</td><td class="r">9</td><td class="r">10</td></tr>
+<tr><td>Відрижка</td><td class="r">1</td><td class="r">4</td><td class="r">5</td><td class="r">5</td></tr>
+<tr><td>Рефлюкс (ГЕРХ)</td><td class="r">2</td><td class="r">4</td><td class="r">4</td><td class="r">5</td></tr>
+<tr><td>Гази</td><td class="r">2</td><td class="r">3</td><td class="r">3</td><td class="r">4</td></tr>
+</tbody></table></div>
+<p>При діабеті нижче: нудота 12–18% (плацебо 4%), блювання 5–9% (2%), закреп 6–7% (1%), припинили через ШКТ 3,0–6,6% (0,4%).</p>
+<h3>Рефлюкс</h3>
+<p>Метааналіз 55 РКД класу GLP-1 (106 395 людей): ризик ГЕРХ у 2,2 раза вищий, тобто +4 випадки на 1000; помітного впливу на непрохідність, гастропарез чи панкреатит не видно. <a href="https://pubmed.ncbi.nlm.nih.gov/40499738/">Gastroenterology 2025</a></p>
+<h3>Гастропарез і непрохідність</h3>
+<ul>
+<li>Відоме дослідження <a href="https://pubmed.ncbi.nlm.nih.gov/37796527/">Sodhi, JAMA 2023</a> (проти бупропіону-налтрексону: гастропарез HR 3,7; непрохідність 4,2) <b>не включало тирзепатид</b> і мало дуже мало випадків.</li>
+<li>Семаглутид при ожирінні: гастропарез 6,5 на 1000 людино-років проти 2,1 на бупропіоні-налтрексоні (HR 3,33) <a href="https://pubmed.ncbi.nlm.nih.gov/40175094/">джерело</a>.</li>
+<li>Велика скандинавська когорта не підтвердила непрохідність: проти SGLT2-інгібіторів HR 0,83 (0,69–1,01) <a href="https://pubmed.ncbi.nlm.nih.gov/37716613/">(Скандинавія)</a>.</li>
+<li>Тирзепатид проти семаглутиду, сумарно серйозні ШКТ-події: HR 1,07 (0,90–1,26), тобто як у класу <a href="https://pubmed.ncbi.nlm.nih.gov/41183330/">(Ann Intern Med 2026)</a>.</li>
+</ul>
+<p><b>Сила доказів:</b> звичайні симптоми сильна; гастропарез обмежена (спостереження, описи випадків); непрохідність суперечлива.</p>
+</div>
+</section>
+
+<section class="card" id="gall">
+<h2>Жовчний міхур і жовчні шляхи</h2>
+<div class="badges"><span class="tag w">Нечасто</span><span class="tag g">докази: помірно-сильні</span></div>
+<div class="nums">
+<div class="num"><b>0,7%</b>холецистит (плацебо 0,2%)</div>
+<div class="num"><b>1,1%</b>камені (1,0%)</div>
+<div class="num"><b>0,2%</b>видалення міхура (0%)</div>
+<div class="num"><b>×1,52</b>ризик жовчних подій, метааналіз</div>
+</div>
+<p><b>Чому:</b> під час швидкого схуднення жовч насичується холестерином, а міхур рідше скорочується. Можливий і прямий вплив гормону на його моторику. Розділити ці два механізми в людей поки не вдалося; інструкція пов’язує події зі зниженням ваги.</p>
+<div class="flag"><b>До лікаря терміново:</b> біль під правими ребрами понад кілька годин, гарячка, жовті очі чи шкіра, темна сеча, світлий кал.</div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="more-gall"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="more" id="more-gall" hidden>
+<ul>
+<li>12 РКД тирзепатиду (n=12 351): жовчні події RR 1,52 (1,17–1,98), камені RR 1,67; залежності від дози не видно. <a href="https://pubmed.ncbi.nlm.nih.gov/39569606/">метааналіз</a></li>
+<li>Інший аналіз при ожирінні без діабету значущого ризику для тирзепатиду не знайшов. <a href="https://pubmed.ncbi.nlm.nih.gov/40189856/">джерело</a></li>
+<li>Весь клас GLP-1 (76 РКД): RR 1,37; у дослідженнях зниження ваги 2,29 проти 1,27 в інших; вищі дози й довший прийом збільшують ризик. <a href="https://pubmed.ncbi.nlm.nih.gov/35344001/">He, JAMA Intern Med 2022</a></li>
+<li>Швидкість має значення: ризик каменів різко росте при втраті понад <b>1,5 кг на тиждень</b>. <a href="https://pubmed.ncbi.nlm.nih.gov/7847427/">огляд</a></li>
+<li>За EMA при серцевій недостатності гострі жовчні події були частішими: 4,4% проти 2,7%.</li>
+</ul>
+</div>
+</section>
+
+<section class="card" id="panc">
+<h2>Підшлункова залоза</h2>
+<div class="badges"><span class="tag b">Нечасто, але серйозно</span><span class="tag w">докази причинності: невизначені</span></div>
+<div class="nums">
+<div class="num"><b>0,2% = 0,2%</b>панкреатит у дослідженнях ваги (препарат = плацебо)</div>
+<div class="num"><b>0,23 / 0,11</b>на 100 людино-років при діабеті (препарат / контроль)</div>
+<div class="num"><b>+28…35%</b>ліпаза (плацебо +6%)</div>
+</div>
+<p><b>Реальність:</b> попередження справжнє, бо бувають тяжкі (некротичні й смертельні) випадки. Але невеликий надлишок саме від тирзепатиду ні доведений, ні виключений (у малих дослідженнях апное: 0,84 проти 0 на 100 людино-років).</p>
+<p><b>Міф:</b> «ліпаза підвищена, отже панкреатит». Ферменти ростуть і без хвороби; за EMA саме лише підвищення панкреатит не передбачає.</p>
+<div class="flag"><b>Припинити препарат і негайно по допомогу (112):</b> сильний біль угорі живота, що не минає, часто віддає в спину, з блюванням чи без.</div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="more-panc"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="more" id="more-panc" hidden>
+<ul>
+<li>19 РКД (n=15 471): панкреатит 0,22%, без залежності між дозами 5–15 мг (порівняння доз, не з плацебо). <a href="https://pubmed.ncbi.nlm.nih.gov/41927408/">Pancreatology 2026</a></li>
+<li>Тирзепатид проти всіх контролів: RR 1,46 (0,59–3,61), незначуще. <a href="https://pubmed.ncbi.nlm.nih.gov/37908750/">метааналіз</a></li>
+<li>Метааналізи всього класу <b>суперечать один одному</b>: <a href="https://pubmed.ncbi.nlm.nih.gov/40988099/">RR 1,44</a> (незначуще при поділі на групи за фоновими ліками), <a href="https://pubmed.ncbi.nlm.nih.gov/41489846/">RR 2,24</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/40499738/">майже без ефекту</a>.</li>
+<li>Британський регулятор MHRA (01/2026) посилив попередження: 1 296 повідомлень про панкреатит на весь клас за 2007–10/2025, з них 19 смертельних і 24 некротичні. Це повідомлення, а не частота; для тирзепатиду окремої цифри немає. <a href="https://www.gov.uk/drug-safety-update/glp-1-receptor-agonists-and-dual-glp-1-slash-gip-receptor-agonists-strengthened-warnings-on-acute-pancreatitis-including-necrotising-and-fatal-cases">MHRA</a></li>
+<li>Якщо панкреатит підтверджено, препарат не відновлюють.</li>
+</ul>
+</div>
+</section>
+
+<section class="card" id="endo">
+<h2>Щитоподібна залоза та цукор крові</h2>
+<div class="badges"><span class="tag n">Рак: теоретичний ризик</span><span class="tag b">Гіпоглікемія: висока з інсуліном</span></div>
+<div class="nums">
+<div class="num"><b>щури</b>пухлини C-клітин: «чорна рамка» FDA</div>
+<div class="num"><b>HR 0,93</b>рак щитоподібної в людей, Скандинавія (0,66–1,31)</div>
+<div class="num"><b>0%</b>цукор &lt;3 ммоль/л на самому препараті</div>
+<div class="num"><b>14–19%</b>з базальним інсуліном (плацебо 13%)</div>
+</div>
+<p><b>Щитоподібна:</b> у гризунів тирзепатид викликав пухлини C-клітин; чи стосується це людей, невідомо. Людські дані переважно заспокійливі, але медулярний рак надто рідкісний, а спостереження надто коротке, щоб повністю виключити ризик. МРЩЗ чи MEN 2 у себе або родичів: не застосовувати.</p>
+<p><b>Гіпоглікемія:</b> сам препарат майже не опускає цукор надто низько. Небезпека з інсуліном чи сульфонілсечовиною.</p>
+<div class="flag"><b>До лікаря:</b> вузол чи набряк на шиї, стійка хрипота, важко ковтати чи дихати. <b>Гіпоглікемія:</b> тремтіння, піт, сплутаність; непритомність чи судоми це 112.</div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="more-endo"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="more" id="more-endo" hidden>
+<h3>Дослідження раку щитоподібної залози (клас GLP-1)</h3>
+<ul>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/36356111/">Bezin, Diabetes Care (Франція)</a>: при 1–3 роках прийому HR 1,58 (усі раки), 1,78 (медулярний). Найтривожніше з досліджень.</li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/38683947/">Pasternak, BMJ 2024</a>: 145 410 людей, 3,9 року, HR 0,93 (0,66–1,31, незначуще); медулярний 1,19 (0,37–3,86).</li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/39772758/">Baxter, Thyroid 2025</a>: HR 0,81 (0,59–1,12, незначуще).</li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/39847346/">Brito, JAMA Otolaryngol 2025</a>: загалом HR 1,24 (незначуще), у перший рік 1,85, можливо через ретельніше обстеження; абсолютний ризик ≈0,17%. В аналізі лише за час реального прийому: HR 2,07 (1,10–3,95).</li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/41359966/">Метааналіз 48 РКД, 2026</a>: OR 1,37 (0,82–2,31), помірна впевненість, що ефекту немає або він малий.</li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/39814031/">13 РКД тирзепатиду</a>: будь-який рак RR 0,78 (0,53–1,16, незначуще); кальцитонін на 10/15 мг ріс більше.</li>
+</ul>
+<p>Рутинно міряти кальцитонін чи робити УЗД усім FDA не радить: користь сумнівна, а зайві втручання ймовірні.</p>
+<h3>Цукор &lt;3 ммоль/л (54 мг/дл)</h3>
+<ul>
+<li>Монотерапія при діабеті: 0% (плацебо 1%).</li>
+<li>З базальним інсуліном: 16 / 19 / 14% проти 13%; тяжкі 0 / 2 / 1%.</li>
+<li>З сульфонілсечовиною: 10–14%. У SURMOUNT-2: 10,3% із нею проти 2,1% без неї.</li>
+<li>Без діабету: 0,3% проти 0% (систематично не збирали).</li>
+</ul>
+<p class="src">EMA також просила стежити за випадками недоїдання й «голодного» кетоацидозу (<a href="https://www.ema.europa.eu/en/documents/minutes/minutes-prac-meeting-24-27-november-2025_en.pdf">PRAC, 11/2025</a>).</p>
+</div>
+</section>
+
+<section class="card" id="muscle">
+<h2>М’язи, кістки, склад тіла</h2>
+<div class="badges"><span class="tag w">Очікувано при схудненні</span><span class="tag g">м’язи: РКД</span><span class="tag w">кістки: слабкі дані</span></div>
+<div class="nums">
+<div class="num"><b>−33,9%</b>жирова маса (плацебо −8,2%)</div>
+<div class="num"><b>−10,9%</b>«нежирова» маса (−2,6%)</div>
+<div class="num"><b>26%</b>скинутої ваги це не жир (плацебо 25%)</div>
+<div class="num"><b>−4,4 кг</b>сила розгинання коліна без тренувань</div>
+</div>
+<p><b>Що це означає:</b> частка м’яких нежирових тканин така сама, як при будь-якому схудненні, але кілограмів більше, бо й вага падає сильніше. «Нежирова маса» на DXA це не тільки м’язи (ще вода, органи).</p>
+<p><b>Саркопенія:</b> досліджень із цим як результатом не знайдено. Найбільше стерегтися людям 65+, з малою м’язовою масою чи майже без руху.</p>
+<div class="flag"><b>До лікаря:</b> помітна слабкість, важко встати зі стільця чи піднятися сходами, падіння, біль після легкої травми.</div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="more-muscle"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="more" id="more-muscle" hidden>
+<ul>
+<li>DXA-субдослідження SURMOUNT-1 (n=160, 72 тиж.): вага −21,3% проти −5,3%; вісцеральний жир −40,1% проти −7,3%. <a href="https://pubmed.ncbi.nlm.nih.gov/39996356/">Look 2025</a></li>
+<li>SURPASS-3 (МРТ, 52 тиж.): об’єм м’язів стегна зменшився відповідно до втраченої ваги, жиру в м’язах стало менше. <a href="https://pubmed.ncbi.nlm.nih.gov/40318682/">джерело</a></li>
+<li>Кістки: рандомізованих даних щільності для тирзепатиду не знайдено. У підібраній когорті (семаглутид або тирзепатид) без діабету щільність стегна −1% проти −0,6%. <a href="https://pubmed.ncbi.nlm.nih.gov/41655226/">джерело</a></li>
+<li>Переломи, дані суперечать: <a href="https://pubmed.ncbi.nlm.nih.gov/41218687/">остеопороз або перелом (разом) HR 1,44 проти інших GLP-1</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/43127806/">переломи HR 0,64 проти тих, хто не приймав (суворіший аналіз для всього класу незначущий: 0,91; 0,81–1,02)</a>; клас: <a href="https://pubmed.ncbi.nlm.nih.gov/42496972/">з діабетом 0,91, без діабету 1,13</a>.</li>
+<li>Обережність: вік 65+, постменопауза, остеопороз.</li>
+<li>Подагра: сумарно ризик не росте; сечова кислота знижується (−0,69…−0,95 мг/дл проти −0,18). <a href="https://pubmed.ncbi.nlm.nih.gov/41198460/">джерело</a></li>
+</ul>
+</div>
+</section>
+
+<section class="card" id="hair">
+<h2>Волосся, шкіра, обличчя</h2>
+<div class="badges"><span class="tag w">Волосся: часто (жінки)</span><span class="tag g">зв’язок доведений</span><span class="tag n">обличчя: слабкі дані</span></div>
+<div class="nums">
+<div class="num"><b>7,1%</b>жінки: випадіння (плацебо 1,3%)</div>
+<div class="num"><b>0,5%</b>чоловіки (0%)</div>
+<div class="num"><b>4–5%</b>загалом (1%)</div>
+<div class="num"><b>6–8%</b>реакції в місці уколу (2%)</div>
+</div>
+<p><b>Волосся:</b> переважно <b>телогенове випадіння</b>: стрес швидкого схуднення й малого надходження їжі переводить багато фолікулів у фазу спокою, і волосся сиплеться через 2–3 місяці. Зазвичай тимчасове; даних про строки відновлення саме на тирзепатиді немає. Ніхто в дослідженнях ваги не припинив лікування через це.</p>
+<p><b>«Ozempic face»:</b> це втрата підшкірного жиру, яка робить шкіру на обличчі менш наповненою. Прямий вплив препарату на жир обличчя лише гіпотеза. У жодній інструкції цього ефекту немає.</p>
+<div class="flag"><b>112:</b> набряк обличчя, язика, горла, важко дихати, поширена кропив’янка. <b>До дерматолога:</b> залисини плямами, біль шкіри голови, випадіння понад 6 місяців.</div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="more-hair"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="more" id="more-hair" hidden>
+<h3>Випадіння волосся в дослідженнях (5–15 мг)</h3>
+<ul>
+<li>SURMOUNT-1: 4,9–5,7% проти 0,9%; SURMOUNT-2: 2,9–3,2% проти 0,6%; SURMOUNT-3: 7,0% проти 1,4%; SURMOUNT-5: 8,3% (семаглутид 6,1%); діабетичні SURPASS: 0,25%. <a href="https://medical.lilly.com/es/products/answers/se-notific-p-rdida-de-pelo-en-los-ensayos-cl-nicos-de-mounjaro-tirzepatida-222940">дані Lilly</a></li>
+<li>Метааналіз класу GLP-1 (2026): нерубцева алопеція OR 1,40; телогенове випадіння 1,76; андрогенна 1,64. <a href="https://pubmed.ncbi.nlm.nih.gov/42621629/">джерело</a></li>
+<li>Після баріатричних операцій волосся випадає приблизно в половини людей: сильний тригер саме швидке схуднення. <a href="https://pubmed.ncbi.nlm.nih.gov/40388098/">джерело</a></li>
+</ul>
+<h3>Обличчя й шкіра</h3>
+<ul>
+<li>КТ/МРТ лише 20 людей на GLP-1: об’єм середньої частини обличчя −9%, близько 7% на кожні 10 кг; без контрольної групи. <a href="https://pubmed.ncbi.nlm.nih.gov/40407186/">джерело</a></li>
+<li>Опитування 504 користувачів: втрата об’єму обличчя 10,9%, обвисання 8,3%; частіше після 55 років і при втраті понад 9 кг. <a href="https://pubmed.ncbi.nlm.nih.gov/43047060/">джерело</a></li>
+</ul>
+<h3>Алергія й укол</h3>
+<p>Реакції в місці уколу переважно легкі. Гіперчутливість 5% проти 3% (здебільшого висип, свербіж); анафілаксія рідкісна.</p>
+</div>
+</section>
+
+<section class="card" id="kidney">
+<h2>Нирки</h2>
+<div class="badges"><span class="tag w">Гостре ураження: нечасто</span><span class="tag g">довгостроково: захист при діабеті</span></div>
+<div class="nums">
+<div class="num"><b>0,5%</b>гостре пошкодження нирок (плацебо 0,2%)</div>
+<div class="num"><b>HR 0,58</b>ниркові події проти інсуліну (SURPASS-4, аналіз post hoc)</div>
+<div class="num"><b>HR 0,77</b>проти дулаглутиду (CVOT, пошуковий аналіз)</div>
+</div>
+<p><b>Дві сторони:</b> блювання й діарея → зневоднення → гостре ураження (бувають випадки з діалізом). Водночас у людей із діабетом і високим ризиком функція нирок з роками падає повільніше. Для людей без діабету захист не доведений.</p>
+<div class="flag"><b>До лікаря:</b> мало або темна сеча, запаморочення при вставанні, блювання чи пронос понад добу, коли не вдається пити.</div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="more-kidney"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="more" id="more-kidney" hidden>
+<ul>
+<li>Мережевий метааналіз (67 РКД): значущо більше гострих уражень лише на 10–15 мг, +0,28% (1 на 357); один аналіз, потребує підтвердження. <a href="https://pubmed.ncbi.nlm.nih.gov/42123715/">джерело</a></li>
+<li>SURPASS-4: eGFR падала на 1,4 проти 3,6 мл/хв/1,73 м² за рік. <a href="https://pubmed.ncbi.nlm.nih.gov/36152639/">джерело</a></li>
+<li>SURPASS-CVOT: ниркова сумарна подія 6,0% проти 7,6%. <a href="https://pubmed.ncbi.nlm.nih.gov/42114520/">джерело</a></li>
+<li>SUMMIT: оцінка функції нирок за креатиніном і цистатином C розходилася; зміни м’язової маси спотворюють креатинін. <a href="https://pubmed.ncbi.nlm.nih.gov/40162940/">джерело</a></li>
+<li>Функцію нирок радять контролювати на старті й при підвищенні дози, якщо є блювання чи пронос.</li>
+</ul>
+</div>
+</section>
+
+<section class="card" id="cv">
+<h2>Серце й судини</h2>
+<div class="badges"><span class="tag w">Пульс ↑: типово</span><span class="tag g">серцева недостатність: користь (РКД)</span></div>
+<div class="nums">
+<div class="num"><b>+1…4</b>уд/хв у спокої</div>
+<div class="num"><b>1,6%</b>гіпотензія (плацебо 0,1%)</div>
+<div class="num"><b>HR 0,62</b>SUMMIT: погіршення СН або серцева смерть</div>
+<div class="num"><b>HR 0,92</b>CVOT: не гірше за дулаглутид</div>
+</div>
+<p><b>Ризики:</b> пульс трохи росте; тиск падає разом із вагою, тому ліки від тиску часто треба переглянути (гіпотензія 2,2% на антигіпертензивних проти 1,2% без них).</p>
+<p><b>Користь:</b> у людей із HFpEF та ожирінням менше погіршень серцевої недостатності. Смертність окремо не зменшилася.</p>
+<div class="flag"><b>112:</b> біль у грудях, задишка, непритомність. <b>До лікаря:</b> пульс стійко високий чи нерівний, темніє в очах при вставанні.</div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="more-cv"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="more" id="more-cv" hidden>
+<ul>
+<li>Синусова тахікардія з приростом ≥15 уд/хв при діабеті: 4,6 / 5,9 / 10% проти 4,3%. Аритмії не частіші за плацебо (SmPC). <a href="https://pi.lilly.com/us/mounjaro-uspi.pdf">інструкція FDA</a> · <a href="https://www.ema.europa.eu/en/documents/product-information/mounjaro-epar-product-information_en.pdf">SmPC</a></li>
+<li>Стійкий приріст понад 20 уд/хв (ожиріння без діабету): 2,4 / 4,9 / 6,3% проти 1,2% (SmPC).</li>
+<li>SUMMIT: погіршення СН 8,0% проти 14,2% (HR 0,54); серцева смерть 2,2% проти 1,4% (мало подій, незначуще). <a href="https://pubmed.ncbi.nlm.nih.gov/39555826/">NEJM</a></li>
+<li>SURPASS-CVOT: смерть від усіх причин 8,5% проти 10,1% (HR 0,84), але без поправки на множинні порівняння. <a href="https://pi.lilly.com/us/mounjaro-uspi.pdf">інструкція</a></li>
+<li>У SURMOUNT-1 тиск знизився на 6,8/4,2 мм рт. ст. більше, ніж на плацебо. <a href="https://pubmed.ncbi.nlm.nih.gov/39084707/">джерело</a></li>
+</ul>
+</div>
+</section>
+
+<section class="card" id="eyes">
+<h2>Очі та зір</h2>
+<div class="badges"><span class="tag b">NAION: дуже рідко, серйозно</span><span class="tag w">ретинопатія: при діабеті</span><span class="tag w">докази: слабкі-помірні</span></div>
+<div class="nums">
+<div class="num"><b>6,4 / 3,8</b>NAION на 100 000 людино-років, весь клас GLP-1</div>
+<div class="num"><b>1,1% / 0,5%</b>нова проліферативна ретинопатія, одна когорта</div>
+</div>
+<p><b>NAION</b> (ішемія зорового нерва): у листопаді 2026 FDA додала попередження для всього класу, зокрема тирзепатиду. Причинність не доведена. В європейській інструкції Mounjaro цього пункту поки немає (офіційний висновок EMA стосується семаглутиду).</p>
+<p><b>Ретинопатія:</b> швидке зниження цукру може тимчасово її погіршити. Ризик переважно в тих, у кого вже є виражені зміни.</p>
+<div class="flag"><b>Того ж дня до офтальмолога:</b> раптова безболісна втрата зору, «шторка» чи сліпа пляма на одному оці, різке розмиття.</div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="more-eyes"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="more" id="more-eyes" hidden>
+<ul>
+<li>FDA: 126 РКД, 134 253 людини, 15 ймовірних випадків NAION (10 на препаратах, 5 на контролі). Фонова частота після 50 років: 2,3–10,2 на 100 000 за рік. <a href="https://www.fda.gov/drugs/drug-safety-communications/fda-requires-safety-labeling-changes-glucagon-peptide-1-receptor-agonists-glp-1-ras-due-potential">FDA 09.11.2026</a></li>
+<li>Семаглутид: EMA назвала NAION «дуже рідкісним» (до 1 з 10 000). <a href="https://www.ema.europa.eu/en/news/prac-concludes-eye-condition-naion-very-rare-side-effect-semaglutide-medicines-ozempic-rybelsus-wegovy">EMA</a></li>
+<li>Семаглутид або тирзепатид разом (діабет): 0,04% проти 0,02% за 2 роки, HR 1,76. <a href="https://pubmed.ncbi.nlm.nih.gov/40788646/">JAMA Netw Open 2025</a></li>
+<li>Тирзепатид проти інших GLP-1: NAION <a href="https://pubmed.ncbi.nlm.nih.gov/41655764/">нижчий (HR 0,45)</a>, ретинопатія теж (0,79). Спостереження.</li>
+<li>Ретинопатія: <a href="https://pubmed.ncbi.nlm.nih.gov/40637847/">британська когорта</a> показала більше нової проліферативної форми, але менше нової ретинопатії в тих, у кого її не було; <a href="https://pubmed.ncbi.nlm.nih.gov/41577258/">американська</a> ризику не побачила.</li>
+<li>При діабеті: огляд очного дна перед стартом і далі за планом лікаря.</li>
+</ul>
+</div>
+</section>
+
+<section class="card" id="nerve">
+<h2>Нервова система та психіка</h2>
+<div class="badges"><span class="tag w">Втома: часто</span><span class="tag g">суїцидальність: зростання не виявлено</span></div>
+<div class="nums">
+<div class="num"><b>5–7%</b>втома (плацебо 3%)</div>
+<div class="num"><b>4–5%</b>запаморочення (2%)</div>
+<div class="num"><b>6,5 = 6,5%</b>головний біль (без різниці)</div>
+<div class="num"><b>0,2–0,4%</b>дизестезія (0,1%)</div>
+</div>
+<p><b>Настрій:</b> FDA у січні 2026 переглянула 91 дослідження та велику когорту й не знайшла підвищення ризику суїцидальних думок; попередження прибрали з інструкції Zepbound (у Mounjaro його й не було). Людей із тяжкими психічними розладами в дослідження не брали, тож для них даних мало.</p>
+<div class="flag"><b>Терміново:</b> нова чи гірша депресія, думки про самоушкодження (112), незвична поведінка. <b>До лікаря:</b> стійке оніміння, печіння, слабкість у кінцівках.</div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="more-nerve"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="more" id="more-nerve" hidden>
+<ul>
+<li>FDA: 91 РКД, 107 910 людей і когорта 2,2 млн. <a href="https://www.fda.gov/drugs/drug-safety-and-availability/fda-requests-removal-suicidal-behavior-and-ideation-warning-glucagon-peptide-1-receptor-agonist-glp">FDA 13.01.2026</a></li>
+<li>EMA (04/2024): причинного зв’язку для GLP-1 не підтверджено; тирзепатид у той огляд не входив. <a href="https://www.ema.europa.eu/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-8-11-april-2024">EMA</a></li>
+<li>SURMOUNT-1–3 (n=4056): суїцидальні думки по 0,6% в обох групах, несмертельна суїцидальна поведінка 0,1% проти 0, настрій у середньому трохи кращий. <a href="https://pubmed.ncbi.nlm.nih.gov/41537305/">джерело</a></li>
+<li>Метааналіз 27 РКД: суїцид, самоушкодження й суїцидальні думки RR 0,76 (0,48–1,21), різниці не доведено. <a href="https://pubmed.ncbi.nlm.nih.gov/40105856/">JAMA Psychiatry</a></li>
+<li>Відкритий сигнал щодо периферичної нейропатії (18 описаних випадків: дулаглутид, тирзепатид, семаглутид; PRAC запитав дані насамперед щодо семаглутиду), висновку немає. <a href="https://www.ema.europa.eu/en/documents/minutes/minutes-prac-meeting-4-7-may-2026_en.pdf">PRAC 05/2026</a></li>
+</ul>
+</div>
+</section>
+
+<section class="card" id="repro">
+<h2>Репродуктивна система: контрацепція, вагітність, годування</h2>
+<div class="badges"><span class="tag b">Важливо</span><span class="tag g">фармакокінетика доведена</span></div>
+<div class="note bad"><b>Правило 4 тижнів.</b> Якщо контрацептив у <b>таблетках</b>: додай бар’єрний метод (презерватив) на <b>4 тижні після першої дози</b> та <b>на 4 тижні після кожного підвищення дози</b>, або перейди на непероральний метод (спіраль, імплант; пластир чи кільце не мають страждати від затримки шлунка). При кроках кожні 4 тижні це фактично весь період титрації.</div>
+<p><b>Вагітність:</b> не застосовувати. Припинити <b>щонайменше за 1 місяць до планованої вагітності</b> (EMA, MHRA). Завагітніла на препараті: припинити й звернутися до лікаря.</p>
+<p><b>Годування груддю:</b> EMA зазначає, що застосування «можна розглядати»; FDA радить зважувати користь і ризик. Даних про повторні дози й розвиток дитини немає.</p>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="more-repro"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="more" id="more-repro" hidden>
+<ul>
+<li>Одна доза 5 мг у здорових жінок: пік етинілестрадіолу −59%, норгестимату −66%, норельгестроміну −55%; загальна експозиція −20…23%; пік пізніше на 2,5–4,5 год. <a href="https://pi.lilly.com/us/zepbound-uspi.pdf">інструкція</a></li>
+<li>Лист лікарям у ЄС (16.12.2026): є повідомлення про незаплановані вагітності на таблетках; причину не встановлено, але зниження дії виключити не можна. <a href="https://www.aifa.gov.it/documents/20142/3513101/2026.12.16_NIIS_Mounjaro-tirzepatide_EN.pdf">лист</a> · <a href="https://ansm.sante.fr/informations-de-securite/mounjaro-tirzepatide-nouvelles-mesures-contraceptives-pour-les-femmes-utilisant-des-contraceptifs-oraux">ANSM</a></li>
+<li>Огляд взаємодій GLP-1 з контрацепцією: суттєвий ефект показаний саме для тирзепатиду. <a href="https://pubmed.ncbi.nlm.nih.gov/37940101/">Skelley 2024</a></li>
+<li>Молоко: після однієї дози препарат не визначався у 164 зі 171 проби; у решті &lt;0,02% дози матері.</li>
+<li>Вади розвитку при випадковому прийомі GLP-1: <a href="https://pubmed.ncbi.nlm.nih.gov/42964193/">OR 0,99</a>, але впевненість дуже низька. У тварин тирзепатид шкодив плоду.</li>
+<li>Фертильність: вплив у людей невідомий. Схуднення може відновлювати овуляцію, тож ризик незапланованої вагітності реальний.</li>
+<li>MHRA: пам’ятка про вагітність і GLP-1. <a href="https://www.gov.uk/government/publications/glp-1-medicines-for-weight-loss-and-diabetes-what-you-need-to-know/glp-1-medicines-for-weight-loss-and-diabetes-what-you-need-to-know">gov.uk</a></li>
+</ul>
+</div>
+</section>
+
+<section class="card" id="anes">
+<h2>Наркоз, седація, ендоскопія</h2>
+<div class="badges"><span class="tag b">Рідко, але небезпечно</span><span class="tag w">аспірація: дані спостережень</span></div>
+<div class="nums">
+<div class="num"><b>1 з 71</b>регургітація/аспірація на GLP-1 (без них 1 з 802)</div>
+<div class="num"><b>×4,5</b>залишки їжі в шлунку на ендоскопії</div>
+</div>
+<p><b>Суть:</b> попри звичайне голодування, у шлунку може лишатися їжа, і під наркозом вона може потрапити в легені.</p>
+<p><b>Що робити:</b> заздалегідь скажи <b>хірургу й анестезіологу</b> про препарат, дозу, дату останнього уколу та симптоми з боку ШКТ (перед гастроскопією й колоноскопією теж). Не вирішуй сам, чи пропускати дозу.</p>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="more-anes"><span class="t-open">Настанови 2023–2026 (вони різняться)</span><span class="t-close">Згорнути</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="more" id="more-anes" hidden>
+<div class="scroll"><table class="stack"><thead><tr><th>Хто</th><th>Порада</th></tr></thead><tbody>
+<tr><td><a href="https://www.asahq.org/about-asa/newsroom/news-releases/2023/06/american-society-of-anesthesiologists-consensus-based-guidance-on-preoperative"><b>ASA, 2023</b></a></td><td>пропустити тижневу дозу за 1 тиждень (пізніше оновлено)</td></tr>
+<tr><td><a href="https://pubmed.ncbi.nlm.nih.gov/39480373/"><b>ASA, AGA та ін., США, 2024</b></a></td><td>більшість продовжують; при високому ризику (титрація, висока доза, симптоми) рідка дієта 24 год і зміна плану анестезії</td></tr>
+<tr><td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11885194/"><b>Британський консенсус, 2025</b></a></td><td>продовжувати, звичайне голодування, оцінка ризику, за потреби УЗД шлунка й захист дихальних шляхів</td></tr>
+<tr><td><a href="https://pubmed.ncbi.nlm.nih.gov/40814081/"><b>Австралія й Н. Зеландія, 2025</b></a></td><td>продовжувати; усім рідка прозора дієта 24 год, далі 6 год голоду</td></tr>
+<tr><td><a href="https://pubmed.ncbi.nlm.nih.gov/42480549/"><b>ESGE (європейська ендоскопія), 2026</b></a></td><td>індивідуальний підхід; впевненість доказів дуже низька</td></tr>
+</tbody></table></div>
+<ul>
+<li>Британська когорта 47 039 пацієнтів: 19 подій із 1 348 на GLP-1, з них аспірацій лише 2; причинність не доведена. <a href="https://pubmed.ncbi.nlm.nih.gov/42748560/">Anaesthesia 2026</a></li>
+<li>Метааналіз ендоскопій: залишки частіші (OR 4,54), а аспіраційна пневмонія ні (OR 0,96). <a href="https://pubmed.ncbi.nlm.nih.gov/39694296/">джерело</a></li>
+<li>Мале РКД OCULUS (n=60): значні залишки 25% без паузи проти 3,1% з пропущеною дозою. Питання не закрите. <a href="https://pubmed.ncbi.nlm.nih.gov/41837981/">JAMA Intern Med 2026</a></li>
+</ul>
+</div>
+</section>
+
+<h2 class="part" id="fix">3. Що реально допомагає</h2>
+
+<section class="card">
+<h2>Вердикт: колаген та інші добавки</h2>
+<div class="note info"><b>Доведено (хоч частково на інших групах людей)</b>
+<ul>
+<li><b>Силові тренування</b> проти втрати м’язів і сили: РКД <b>на тирзепатиді</b>.</li>
+<li><b>Повільна титрація</b> й зниження дози при непереносимості: інструкція.</li>
+<li><b>Достатньо білка</b> захищає м’язову масу при дієті (не силу; цільові цифри на GLP-1 це думка експертів).</li>
+<li><b>Макрогол (PEG)</b> при закрепі: РКД при хронічному закрепі.</li>
+<li><b>Урсодезоксихолева кислота</b> проти нових каменів при швидкому схудненні: РКД після дієт і операцій (не на GLP-1; статистичну надійність метааналіз підтвердив не повністю, захист від операції непевний); лише за призначенням.</li>
+<li><b>Креатин + силові:</b> невеликий приріст маси й сили в старших людей; на GLP-1 не перевірено.</li>
+</ul></div>
+<div class="note"><b>Обмежені докази</b>
+<ul>
+<li><b>Колаген для волосся:</b> ⚠️ дуже слабко. РКД самого колагену при телогеновому випадінні не знайдено, на GLP-1 досліджень немає.</li>
+<li><b>Колаген для шкіри:</b> можливо, трохи зволоження й пружності; зморшки й об’єм обличчя не повертає.</li>
+<li><b>Імбир, вітамін B6</b> від нудоти: дані з вагітності, операцій, хіміотерапії.</li>
+<li><b>Міноксидил</b> при телогеновому випадінні: малі дослідження без контролю, поза інструкцією.</li>
+<li><b>Залізо, вітамін D, цинк:</b> виправляти <b>доведений</b> дефіцит розумно; відростання це не гарантує.</li>
+</ul></div>
+<div class="note bad"><b>Міф / не варто</b>
+<ul>
+<li><b>Біотин без дефіциту</b> від випадіння: не допомагає і може <b>спотворити аналізи</b>, зокрема тропонін і гормони.</li>
+<li><b>«Колаген замінить білок»</b>: колаген бідний на незамінні амінокислоти й не є надійним джерелом білка для м’язів (загальне знання про склад білка).</li>
+<li><b>«Добавки замість повільнішого темпу й їжі»</b>: жодна добавка не компенсує різкий дефіцит калорій.</li>
+</ul></div>
+</section>
+
+<section class="card">
+<h2>Випадіння волосся</h2>
+<ol>
+<li><b>Темп.</b> Обговори з лікарем не гнати дозу, якщо вага падає дуже швидко (понад 1,5 кг на тиждень у середньому). Прямого РКД, що це рятує волосся, немає, але саме швидка втрата ваги є головним тригером.</li>
+<li><b>Білок і калорії</b> (цифри в наступній картці): не голодувати.</li>
+<li><b>Аналізи:</b> феритин + насичення трансферину, вітамін D, B12, цинк (за показаннями), ТТГ; дефіцити виправляти.</li>
+<li><b>Почекати:</b> телогенове випадіння зазвичай стихає за 3–6 місяців після усунення тригера.</li>
+<li><b>Якщо довго чи є андрогенна алопеція:</b> дерматолог; місцевий міноксидил 5%. Таблетований лише під контролем лікаря.</li>
+</ol>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="more-fhair"><span class="t-open">Колаген і добавки: що саме досліджували</span><span class="t-close">Згорнути</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="more" id="more-fhair" hidden>
+<ul>
+<li>Найчастіше цитована програма (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9069902/">Pilopeptan</a>): суміші з вітамінами й мінералами, фінансував виробник, результат плацебо-групи не показано, людей на дієтах виключали.</li>
+<li>Рандомізоване без плацебо: комбінація з колагеном, амінокислотами, залізом і селеном поверх ліків. Внесок колагену виділити не можна. <a href="https://pubmed.ncbi.nlm.nih.gov/37357646/">джерело</a></li>
+<li>РКД виробника: густота +27,6% проти плацебо, але <b>незначуще</b>. <a href="https://pubmed.ncbi.nlm.nih.gov/39021368/">джерело</a></li>
+<li>РКД 2026: кращі блиск і товщина волосини в людей <b>без</b> алопеції. <a href="https://pubmed.ncbi.nlm.nih.gov/42624827/">джерело</a></li>
+<li>Біотин: у найкращому РКД ефекту не було (<a href="https://pubmed.ncbi.nlm.nih.gov/39148962/">огляд</a>); <a href="https://www.fda.gov/medical-devices/in-vitro-diagnostics/biotin-interference-troponin-lab-tests-assays-subject-biotin-interference">FDA про спотворення тропоніну</a>.</li>
+<li>Феритин і вітамін D: при телогеновому випадінні часто нижчі (<a href="https://pubmed.ncbi.nlm.nih.gov/42077991/">метааналіз</a>), але інше дослідження різниці не знайшло, окрім цинку (нижчий) і селену (вищий) (<a href="https://pubmed.ncbi.nlm.nih.gov/39107936/">джерело</a>).</li>
+<li>Міноксидил 5% (n=12, без контролю): <a href="https://pubmed.ncbi.nlm.nih.gov/40599040/">джерело</a>.</li>
+</ul>
+</div>
+</section>
+
+<section class="card">
+<h2>Зберегти м’язи й кістки</h2>
+<div class="nums">
+<div class="num"><b>1,2–1,6 г/кг</b>білка на добу (80 кг ≈ 96–128 г)</div>
+<div class="num"><b>2–3 рази</b>силові на тиждень (у РКД 3)</div>
+<div class="num"><b>≥150 хв</b>аеробного руху на тиждень</div>
+<div class="num"><b>−1,1 кг</b>менше втраченої нежирової маси з силовими</div>
+</div>
+<ul>
+<li><b>Від якої ваги рахувати білок,</b> консенсусу немає. Одна настанова каже про фактичну вагу (1,2–1,5 г/кг); при великому жировому запасі це завищує, тоді беруть «цільову» вагу або просто 80–120 г на добу.</li>
+<li>Білок у кожен прийом їжі, спершу білок, потім гарнір. При хворобі нирок норму визначає лікар.</li>
+<li>Силові: великі групи м’язів (присідання, тяги, жими), поступове навантаження.</li>
+<li><b>Креатин</b> 3–5 г/день можна обговорити; він трохи піднімає креатинін в аналізі, тож скажи лікарю.</li>
+<li><b>Кальцій і вітамін D:</b> добрати норму їжею, добавка за потреби.</li>
+<li><b>Не урізати калорії надмірно:</b> нижче 1200 ккал (жінки) чи 1800 (чоловіки) росте ризик дефіцитів.</li>
+</ul>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="more-fmuscle"><span class="t-open">Докази</span><span class="t-close">Згорнути</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="more" id="more-fmuscle" hidden>
+<ul>
+<li>РКД на тирзепатиді (n=120, 40 тиж.): вага знизилася однаково (≈22 кг), нежирової маси втрачено 3,57 замість 4,67 кг; жим і розгинання коліна <b>зросли</b> (+4,7 і +5,9 кг) замість падіння (−4,1 і −4,4 кг). <a href="https://pubmed.ncbi.nlm.nih.gov/43003902/">Nature Medicine 2026</a></li>
+<li>S-LITE (ліраглутид): вправи + препарат зменшили жир удвічі краще, ніж кожне окремо. <a href="https://pubmed.ncbi.nlm.nih.gov/33951361/">NEJM 2021</a></li>
+<li>Кістки: сам ліраглутид знижував щільність стегна й хребта, з вправами ні. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11200146/">JAMA Netw Open 2024</a></li>
+<li>Спільна настанова ACLM/ASN/OMA/TOS 2025 щодо харчування на GLP-1. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12304835/">джерело</a></li>
+<li>Міжнародний Delphi-консенсус 2026. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12768930/">джерело</a></li>
+<li>Білок при дієті захищає масу, але не силу (47 РКД). <a href="https://pubmed.ncbi.nlm.nih.gov/39002131/">джерело</a></li>
+<li>Креатин: <a href="https://pubmed.ncbi.nlm.nih.gov/41388441/">старші люди</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/42141930/">постменопауза</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/42800365/">на GLP-1 РКД немає</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/42035842/">вплив на креатинін</a>.</li>
+<li>Кальцій, вітамін D, молочні продукти при схудненні: <a href="https://pubmed.ncbi.nlm.nih.gov/31126121/">РКД 1</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/18492840/">РКД 2</a>.</li>
+<li>Бімагрумаб (зберігає м’язи) лише в дослідженнях. <a href="https://pubmed.ncbi.nlm.nih.gov/41772149/">джерело</a></li>
+</ul>
+</div>
+</section>
+
+<section class="card">
+<h2>Нудота, рефлюкс, закреп, пронос</h2>
+<dl class="ev">
+<dt>Доза <span class="tag g">головне</span></dt><dd>Крок не раніше ніж через 4 тижні. Не підвищувати, поки тривають симптоми; можна лишитися на нижчій дозі чи знизити (з лікарем).</dd>
+<dt>Їжа <span class="tag w">консенсус</span></dt><dd>Малі порції, повільно, стоп при насиченні. Менше жирного, гострого, дуже солодкого; менше алкоголю.</dd>
+<dt>Рефлюкс</dt><dd>Не лягати 2–3 години після їжі, трохи підняти узголів’я. Антациди чи ІПП: з лікарем (окремих досліджень на GLP-1 немає).</dd>
+<dt>Рідина</dt><dd>Понад 2 л на день маленькими ковтками; при проносі чи блюванні електроліти. При серцевій чи нирковій недостатності ліміт визначає лікар.</dd>
+<dt>Закреп</dt><dd>Вода, рух, клітковина <b>поступово</b> (розчинна й нерозчинна; не навалювати в дні нудоти). Далі макрогол (PEG); магній з обережністю при хворих нирках.</dd>
+<dt>Пронос</dt><dd>Менше жирного й великих порцій; лоперамід за порадою лікаря, якщо тримається.</dd>
+<dt>Нудота <span class="tag w">слабко</span></dt><dd>Імбир чи м’ятний чай. Рецептурні протиблювотні вибирає лікар: <b>ондансетрон може посилити закреп і подовжує інтервал QT</b>.</dd>
+</dl>
+<div class="flag"><b>До лікаря,</b> якщо симптоми сильні чи не минають, потрібні протиблювотні понад місяць, не вдається їсти/пити, або є червоні прапорці нижче.</div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="more-fgi"><span class="t-open">Докази</span><span class="t-close">Згорнути</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="more" id="more-fgi" hidden>
+<ul>
+<li>Дієтичні поради це експертний консенсус, не РКД: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9821052/">іспанський консенсус</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/34775881/">Wharton 2022</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12304835/">настанова 2025</a>.</li>
+<li>Закреп: AGA–ACG 2023: сильна рекомендація для PEG, умовні для клітковини, сенни, оксиду магнію. <a href="https://pubmed.ncbi.nlm.nih.gov/37211380/">джерело</a></li>
+<li>Імбир після операцій: нудота трохи менша, блювання ні. <a href="https://pubmed.ncbi.nlm.nih.gov/34312974/">метааналіз</a></li>
+<li>B6: невелика користь лише при вагітності; великі дози шкодять нервам. <a href="https://pubmed.ncbi.nlm.nih.gov/36719452/">ефект</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/39569767/">ризик</a></li>
+<li>Ондансетрон і QT: <a href="https://pubmed.ncbi.nlm.nih.gov/37395900/">метааналіз</a>.</li>
+</ul>
+</div>
+</section>
+
+<section class="card">
+<h2>Захистити жовчний міхур</h2>
+<ul>
+<li>Не худнути «обвалом»: орієнтир до <b>1,5 кг на тиждень у середньому</b>.</li>
+<li><b>Не прибирати жири повністю:</b> близько 10 г жиру в один із прийомів їжі (ложка олії, жменька горіхів, риба) змушує міхур скорочуватися. Великі жирні порції посилюють нудоту.</li>
+<li><b>УДХК</b> лікар може розглянути при високому ризику (дуже швидке схуднення). Досліджень на GLP-1 немає, рутинно не призначають.</li>
+<li>Були камені чи коліки: скажи лікарю <b>до</b> старту.</li>
+</ul>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="more-fgall"><span class="t-open">Докази</span><span class="t-close">Згорнути</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="more" id="more-fgall" hidden>
+<ul>
+<li>13 РКД (n=1836): УДХК знижує ризик каменів (RR 0,33; лікувати 9, щоб запобігти 1 випадку), при дієтах 0,17; видалення міхура 0,20. Послідовний аналіз (перевірка, чи досить даних) цих результатів не підтвердив, а огляд 2026 значущої різниці у видаленні міхура не знайшов. Вищий жир у дієті теж захищав. <a href="https://pubmed.ncbi.nlm.nih.gov/24321208/">Stokes 2014</a></li>
+<li>Після баріатрії: 500–600 мг/день 6–12 місяців, каменів на 67% менше. <a href="https://pubmed.ncbi.nlm.nih.gov/42380928/">огляд 2026</a></li>
+<li>Велике РКД UPGRADE (900 мг): симптомна хвороба 6,5% проти 9,7%, загалом <b>незначуще</b>; користь лише без каменів на старті. <a href="https://pubmed.ncbi.nlm.nih.gov/34715031/">Lancet Gastroenterol</a></li>
+<li>Мале РКД: камені в 4 з 6 на дієті майже без жиру, 0 з 7 з 30 г жиру на добу. <a href="https://pubmed.ncbi.nlm.nih.gov/8781321/">джерело</a></li>
+</ul>
+</div>
+</section>
+
+<section class="card">
+<h2>Шкіра та об’єм обличчя</h2>
+<ul>
+<li><b>Поступовий темп</b> і силові: розумно, але прямих досліджень щодо обличчя немає.</li>
+<li><b>SPF щодня</b> справді сповільнює старіння шкіри (РКД 4,5 року: −24%). <a href="https://pubmed.ncbi.nlm.nih.gov/23732711/">джерело</a></li>
+<li><b>Ретиноїди (третиноїн)</b> при фотостарінні; не під час вагітності. Об’єм не повертають. <a href="https://pubmed.ncbi.nlm.nih.gov/35620028/">огляд</a></li>
+<li><b>Колаген:</b> реалістично хіба трохи кращі зволоження й пружність за ≥12 тижнів. Метааналіз 23 РКД: загалом ефект є, але в дослідженнях без фінансування виробників і в якісних його <b>немає</b>. <a href="https://pubmed.ncbi.nlm.nih.gov/40324552/">Myung 2025</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43047141/">метааналіз 2026</a></li>
+<li><b>Філери</b> та апаратні методи: лише 4 дослідження без контролю, 98 людей. <a href="https://pubmed.ncbi.nlm.nih.gov/42864543/">огляд 2026</a></li>
+</ul>
+</section>
+
+<section class="card">
+<h2>Чек-лист моніторингу (обговорити з лікарем)</h2>
+<p class="src">Єдиного стандарту немає: настанови різняться, а деякі вважають рутинні мікронутрієнти рідко потрібними. Це зведений список для розмови.</p>
+<h3>До старту</h3>
+<ul>
+<li>Вага, талія, тиск, пульс; сила (встати зі стільця, хват)</li>
+<li>HbA1c чи глюкоза; креатинін/eGFR, електроліти; загальний аналіз крові</li>
+<li>Феритин і насичення трансферину, вітамін D, B12 (особливо з метформіном, веганам, на антацидах)</li>
+<li>Анамнез: МРЩЗ/MEN 2, панкреатит, камені, гастропарез, розлад харчової поведінки, психічне здоров’я</li>
+<li>Перегляд ліків: інсулін, сульфонілсечовина, ліки від тиску, контрацептиви, варфарин, літій, левотироксин</li>
+<li>При діабеті: огляд очного дна. За можливості DXA</li>
+</ul>
+<h3>Під час</h3>
+<ul>
+<li>Темп ваги, білок і рідина, симптоми ШКТ, сила, настрій</li>
+<li>Нирки при блюванні чи проносі; тиск і пульс; цукор, якщо є інсулін чи сульфонілсечовина</li>
+<li>Повторити відхилені аналізи; УЗД жовчного при скаргах; цинк при випадінні волосся; тіамін терміново при затяжному блюванні</li>
+<li>DXA раз на 1–2 роки, якщо втрата велика (можливість, не вимога)</li>
+<li>Скажи лабораторії про <b>біотин</b> і <b>креатин</b></li>
+</ul>
+<p class="src"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12304835/">Настанова 2025</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12768930/">Delphi 2026</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13316283/">огляд 2026</a></p>
+</section>
+
+<section class="card">
+<h2>Якщо припинити</h2>
+<p>Вага здебільшого повертається: у SURMOUNT-4 за рік після переходу на плацебо <b>+14%</b>, а <b>82%</b> тих, хто припинив, повернули щонайменше чверть скинутого; разом із вагою гіршають тиск, цукор і ліпіди. Середній варіант: нижча підтримувальна доза (5 мг зберігала більшу частину результату). Припинення теж плануй з лікарем.</p>
+<p class="src"><a href="https://pubmed.ncbi.nlm.nih.gov/38078870/">SURMOUNT-4</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12645400/">аналіз повернення ваги</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/42119587/">SURMOUNT-MAINTAIN</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/41500720/">BMJ 2026</a></p>
+</section>
+
+<h2 class="part" id="flags">4. Червоні прапорці</h2>
+<section class="card">
+<div class="note bad"><b>Викликати 112 одразу</b>
+<ul>
+<li>набряк обличчя, язика, горла; важко дихати</li>
+<li>біль у грудях, непритомність, судоми</li>
+<li>блювання кров’ю або чорний дьогтеподібний стілець</li>
+<li>сильний біль у животі, що не минає, може віддавати в спину (панкреатит): припинити препарат</li>
+<li>гіпоглікемія зі сплутаністю чи втратою свідомості</li>
+<li>думки про самоушкодження з наміром</li>
+</ul></div>
+<div class="note bad"><b>Того ж дня до лікаря (препарат поки не колоти)</b>
+<ul>
+<li>біль під правими ребрами, гарячка, жовтяниця (жовчний)</li>
+<li>раптова втрата чи затемнення зору (NAION, сітківка)</li>
+<li>неможливо пити, майже немає сечі (нирки)</li>
+<li>здутий живіт, не відходять гази й немає випорожнень, блювання (непрохідність)</li>
+<li>позитивний тест на вагітність</li>
+</ul></div>
+<div class="note"><b>Планово, але не відкладати</b>
+<ul>
+<li>вузол на шиї, хрипота</li>
+<li>тривале випадіння волосся, слабкість, оніміння</li>
+<li>пульс стійко вищий, запаморочення</li>
+<li>погіршення настрою, надто швидка втрата ваги, відраза до їжі</li>
+</ul></div>
+</section>
+
+<h2 class="part" id="sources">Джерела</h2>
+<section class="card">
+<p>Головні первинні документи:</p>
+<ul>
+<li><a href="https://pi.lilly.com/us/mounjaro-uspi.pdf">FDA: Mounjaro Prescribing Information (12/2026)</a></li>
+<li><a href="https://pi.lilly.com/us/zepbound-uspi.pdf">FDA: Zepbound Prescribing Information (12/2026)</a></li>
+<li><a href="https://www.ema.europa.eu/en/documents/product-information/mounjaro-epar-product-information_en.pdf">EMA: SmPC Mounjaro</a></li>
+<li><a href="https://www.fda.gov/drugs/drug-safety-communications/fda-requires-safety-labeling-changes-glucagon-peptide-1-receptor-agonists-glp-1-ras-due-potential">FDA: NAION, 09.11.2026</a></li>
+<li><a href="https://www.fda.gov/drugs/drug-safety-and-availability/fda-requests-removal-suicidal-behavior-and-ideation-warning-glucagon-peptide-1-receptor-agonist-glp">FDA: суїцидальність, 13.01.2026</a></li>
+<li><a href="https://www.gov.uk/drug-safety-update/glp-1-receptor-agonists-and-dual-glp-1-slash-gip-receptor-agonists-strengthened-warnings-on-acute-pancreatitis-including-necrotising-and-fatal-cases">MHRA: панкреатит, 01/2026</a></li>
+<li><a href="https://www.aifa.gov.it/documents/20142/3513101/2026.12.16_NIIS_Mounjaro-tirzepatide_EN.pdf">Лист лікарям ЄС про контрацепцію, 16.12.2026 (сайт AIFA)</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11885194/">Периопераційний консенсус, Anaesthesia 2025</a></li>
+</ul>
+<p>Дослідження наведені посиланнями прямо в картках (зокрема під кнопками «Більше деталей»).</p>
+<p class="src"><b>Обмеження огляду:</b> більшість статей прочитано за анотаціями, інструкції FDA та EMA за текстом. Значна частина новіших досліджень (2025–2026) спостережні; вони показують зв’язок, а не причину. Дослідження препарату переважно фінансував виробник. Оцінки «сильні / слабкі» докази є моєю узагальненою оцінкою, а не офіційним GRADE. Переліки «червоних прапорців» зведені з інструкцій і загальної клінічної практики.</p>
+</section>
+
+<div class="note bad"><b>Медичне застереження.</b> Це освітній огляд доказів, а не персональна медична порада. Не змінюй дозу, не припиняй ліки й не починай добавки без лікаря. За гострих симптомів телефонуй 112. Купуй препарат лише в аптеці за рецептом.</div>
+
+<footer>Підготовлено 24.12.2026. Інструкції та настанови змінюються швидко (кілька оновлень вийшли в листопаді й грудні 2026), тож перевіряй актуальну версію.</footer>
+</main>
+<script>
+document.querySelectorAll('.toggle').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var open = btn.getAttribute('aria-expanded') !== 'true';
+    btn.setAttribute('aria-expanded', open);
+    document.getElementById(btn.getAttribute('aria-controls')).hidden = !open;
+  });
+});
+window.addEventListener('beforeprint', function () { document.querySelectorAll('.more').forEach(function (m) { m.hidden = false; }); });
+</script>
+</body>
+</html>
