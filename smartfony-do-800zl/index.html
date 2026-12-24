@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10 смартфонів до 800 zł у Польщі</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%93%B1%3C/text%3E%3C/svg%3E">
+<style>  :root { --bg:#f2f6ef; --surface:#fff; --ink:#1d2421; --muted:#5b665f; --line:#dbe4d8; --accent:#5d8a4e; --amber:#a86f12; --good:#1f7a4d; --good-soft:#e2f2e7; --bad:#b3261e; --bad-soft:#fcebe9; --warn:#8f5800; --warn-soft:#fcf0d9; --link:#0b5bb7; --drive:#5b3fa8; --drive-soft:#eee8fb; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { color-scheme: dark; --bg:#141815; --surface:#1c211d; --ink:#e7ece8; --muted:#9faba3; --line:#2d3530; --accent:#8fbf7d; --amber:#e8b04a; --good:#62cf95; --good-soft:#15291f; --bad:#ff8a80; --bad-soft:#3a1714; --warn:#f0b03c; --warn-soft:#2f2410; --link:#7db4ff; --drive:#c4b2ff; --drive-soft:#272040; } }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { background: var(--bg); color: var(--ink); font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; margin: 0; }
+  img { max-width: 100%; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 20px 16px 40px; display: grid; gap: 12px; border-top: 4px solid var(--accent); }
+  .meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; }
+  .eyebrow { font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); font-weight: 600; }
+  .upd { font-size: .8rem; color: var(--accent); font-weight: 600; }
+  h1 { font-size: 1.6rem; line-height: 1.15; margin: 0; }
+  .note { background: var(--warn-soft); border-left: 3px solid var(--warn); padding: 8px 12px; border-radius: 4px; font-size: .9rem; }
+  .note b { color: var(--warn); }
+    button { font: inherit; cursor: pointer; }
+  .mright { display: inline-flex; align-items: center; gap: 8px; }
+  .allbtn { display: inline-grid; place-items: center; width: 30px; height: 30px; padding: 0; background: var(--surface); color: var(--link); border: 1px solid var(--line); border-radius: 8px; }
+  .allbtn svg { width: 18px; height: 18px; transition: transform .2s; }
+  .allbtn[aria-pressed="true"] svg { transform: rotate(180deg); }
+  .ext { display: inline-grid; place-items: center; width: 30px; height: 30px; margin: -6px -4px; color: var(--link); border-radius: 8px; align-self: center; }
+  .ext svg { width: 17px; height: 17px; }
+  .ext:hover { background: var(--good-soft); }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 6px 12px; align-items: start; }
+  .card.pick { border-color: var(--good); box-shadow: 0 0 0 1px var(--good); }
+  .body { display: grid; gap: 5px; min-width: 0; overflow-wrap: anywhere; }
+  .top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+  .rank { font-weight: 800; color: var(--amber); font-size: 1.25rem; }
+  h2 { font-size: 1.1rem; margin: 0; }
+  .badge { background: var(--good-soft); color: var(--good); border-radius: 999px; padding: 1px 9px; font-size: .75rem; font-weight: 700; }
+  .badge.lowb { background: var(--warn-soft); color: var(--warn); }
+  .row { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; font-size: .9rem; }
+  .price { font-weight: 700; font-size: 1rem; }
+  .rate { display: inline-flex; gap: 6px; align-items: center; padding: 1px 8px; border-radius: 6px; font-size: .85rem; }
+  .rate.good { background: var(--good-soft); } .rate.mid { background: var(--warn-soft); }
+  .stars { position: relative; display: inline-block; color: #d6d0bf; letter-spacing: 1px; line-height: 1; white-space: nowrap; flex-shrink: 0; } .rate b { white-space: nowrap; flex-shrink: 0; }
+  .s-fill { position: absolute; left: 0; top: 0; overflow: hidden; white-space: nowrap; color: #e0a100; }
+  .note1 { margin: 0; font-size: .88rem; color: var(--muted); }
+  .hl { font-size: .86rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; }
+  .hl.bad { color: var(--bad); background: var(--bad-soft); } .hl.bad::before { content: "▼ "; }
+  .hl.good { color: var(--good); background: var(--good-soft); } .hl.good::before { content: "▲ "; }
+  .chips { display: flex; flex-wrap: wrap; gap: 4px; }
+  .chip { border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px 1px 5px; font-size: .8rem; white-space: nowrap; color: var(--ink); text-decoration: none; background: var(--surface); }
+  .chip::after { content: " ↗"; color: var(--link); font-size: .75em; }
+  .dot { display: inline-block; width: .75em; height: .75em; border-radius: 50%; margin-right: 4px; vertical-align: -1px; border: 1px solid #0003; }
+  .go { font-weight: 600; font-size: .85rem; color: var(--link); text-decoration: none; }
+  .toggle { grid-column: 1 / -1; display: flex; align-items: center; justify-content: center; gap: 4px; width: 100%; min-height: 36px; margin-top: 4px; padding: 5px 14px; background: var(--bg); color: var(--link); border: 1px solid var(--line); border-radius: 8px; font-weight: 600; font-size: .88rem; }
+  .toggle:hover { border-color: var(--link); }
+  .toggle .t-close, .toggle[aria-expanded="true"] .t-open { display: none; }
+  .toggle[aria-expanded="true"] .t-close { display: inline; }
+  .chev { display: inline-grid; place-items: center; }
+  .chev svg { width: 22px; height: 22px; transition: transform .2s; }
+  .toggle[aria-expanded="true"] .chev svg { transform: rotate(180deg); }
+  .more { grid-column: 1 / -1; display: grid; gap: 8px; font-size: .88rem; min-width: 0; }
+  .more[hidden] { display: none; }
+  .fmt { margin: 0; }
+  .pc { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 16px; }
+  .pc h3 { font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; margin: 0 0 2px; }
+  .pc .plus { color: var(--good); } .pc .minus { color: var(--bad); }
+  .pc ul { margin: 0; padding-left: 1.1em; }
+  .rev { margin: 0; display: grid; gap: 4px; }
+  .rev div { display: grid; grid-template-columns: 8.5em 1fr; gap: 8px; }
+  .rev dt { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 700; padding-top: .15em; }
+  .rev dd { margin: 0; }
+  .gallery { position: relative; width: 100%; min-width: 0; }
+  .track { position: relative; display: flex; gap: 0; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; scrollbar-width: none; border-radius: 8px; }
+  .track::-webkit-scrollbar { display: none; }
+  .slide { flex: 0 0 100%; margin: 0; scroll-snap-align: start; }
+  .slide img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); display: block; }
+  .slide { position: relative; }
+  .slide figcaption { position: absolute; left: 5px; bottom: 5px; font-size: .68rem; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: #fff; background: #0008; padding: 2px 8px; border-radius: 999px; max-width: calc(100% - 16px); }
+  .gbtn { position: absolute; top: 50%; transform: translateY(-50%); width: 34px; height: 34px; border-radius: 50%; border: 0; background: rgba(255,255,255,.14); color: #fff; font-size: 1.6rem; font-weight: 300; line-height: 1; box-shadow: none; text-shadow: 0 1px 3px rgba(0,0,0,.65), 0 0 1px rgba(0,0,0,.5); border: 1px solid rgba(255,255,255,.35); -webkit-backdrop-filter: none; backdrop-filter: none; display: grid; place-items: center; padding: 0 0 3px; }
+  .gbtn.prev { left: 4px; } .gbtn.next { right: 4px; }
+  @media (hover: hover) { .gbtn:hover { background: rgba(255,255,255,.28); } }
+  .gbtn:disabled { opacity: 0; pointer-events: none; }
+  .gcount { position: absolute; top: 5px; right: 5px; font-size: .68rem; line-height: 1.3; color: #fff; background: #0008; padding: 2px 8px; border-radius: 999px; }
+  button:focus-visible, a:focus-visible, .track:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+  footer { color: var(--muted); font-size: .78rem; }
+  @media screen and (max-width: 640px) {
+    body { font-size: 16px; }
+    .wrap { padding: 14px 16px 32px; gap: 14px; }
+    h1 { font-size: 1.4rem; }
+    .card { grid-template-columns: minmax(0, 1fr); padding: 14px; }
+    .slide img { aspect-ratio: 4 / 3; }
+    .gbtn { width: 44px; height: 44px; font-size: 1.7rem; }
+    .gbtn.prev { left: 8px; } .gbtn.next { right: 8px; }
+    .gcount { top: 8px; right: 8px; font-size: .75rem; }
+    .slide figcaption { left: 8px; bottom: 8px; font-size: .78rem; }
+    h2 { font-size: 1.2rem; }
+    .row, .note1, .hl, .more { font-size: .95rem; }
+    .chips { gap: 8px; }
+    .chip { display: inline-flex; align-items: center; min-height: 44px; padding: 6px 12px 6px 10px; font-size: .9rem; white-space: normal; }
+    .toggle { min-height: 44px; font-size: 1rem; }
+    .allbtn, .ext { width: 44px; height: 44px; }
+    .ext { margin: -10px -8px; }
+    .pc { grid-template-columns: 1fr; }
+    .rev div { grid-template-columns: 1fr; gap: 0; }
+    .gallery { max-width: none; }
+    footer { font-size: .85rem; }
+  }
+  @media print {
+    :root, :root[data-theme] { color-scheme: light; --bg:#fff; --surface:#fff; --ink:#1d2421; --muted:#5b665f; --line:#dbe4d8; --accent:#5d8a4e; --good:#1f7a4d; --good-soft:#e2f2e7; --bad:#b3261e; --bad-soft:#fcebe9; --warn:#8f5800; --warn-soft:#fcf0d9; --link:#0b5bb7; --drive:#5b3fa8; --drive-soft:#eee8fb; }
+    @page { size: A4; margin: 9mm; }
+    body { font-size: 8.8pt; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .wrap { display: block; max-width: none; padding: 0; border: 0; }
+    .wrap > * { margin-bottom: 6px; }
+    .allbtn, .toggle, .gbtn, .gcount { display: none !important; }
+    .ext { width: 16px; height: 16px; margin: 0; } .ext svg { width: 11px; height: 11px; }
+    .gallery, .slide { position: static; }
+    .card { break-inside: avoid; box-shadow: none; grid-template-columns: 80px 1fr; padding: 7px 9px; gap: 3px 10px; }
+    .card.pick { border-width: 2px; box-shadow: none; }
+    .gallery { width: 80px; }
+    .slide img { width: 80px; height: 80px; aspect-ratio: auto; }
+    .more, .more[hidden] { display: grid !important; gap: 3px; font-size: 8.5pt; }
+    .more, .more[hidden] { grid-template-columns: 1fr 1fr; column-gap: 12px; }
+    .fmt { grid-column: 1 / -1; }
+    .pc { grid-template-columns: 1fr; gap: 2px; }
+    .rev div { grid-template-columns: 1fr; gap: 0; }
+    .rev dt { font-size: 7pt; }
+    .gallery { max-width: none; }
+    .track { overflow: hidden; }
+    .slide { flex: 0 0 100%; }
+    .slide ~ .slide { display: none; }
+    .slide figcaption { display: none; }
+    .slide img { border-radius: 3px; }
+    a { text-decoration: none; }
+  }
+
+  .tbl { overflow-x: auto; -webkit-overflow-scrolling: touch; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+  .tbl table { border-collapse: collapse; width: 100%; font-size: .84rem; min-width: 640px; }
+  .tbl th, .tbl td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .tbl th { font-size: .7rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+  .tbl tr.pick td { background: var(--good-soft); }
+  .tbl tr:last-child td { border-bottom: 0; }
+  .note.info { background: var(--good-soft); border-left-color: var(--good); }
+  .note.info b { color: var(--good); }
+  .facts { margin: 0; padding-left: 1.1em; }
+  .facts li { margin: 2px 0; }
+  .uv { color: var(--warn); font-weight: 600; font-size: .8em; }
+  .rate.none { background: var(--warn-soft); color: var(--warn); }
+
+  .q { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+  .q li { border-left: 3px solid var(--line); padding: 2px 0 2px 8px; }
+  .q li.p { border-color: var(--good); } .q li.m { border-color: var(--warn); } .q li.n { border-color: var(--bad); }
+  .q .src { color: var(--muted); font-size: .8rem; }
+  .facts { margin: 0; padding-left: 1.1em; }
+  .tbl table { min-width: 560px; }
+  .tbl td.incl { min-width: 260px; font-size: .8rem; }
+  .lnk { display: inline-block; font-size: .78em; font-weight: 700; color: var(--link); background: var(--surface); border: 1px solid var(--link); border-radius: 6px; padding: 0 6px; white-space: nowrap; }
+  .score { display: inline-block; font-weight: 800; font-size: .85rem; color: var(--good); background: var(--good-soft); border-radius: 6px; padding: 0 6px; white-space: nowrap; }
+  .why { display: block; margin-top: 2px; font-size: .9em; }
+
+
+  .card { grid-template-columns: 300px minmax(0, 1fr); }
+  .slide img { aspect-ratio: 4 / 3; }
+  .gbtn { background: rgba(255,255,255,.12); }
+  .kv { margin: 0; padding-left: 1.1em; display: grid; gap: 2px; font-size: .88rem; }
+  .kv li.warn b { color: var(--warn); } .kv li.good b { color: var(--good); }
+  .site { font-size: .75rem; font-weight: 700; border: 1px solid var(--line); border-radius: 999px; padding: 0 8px; color: var(--muted); }
+  .memb { font-size: .75rem; color: var(--warn); }
+  .memb.ok { color: var(--muted); }
+  .eur { font-size: .85rem; color: var(--muted); font-weight: 600; }
+  .drive { justify-self: start; font-size: .9rem; font-weight: 700; color: var(--drive); background: var(--drive-soft); border-radius: 6px; padding: 2px 8px; }
+  .chipsrow { display: flex; flex-wrap: wrap; gap: 6px; } .spec { border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 2px 10px; font-size: .82rem; }
+  h3.sub { font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; margin: 4px 0 0; }
+  .tbl td small { color: var(--muted); }
+  @media screen and (max-width: 640px) { .card { grid-template-columns: minmax(0, 1fr); } .kv { font-size: .95rem; } }
+</style>
+<style>
+  .slide img { object-fit: contain; background:#fff; }
+  .gallery figcaption { display:none; }
+  .cmp { border-collapse: collapse; width:100%; font-size:.84rem; }
+  .cmp th,.cmp td { text-align:left; vertical-align:top; padding:4px 6px; border-bottom:1px solid var(--line); overflow-wrap:anywhere; }
+  .cmp th { font-size:.7rem; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); }
+  .cmp td:first-child { font-weight:600; width:20%; }
+  .up { color:var(--good); font-weight:700; } .down { color:var(--bad); font-weight:700; } .same { color:var(--muted); font-weight:700; }
+  .card h2 { font-size:1.1rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="meta"><span class="eyebrow">Scout · MediaMarkt + Empik + Morele</span><span class="mright"><span class="upd">Оновлено: 24.12.2026</span><button type="button" class="allbtn" data-all aria-label="Розгорнути всі картки" title="Розгорнути всі"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l5 5 5-5M7 13l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></span></div>
+  <h1>10 смартфонів до 800 zł замість Galaxy A14</h1>
+  <div class="chipsrow"><span class="spec">до 800 zł</span><span class="spec">лише нові, в наявності</span><span class="spec">FHD+ (HD+ позначено ⚠)</span><span class="spec">5000+ мАг</span><span class="spec">50 Мп</span><span class="spec">NFC</span></div>
+  <p class="note1">Орієнтир — <b>Galaxy A14 4G</b>: FHD+ LCD, Helio G80 / Exynos 850, 4 ГБ (буває 6), 5000 мАг і 15 Вт, 50 Мп. Моделі <b>№1–6</b> на його рівні або кращі за головними параметрами (виняток: у №5 слабша фронтальна камера). <b>№7–10 мають екран 720p</b> — це гірше за A14; вони тут, бо інших FHD+ моделей до 800 zł у перевірених магазинах не знайшлося. Якщо в тебе A14 5G (екран 90 Гц), то №3 і №5 з 60 Гц будуть менш плавними.</p>
+  <p class="note1"><b>Чесно про бюджет:</b> телефона з AMOLED і 8 ГБ RAM до 800 zł у наявності я не знайшов. Треба вибрати: AMOLED та оновлення (№1) або 8 ГБ пам’яті (№3, №5). Варто самому глянути <b>Redmi Note 15 4G 8/256</b>: пошук показував ≈725–799 zł на Allegro й Ceneo, але перевірити це я не зміг (MediaMarkt сторінку вже прибрав), тому в топ не включав.</p>
+<article class="card pick" id="a17">
+    <div class="gallery" data-gal><div class="track" tabindex="0" aria-label="Фото, гортай"><figure class="slide"><img src="img/a17-1.jpg" alt="Samsung Galaxy A17 (4G) 4/128 ГБ, фото 1" loading="lazy"></figure><figure class="slide"><img src="img/a17-2.jpg" alt="Samsung Galaxy A17 (4G) 4/128 ГБ, фото 2" loading="lazy"></figure><figure class="slide"><img src="img/a17-3.jpg" alt="Samsung Galaxy A17 (4G) 4/128 ГБ, фото 3" loading="lazy"></figure></div><button type="button" class="gbtn prev" data-prev aria-label="Попереднє фото">‹</button><button type="button" class="gbtn next" data-next aria-label="Наступне фото">›</button><span class="gcount">1 / 3</span></div>
+    <div class="body">
+      <div class="top"><span class="rank">1</span><span class="badge">Мій вибір</span><h2>Samsung Galaxy A17 (4G) 4/128 ГБ</h2><a class="ext" href="https://www.empik.com/samsung-galaxy-a17-4-128gb-nfc-dualsim-czarny-a175-inny-producent,p1679025103,elektronika-p" rel="noopener" aria-label="Відкрити в магазині" title="Відкрити в магазині"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      <div class="row"><span class="price">778,99 zł</span><span class="site">Empik (продавець iTop)</span></div>
+      <div class="row"><span class="rate"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:86%">★★★★★</span></span><b>4,3/5</b> · 2023 оцінки (MediaMarkt, разом із 5G-версією та іншими країнами)</span></div>
+      <div class="chipsrow"><span class="spec">AMOLED FHD+ 90 Гц</span><span class="spec">Helio G99</span><span class="spec">4/128 ГБ</span><span class="spec">5000 мАг · 25 Вт</span><span class="spec">50 Мп з OIS</span><span class="spec">NFC</span></div>
+      <div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>AMOLED, помітно кращий за екран A14</li><li>6 років оновлень</li><li>Камера зі стабілізацією (OIS)</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Лише 4 ГБ RAM</li><li>Без 5G і без зарядки в коробці</li></ul></div></div>
+      <div class="hl good">Єдиний тут разом з A16, що дає AMOLED, сильний G99 і 6 років оновлень. Це найбезпечніша заміна A14.</div>
+      <p class="note1"><b>Слабке місце:</b> Багато відгуків про повільність і перезавантаження застосунків — це 4 ГБ RAM, стільки ж, скільки в базового A14.</p>
+    </div>
+    <button type="button" class="toggle" aria-expanded="false" aria-controls="a17-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+    <div class="more" id="a17-more" hidden>
+      <h3 class="sub">Порівняно з Galaxy A14 (▲ краще · ＝ приблизно так само · ▼ гірше)</h3>
+      <table class="cmp"><thead><tr><th></th><th>Ця модель</th><th>Galaxy A14</th></tr></thead><tbody><tr><td>Екран</td><td><span class="up">▲</span> 6,7″ Super AMOLED, 2340×1080, 90 Гц</td><td>6,6″ FHD+ PLS LCD, 60 Гц (5G-версія: 90 Гц)</td></tr><tr><td>Процесор</td><td><span class="up">▲</span> MediaTek Helio G99</td><td>Helio G80 / Exynos 850</td></tr><tr><td>Пам’ять</td><td><span class="same">＝</span> 4 / 128 ГБ</td><td>4–6 ГБ / 64–128 ГБ</td></tr><tr><td>Батарея</td><td><span class="up">▲</span> 5000 мАг, 25 Вт (зарядки в коробці немає)</td><td>5000 мАг, 15 Вт</td></tr><tr><td>Камера</td><td><span class="up">▲</span> 50 Мп (OIS) + 5 + 2; фронт 13 Мп</td><td>50 + 5 + 2 Мп; фронт 13 Мп</td></tr><tr><td>Android</td><td><span class="up">▲</span> Android 15; виробник декларує 6 років оновлень</td><td>Android 13 → 15; обіцяли 2 оновлення ОС і 4 роки патчів</td></tr><tr><td>NFC / 5G</td><td><span class="same">＝</span> NFC є; 5G немає</td><td>NFC є; 4G (є окрема 5G-версія)</td></tr></tbody></table>
+      <p class="note1">Empik у своєму описі називає чип Exynos 1330, MediaMarkt — Helio G99. Для 4G-версії (SM-A175) правильний G99.</p>
+      <h3 class="sub">Відгуки покупців (коротко)</h3>
+      <dl class="rev"><div><dt>Середні ≈3★</dt><dd>Найчастіше: повільно реагує порівняно з попереднім телефоном. Окремо: завеликий, металевий звук динаміка (відгук про 5G-версію).</dd></div><div><dt>Погані 1–2★</dt><dd>Гальмує, перезавантажує застосунки під час перемикання, зависає. Поодинокі: поганий сканер відбитка й звук дзвінків, реклама/«вірус», довгий сервіс.</dd></div></dl>
+      <h3 class="sub">Інші ціни</h3><ul class="kv"><li><a href="https://mediamarkt.pl/pl/product/_smartfon-samsung-galaxy-a17-4g-lte-4-gb128-gb-czarny-1497178.html" rel="noopener">MediaMarkt (чорний)</a> — 799 zł</li></ul>
+      <a class="go" href="https://www.empik.com/samsung-galaxy-a17-4-128gb-nfc-dualsim-czarny-a175-inny-producent,p1679025103,elektronika-p" rel="noopener">Відкрити в магазині ↗</a>
+    </div>
+  </article>
+<article class="card" id="r15">
+    <div class="gallery" data-gal><div class="track" tabindex="0" aria-label="Фото, гортай"><figure class="slide"><img src="img/r15-1.jpg" alt="Xiaomi Redmi 15 5G 4/128 ГБ, фото 1" loading="lazy"></figure><figure class="slide"><img src="img/r15-2.jpg" alt="Xiaomi Redmi 15 5G 4/128 ГБ, фото 2" loading="lazy"></figure><figure class="slide"><img src="img/r15-3.jpg" alt="Xiaomi Redmi 15 5G 4/128 ГБ, фото 3" loading="lazy"></figure></div><button type="button" class="gbtn prev" data-prev aria-label="Попереднє фото">‹</button><button type="button" class="gbtn next" data-next aria-label="Наступне фото">›</button><span class="gcount">1 / 3</span></div>
+    <div class="body">
+      <div class="top"><span class="rank">2</span><h2>Xiaomi Redmi 15 5G 4/128 ГБ</h2><a class="ext" href="https://www.empik.com/xiaomi-redmi-15-5g-4-128gb-nfc-dualsim-titanium-inny-producent,p1658696155,elektronika-p" rel="noopener" aria-label="Відкрити в магазині" title="Відкрити в магазині"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      <div class="row"><span class="price">699,00 zł</span><span class="site">Empik (продає сам Empik)</span></div>
+      <div class="row"><span class="rate"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:60%">★★★★★</span></span><b>3,0/5</b> · 2 оцінки (Empik) — замало, щоб щось означати</span></div>
+      <div class="chipsrow"><span class="spec">6,9″ FHD+ 144 Гц</span><span class="spec">Snapdragon 6s Gen 3</span><span class="spec">4/128 ГБ</span><span class="spec">7000 мАг</span><span class="spec">50 Мп</span><span class="spec">NFC · 5G</span></div>
+      <div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Найбільша батарея серед FHD+ моделей</li><li>144 Гц, 5G, NFC</li><li>На 80 zł дешевший за №1</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>4 ГБ RAM</li><li>Великий (6,9″), IPS, не AMOLED</li></ul></div></div>
+      <div class="hl good">Найкраще співвідношення «екран + батарея + 5G» за свою ціну.</div>
+      <p class="note1"><b>Слабке місце:</b> Майже немає відгуків покупців, 4 ГБ RAM.</p>
+    </div>
+    <button type="button" class="toggle" aria-expanded="false" aria-controls="r15-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+    <div class="more" id="r15-more" hidden>
+      <h3 class="sub">Порівняно з Galaxy A14 (▲ краще · ＝ приблизно так само · ▼ гірше)</h3>
+      <table class="cmp"><thead><tr><th></th><th>Ця модель</th><th>Galaxy A14</th></tr></thead><tbody><tr><td>Екран</td><td><span class="up">▲</span> 6,9″ IPS, 2340×1080, 144 Гц</td><td>6,6″ FHD+ PLS LCD, 60 Гц (5G-версія: 90 Гц)</td></tr><tr><td>Процесор</td><td><span class="up">▲</span> Snapdragon 6s Gen 3</td><td>Helio G80 / Exynos 850</td></tr><tr><td>Пам’ять</td><td><span class="same">＝</span> 4 / 128 ГБ</td><td>4–6 ГБ / 64–128 ГБ</td></tr><tr><td>Батарея</td><td><span class="up">▲</span> 7000 мАг, потужність зарядки я не перевіряв</td><td>5000 мАг, 15 Вт</td></tr><tr><td>Камера</td><td><span class="same">＝</span> 50 Мп, один основний модуль; без ультраширокого</td><td>50 + 5 + 2 Мп; фронт 13 Мп</td></tr><tr><td>Android</td><td><span class="up">▲</span> Android 15 (HyperOS); строк оновлень у магазині не вказаний</td><td>Android 13 → 15; обіцяли 2 оновлення ОС і 4 роки патчів</td></tr><tr><td>NFC / 5G</td><td><span class="up">▲</span> NFC і 5G</td><td>NFC є; 4G (є окрема 5G-версія)</td></tr></tbody></table>
+      
+      <h3 class="sub">Відгуки покупців (коротко)</h3>
+      <dl class="rev"><div><dt>Середні ≈3★</dt><dd>Середніх відгуків не знайдено.</dd></div><div><dt>Погані 1–2★</dt><dd>Одна оцінка 1★ — про затримку замовлення, а не про телефон.</dd></div></dl>
+      
+      <a class="go" href="https://www.empik.com/xiaomi-redmi-15-5g-4-128gb-nfc-dualsim-titanium-inny-producent,p1658696155,elektronika-p" rel="noopener">Відкрити в магазині ↗</a>
+    </div>
+  </article>
+<article class="card" id="g17">
+    <div class="gallery" data-gal><div class="track" tabindex="0" aria-label="Фото, гортай"><figure class="slide"><img src="img/g17-1.jpg" alt="Motorola moto g17 (4G) 8/128 ГБ, фото 1" loading="lazy"></figure><figure class="slide"><img src="img/g17-2.jpg" alt="Motorola moto g17 (4G) 8/128 ГБ, фото 2" loading="lazy"></figure><figure class="slide"><img src="img/g17-3.jpg" alt="Motorola moto g17 (4G) 8/128 ГБ, фото 3" loading="lazy"></figure></div><button type="button" class="gbtn prev" data-prev aria-label="Попереднє фото">‹</button><button type="button" class="gbtn next" data-next aria-label="Наступне фото">›</button><span class="gcount">1 / 3</span></div>
+    <div class="body">
+      <div class="top"><span class="rank">3</span><h2>Motorola moto g17 (4G) 8/128 ГБ</h2><a class="ext" href="https://mediamarkt.pl/pl/product/_smartfon-motorola-moto-g17-4g-lte-8-gb-128-gb-niebieski-1503932.html" rel="noopener" aria-label="Відкрити в магазині" title="Відкрити в магазині"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      <div class="row"><span class="price">799,00 zł</span><span class="site">MediaMarkt</span></div>
+      <div class="row"><span class="rate"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:86%">★★★★★</span></span><b>4,3/5</b> · 9 оцінок (MediaMarkt, частина — за конкурс відгуків)</span></div>
+      <div class="chipsrow"><span class="spec">FHD+ IPS 60 Гц</span><span class="spec">Helio G81</span><span class="spec">8/128 ГБ</span><span class="spec">5200 мАг · 18 Вт</span><span class="spec">50 Мп Sony + 5</span><span class="spec">NFC</span></div>
+      <div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>8 ГБ RAM — удвічі більше за A14 4/64</li><li>Камера Sony LYTIA 600, фронт 32 Мп</li><li>Купуєш у самому MediaMarkt</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Екран лише 60 Гц</li><li>Чип приблизно на рівні A14</li></ul></div></div>
+      <div class="hl good">Бери, якщо найбільше дратує нестача пам’яті.</div>
+      <p class="note1"><b>Слабке місце:</b> 60 Гц і Helio G81: плавність не «нова», а просто не гірша.</p>
+    </div>
+    <button type="button" class="toggle" aria-expanded="false" aria-controls="g17-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+    <div class="more" id="g17-more" hidden>
+      <h3 class="sub">Порівняно з Galaxy A14 (▲ краще · ＝ приблизно так само · ▼ гірше)</h3>
+      <table class="cmp"><thead><tr><th></th><th>Ця модель</th><th>Galaxy A14</th></tr></thead><tbody><tr><td>Екран</td><td><span class="same">＝</span> 6,72″ IPS, 2400×1080, 60 Гц</td><td>6,6″ FHD+ PLS LCD, 60 Гц (5G-версія: 90 Гц)</td></tr><tr><td>Процесор</td><td><span class="same">＝</span> Helio G81 Extreme (трохи вище G80)</td><td>Helio G80 / Exynos 850</td></tr><tr><td>Пам’ять</td><td><span class="up">▲</span> 8 / 128 ГБ</td><td>4–6 ГБ / 64–128 ГБ</td></tr><tr><td>Батарея</td><td><span class="up">▲</span> 5200 мАг, до 18 Вт (без зарядки)</td><td>5000 мАг, 15 Вт</td></tr><tr><td>Камера</td><td><span class="up">▲</span> 50 Мп + 5 Мп ширококутний; фронт 32 Мп</td><td>50 + 5 + 2 Мп; фронт 13 Мп</td></tr><tr><td>Android</td><td><span class="same">＝</span> Android 15; строк оновлень не вказаний</td><td>Android 13 → 15; обіцяли 2 оновлення ОС і 4 роки патчів</td></tr><tr><td>NFC / 5G</td><td><span class="same">＝</span> NFC є; 5G немає</td><td>NFC є; 4G (є окрема 5G-версія)</td></tr></tbody></table>
+      
+      <h3 class="sub">Відгуки покупців (коротко)</h3>
+      <dl class="rev"><div><dt>Середні ≈3★</dt><dd>Один відгук 3★: проблема із заряджанням, доводилось перезапускати телефон.</dd></div><div><dt>Погані 1–2★</dt><dd>Один відгук 2★ (версія 4 ГБ): повільно відкриває застосунки, гірше за moto g15. Оцінок 1★ немає.</dd></div></dl>
+      <h3 class="sub">Інші ціни</h3><ul class="kv"><li><a href="https://www.empik.com/smartfon-motorola-moto-g17-4-128gb-6-72-pantone-alaskan-blue-5200-mah-ip64-motorola,p1753701529,elektronika-p" rel="noopener">Empik, версія 4/128 (менше RAM)</a> — 645 zł</li></ul>
+      <a class="go" href="https://mediamarkt.pl/pl/product/_smartfon-motorola-moto-g17-4g-lte-8-gb-128-gb-niebieski-1503932.html" rel="noopener">Відкрити в магазині ↗</a>
+    </div>
+  </article>
+<article class="card" id="g67">
+    <div class="gallery" data-gal><div class="track" tabindex="0" aria-label="Фото, гортай"><figure class="slide"><img src="img/g67-1.jpg" alt="Motorola moto g67 5G 4/128 ГБ, фото 1" loading="lazy"></figure><figure class="slide"><img src="img/g67-2.jpg" alt="Motorola moto g67 5G 4/128 ГБ, фото 2" loading="lazy"></figure><figure class="slide"><img src="img/g67-3.jpg" alt="Motorola moto g67 5G 4/128 ГБ, фото 3" loading="lazy"></figure></div><button type="button" class="gbtn prev" data-prev aria-label="Попереднє фото">‹</button><button type="button" class="gbtn next" data-next aria-label="Наступне фото">›</button><span class="gcount">1 / 3</span></div>
+    <div class="body">
+      <div class="top"><span class="rank">4</span><h2>Motorola moto g67 5G 4/128 ГБ</h2><a class="ext" href="https://mediamarkt.pl/pl/product/_smartfon-motorola-moto-g67-5g-5g-4-gb-128-gb-zielony-191365103.html" rel="noopener" aria-label="Відкрити в магазині" title="Відкрити в магазині"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      <div class="row"><span class="price">775,00 zł</span><span class="site">MediaMarkt (продавець Action S.A.)</span></div>
+      <div class="row"><span class="rate"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:96%">★★★★★</span></span><b>4,8/5</b> · 9 оцінок (MediaMarkt, версія 8/128)</span></div>
+      <div class="chipsrow"><span class="spec">AMOLED 120 Гц</span><span class="spec">Dimensity 6300</span><span class="spec">4/128 ГБ</span><span class="spec">5200 мАг</span><span class="spec">50 + 8 Мп, фронт 32</span><span class="spec">NFC · 5G</span></div>
+      <div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>AMOLED і 5G разом</li><li>Android 16</li><li>Фронтальна камера 32 Мп</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>4 ГБ RAM</li><li>Нав’язані застосунки</li></ul></div></div>
+      <div class="hl good">Найсвіжіший AMOLED-телефон із 5G у бюджеті.</div>
+      <p class="note1"><b>Слабке місце:</b> 4 ГБ RAM і мало відгуків.</p>
+    </div>
+    <button type="button" class="toggle" aria-expanded="false" aria-controls="g67-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+    <div class="more" id="g67-more" hidden>
+      <h3 class="sub">Порівняно з Galaxy A14 (▲ краще · ＝ приблизно так само · ▼ гірше)</h3>
+      <table class="cmp"><thead><tr><th></th><th>Ця модель</th><th>Galaxy A14</th></tr></thead><tbody><tr><td>Екран</td><td><span class="up">▲</span> 6,78″ AMOLED, 120 Гц (роздільність на сторінці магазину не вказана)</td><td>6,6″ FHD+ PLS LCD, 60 Гц (5G-версія: 90 Гц)</td></tr><tr><td>Процесор</td><td><span class="up">▲</span> Dimensity 6300</td><td>Helio G80 / Exynos 850</td></tr><tr><td>Пам’ять</td><td><span class="same">＝</span> 4 / 128 ГБ</td><td>4–6 ГБ / 64–128 ГБ</td></tr><tr><td>Батарея</td><td><span class="up">▲</span> 5200 мАг</td><td>5000 мАг, 15 Вт</td></tr><tr><td>Камера</td><td><span class="up">▲</span> 50 + 8 Мп; фронт 32 Мп</td><td>50 + 5 + 2 Мп; фронт 13 Мп</td></tr><tr><td>Android</td><td><span class="up">▲</span> Android 16</td><td>Android 13 → 15; обіцяли 2 оновлення ОС і 4 роки патчів</td></tr><tr><td>NFC / 5G</td><td><span class="up">▲</span> NFC і 5G</td><td>NFC є; 4G (є окрема 5G-версія)</td></tr></tbody></table>
+      <p class="note1">У пропозиції Morele код моделі з суфіксом SE: перед оплатою там перевір, що це офіційна дистрибуція.</p>
+      <h3 class="sub">Відгуки покупців (коротко)</h3>
+      <dl class="rev"><div><dt>Середні ≈3★</dt><dd>Один відгук 3★: при першому запуску сам ставиться непотрібний софт, реклама навіть у галереї (можна вимкнути). Відгук написаний у межах промоакції.</dd></div><div><dt>Погані 1–2★</dt><dd>Оцінок 1–2★ не знайдено.</dd></div></dl>
+      <h3 class="sub">Інші ціни</h3><ul class="kv"><li><a href="https://www.morele.net/smartfon-motorola-moto-g67-5g-4-128gb-zielony-pbau0003se-15825656/" rel="noopener">Morele (зелений)</a> — 799 zł</li></ul>
+      <a class="go" href="https://mediamarkt.pl/pl/product/_smartfon-motorola-moto-g67-5g-5g-4-gb-128-gb-zielony-191365103.html" rel="noopener">Відкрити в магазині ↗</a>
+    </div>
+  </article>
+<article class="card" id="g15">
+    <div class="gallery" data-gal><div class="track" tabindex="0" aria-label="Фото, гортай"><figure class="slide"><img src="img/g15-1.jpg" alt="Motorola moto g15 power 8/256 ГБ, фото 1" loading="lazy"></figure><figure class="slide"><img src="img/g15-2.jpg" alt="Motorola moto g15 power 8/256 ГБ, фото 2" loading="lazy"></figure><figure class="slide"><img src="img/g15-3.jpg" alt="Motorola moto g15 power 8/256 ГБ, фото 3" loading="lazy"></figure></div><button type="button" class="gbtn prev" data-prev aria-label="Попереднє фото">‹</button><button type="button" class="gbtn next" data-next aria-label="Наступне фото">›</button><span class="gcount">1 / 3</span></div>
+    <div class="body">
+      <div class="top"><span class="rank">5</span><h2>Motorola moto g15 power 8/256 ГБ</h2><a class="ext" href="https://mediamarkt.pl/pl/product/_smartfon-motorola-moto-g15-power-4g-lte-8-gb-256-gb-zielony-167356358.html" rel="noopener" aria-label="Відкрити в магазині" title="Відкрити в магазині"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      <div class="row"><span class="price">649,00 zł</span><span class="site">MediaMarkt (Kraków Bronowice)</span></div>
+      <div class="row"><span class="rate"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:87%">★★★★★</span></span><b>4,3/5</b> · 3 оцінки (Morele)</span></div>
+      <div class="chipsrow"><span class="spec">FHD+ IPS 60 Гц</span><span class="spec">Helio G81</span><span class="spec">8/256 ГБ</span><span class="spec">6000 мАг · 30 Вт</span><span class="spec">50 + 5 Мп</span><span class="spec">NFC</span></div>
+      <div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>8/256 ГБ за 649 zł</li><li>6000 мАг і 30 Вт</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>60 Гц, чип на рівні A14</li><li>Схоже на залишки одного салону</li></ul></div></div>
+      <div class="hl good">Найбільше пам’яті за найменші гроші.</div>
+      <p class="note1"><b>Слабке місце:</b> Продає конкретний салон у Кракові: перед купівлею спитай, чи телефон новий, не з вітрини.</p>
+    </div>
+    <button type="button" class="toggle" aria-expanded="false" aria-controls="g15-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+    <div class="more" id="g15-more" hidden>
+      <h3 class="sub">Порівняно з Galaxy A14 (▲ краще · ＝ приблизно так само · ▼ гірше)</h3>
+      <table class="cmp"><thead><tr><th></th><th>Ця модель</th><th>Galaxy A14</th></tr></thead><tbody><tr><td>Екран</td><td><span class="same">＝</span> 6,72″ IPS, 2400×1080, 60 Гц</td><td>6,6″ FHD+ PLS LCD, 60 Гц (5G-версія: 90 Гц)</td></tr><tr><td>Процесор</td><td><span class="same">＝</span> Helio G81 Extreme</td><td>Helio G80 / Exynos 850</td></tr><tr><td>Пам’ять</td><td><span class="up">▲</span> 8 / 256 ГБ</td><td>4–6 ГБ / 64–128 ГБ</td></tr><tr><td>Батарея</td><td><span class="up">▲</span> 6000 мАг, 30 Вт (без зарядки)</td><td>5000 мАг, 15 Вт</td></tr><tr><td>Камера</td><td><span class="same">＝</span> 50 + 5 Мп; фронт 8 Мп (слабший за A14)</td><td>50 + 5 + 2 Мп; фронт 13 Мп</td></tr><tr><td>Android</td><td><span class="same">＝</span> Android 15</td><td>Android 13 → 15; обіцяли 2 оновлення ОС і 4 роки патчів</td></tr><tr><td>NFC / 5G</td><td><span class="same">＝</span> NFC є; 5G немає</td><td>NFC є; 4G (є окрема 5G-версія)</td></tr></tbody></table>
+      
+      <h3 class="sub">Відгуки покупців (коротко)</h3>
+      <dl class="rev"><div><dt>Середні ≈3★</dt><dd>Середніх відгуків не знайдено.</dd></div><div><dt>Погані 1–2★</dt><dd>Оцінок 1–2★ не знайдено. В одному відгуку 4★: сильно гріється.</dd></div></dl>
+      <h3 class="sub">Інші ціни</h3><ul class="kv"><li><a href="https://www.morele.net/smartfon-motorola-moto-g15-power-8-256gb-grafitowy-pb6g0001pl-14470660/" rel="noopener">Morele, сірий — немає в наявності</a> — 737,75 zł</li></ul>
+      <a class="go" href="https://mediamarkt.pl/pl/product/_smartfon-motorola-moto-g15-power-4g-lte-8-gb-256-gb-zielony-167356358.html" rel="noopener">Відкрити в магазині ↗</a>
+    </div>
+  </article>
+<article class="card" id="a16">
+    <div class="gallery"><div class="track" tabindex="0" aria-label="Фото, гортай"><figure class="slide"><img src="img/a16-1.jpg" alt="Samsung Galaxy A16 (4G) 4/128 ГБ, фото 1" loading="lazy"></figure></div></div>
+    <div class="body">
+      <div class="top"><span class="rank">6</span><h2>Samsung Galaxy A16 (4G) 4/128 ГБ</h2><a class="ext" href="https://www.empik.com/smartfon-samsung-galaxy-a16-a165-4g-4-128gb-samsung,p1566865920,elektronika-p" rel="noopener" aria-label="Відкрити в магазині" title="Відкрити в магазині"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      <div class="row"><span class="price">789,00 zł</span><span class="site">Empik (продавець simloczek)</span></div>
+      <div class="row"><span class="rate"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:88%">★★★★★</span></span><b>4,4/5</b> · 2180 оцінок (MediaMarkt) · 4,8/5 · 33 (Empik)</span></div>
+      <div class="chipsrow"><span class="spec">AMOLED FHD+ 90 Гц</span><span class="spec">Helio G99</span><span class="spec">4/128 ГБ</span><span class="spec">5000 мАг · 25 Вт</span><span class="spec">50 Мп</span><span class="spec">NFC</span></div>
+      <div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>AMOLED і G99</li><li>6 років оновлень, найбільше відгуків</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Торішня модель, а дорожча за A17</li><li>4 ГБ RAM, скарги на лаги</li></ul></div></div>
+      <div class="hl good">Має сенс, лише якщо A17 подорожчає або зникне.</div>
+      <p class="note1"><b>Слабке місце:</b> Майже те саме, що №1, але старіше, без OIS і на 10 zł дорожче.</p>
+    </div>
+    <button type="button" class="toggle" aria-expanded="false" aria-controls="a16-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+    <div class="more" id="a16-more" hidden>
+      <h3 class="sub">Порівняно з Galaxy A14 (▲ краще · ＝ приблизно так само · ▼ гірше)</h3>
+      <table class="cmp"><thead><tr><th></th><th>Ця модель</th><th>Galaxy A14</th></tr></thead><tbody><tr><td>Екран</td><td><span class="up">▲</span> 6,7″ Super AMOLED, 2340×1080, 90 Гц</td><td>6,6″ FHD+ PLS LCD, 60 Гц (5G-версія: 90 Гц)</td></tr><tr><td>Процесор</td><td><span class="up">▲</span> Helio G99</td><td>Helio G80 / Exynos 850</td></tr><tr><td>Пам’ять</td><td><span class="same">＝</span> 4 / 128 ГБ</td><td>4–6 ГБ / 64–128 ГБ</td></tr><tr><td>Батарея</td><td><span class="up">▲</span> 5000 мАг, 25 Вт</td><td>5000 мАг, 15 Вт</td></tr><tr><td>Камера</td><td><span class="same">＝</span> 50 + 5 + 2 Мп; фронт 13 Мп</td><td>50 + 5 + 2 Мп; фронт 13 Мп</td></tr><tr><td>Android</td><td><span class="up">▲</span> Android 14 з оновленнями; декларовано 6 років</td><td>Android 13 → 15; обіцяли 2 оновлення ОС і 4 роки патчів</td></tr><tr><td>NFC / 5G</td><td><span class="same">＝</span> NFC є; 5G немає</td><td>NFC є; 4G (є окрема 5G-версія)</td></tr></tbody></table>
+      
+      <h3 class="sub">Відгуки покупців (коротко)</h3>
+      <dl class="rev"><div><dt>Середні ≈3★</dt><dd>Повільний під навантаженням і з часом лагає; камера слабка вночі, екран тьмяний на яскравому сонці; завеликий.</dd></div><div><dt>Погані 1–2★</dt><dd>Дуже повільний, закриває застосунки, гріється; дратують нав’язані функції; в одного розбився екран від першого падіння.</dd></div></dl>
+      
+      <a class="go" href="https://www.empik.com/smartfon-samsung-galaxy-a16-a165-4g-4-128gb-samsung,p1566865920,elektronika-p" rel="noopener">Відкрити в магазині ↗</a>
+    </div>
+  </article>
+<article class="card" id="c95">
+    <div class="gallery" data-gal><div class="track" tabindex="0" aria-label="Фото, гортай"><figure class="slide"><img src="img/c95-1.jpg" alt="POCO C95 Pro 6/128 ГБ, фото 1" loading="lazy"></figure><figure class="slide"><img src="img/c95-2.jpg" alt="POCO C95 Pro 6/128 ГБ, фото 2" loading="lazy"></figure><figure class="slide"><img src="img/c95-3.jpg" alt="POCO C95 Pro 6/128 ГБ, фото 3" loading="lazy"></figure></div><button type="button" class="gbtn prev" data-prev aria-label="Попереднє фото">‹</button><button type="button" class="gbtn next" data-next aria-label="Наступне фото">›</button><span class="gcount">1 / 3</span></div>
+    <div class="body">
+      <div class="top"><span class="rank">7</span><h2>POCO C95 Pro 6/128 ГБ</h2><a class="ext" href="https://www.morele.net/smartfon-poco-c95-pro-6-128gb-czarny-mzb0q8reu-600570503/" rel="noopener" aria-label="Відкрити в магазині" title="Відкрити в магазині"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      <div class="row"><span class="price">799,00 zł</span><span class="site">Morele (продавець GeekStore)</span></div>
+      <div class="row"><span class="rate">Відгуків покупців немає</span></div>
+      <div class="chipsrow"><span class="spec">⚠ HD+ 720p</span><span class="spec">Helio G91 Ultra</span><span class="spec">6/128 ГБ</span><span class="spec">7500 мАг</span><span class="spec">50 Мп</span><span class="spec">NFC</span></div>
+      <div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>6 ГБ RAM</li><li>7500 мАг, Android 16</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Екран HD+ — гірший за A14</li><li>Жодного відгуку</li></ul></div></div>
+      <div class="hl good">Лише якщо батарея важливіша за чіткість екрана.</div>
+      <p class="note1"><b>Слабке місце:</b> 720p на 6,9″ — картинка помітно менш чітка, ніж на A14.</p>
+    </div>
+    <button type="button" class="toggle" aria-expanded="false" aria-controls="c95-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+    <div class="more" id="c95-more" hidden>
+      <h3 class="sub">Порівняно з Galaxy A14 (▲ краще · ＝ приблизно так само · ▼ гірше)</h3>
+      <table class="cmp"><thead><tr><th></th><th>Ця модель</th><th>Galaxy A14</th></tr></thead><tbody><tr><td>Екран</td><td><span class="down">▼</span> 6,9″ LCD, 1600×720 (HD+)</td><td>6,6″ FHD+ PLS LCD, 60 Гц (5G-версія: 90 Гц)</td></tr><tr><td>Процесор</td><td><span class="up">▲</span> Helio G91 Ultra</td><td>Helio G80 / Exynos 850</td></tr><tr><td>Пам’ять</td><td><span class="up">▲</span> 6 / 128 ГБ</td><td>4–6 ГБ / 64–128 ГБ</td></tr><tr><td>Батарея</td><td><span class="up">▲</span> 7500 мАг</td><td>5000 мАг, 15 Вт</td></tr><tr><td>Камера</td><td><span class="same">＝</span> 50 Мп; фронт 8 Мп</td><td>50 + 5 + 2 Мп; фронт 13 Мп</td></tr><tr><td>Android</td><td><span class="up">▲</span> Android 16</td><td>Android 13 → 15; обіцяли 2 оновлення ОС і 4 роки патчів</td></tr><tr><td>NFC / 5G</td><td><span class="same">＝</span> NFC є; 5G немає</td><td>NFC є; 4G (є окрема 5G-версія)</td></tr></tbody></table>
+      
+      <h3 class="sub">Відгуки покупців (коротко)</h3>
+      <dl class="rev"><div><dt>Середні ≈3★</dt><dd>Відгуків не знайдено.</dd></div><div><dt>Погані 1–2★</dt><dd>Відгуків не знайдено.</dd></div></dl>
+      <h3 class="sub">Інші ціни</h3><ul class="kv"><li><a href="https://mediamarkt.pl/pl/product/_smartfon-poco-c95-pro-4g-lte-6-gb-128-gb-czarny-1508230.html" rel="noopener">MediaMarkt (чорний)</a> — 999 zł</li></ul>
+      <a class="go" href="https://www.morele.net/smartfon-poco-c95-pro-6-128gb-czarny-mzb0q8reu-600570503/" rel="noopener">Відкрити в магазині ↗</a>
+    </div>
+  </article>
+<article class="card" id="r17">
+    <div class="gallery" data-gal><div class="track" tabindex="0" aria-label="Фото, гортай"><figure class="slide"><img src="img/r17-1.jpg" alt="Xiaomi Redmi 17 4/128 ГБ, фото 1" loading="lazy"></figure><figure class="slide"><img src="img/r17-2.jpg" alt="Xiaomi Redmi 17 4/128 ГБ, фото 2" loading="lazy"></figure><figure class="slide"><img src="img/r17-3.jpg" alt="Xiaomi Redmi 17 4/128 ГБ, фото 3" loading="lazy"></figure></div><button type="button" class="gbtn prev" data-prev aria-label="Попереднє фото">‹</button><button type="button" class="gbtn next" data-next aria-label="Наступне фото">›</button><span class="gcount">1 / 3</span></div>
+    <div class="body">
+      <div class="top"><span class="rank">8</span><h2>Xiaomi Redmi 17 4/128 ГБ</h2><a class="ext" href="https://www.empik.com/smartfon-xiaomi-redmi-17-4gb-128gb-zielony-6-9-7500mah-nfc-xiaomi,p1773336387,elektronika-p" rel="noopener" aria-label="Відкрити в магазині" title="Відкрити в магазині"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      <div class="row"><span class="price">699,00 zł</span><span class="site">Empik (продавець Mi-Store)</span></div>
+      <div class="row"><span class="rate">Відгуків покупців немає (0 на Empik)</span></div>
+      <div class="chipsrow"><span class="spec">⚠ HD+ 720p</span><span class="spec">Helio G91 Ultra</span><span class="spec">4/128 ГБ</span><span class="spec">7500 мАг · 45 Вт</span><span class="spec">50 Мп</span><span class="spec">NFC</span></div>
+      <div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>7500 мАг і 45 Вт</li><li>Android 16, нова модель</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Екран HD+</li><li>4 ГБ RAM</li></ul></div></div>
+      <div class="hl good">Варіант «тримає довго й коштує 699».</div>
+      <p class="note1"><b>Слабке місце:</b> 720p: крок назад порівняно з екраном A14.</p>
+    </div>
+    <button type="button" class="toggle" aria-expanded="false" aria-controls="r17-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+    <div class="more" id="r17-more" hidden>
+      <h3 class="sub">Порівняно з Galaxy A14 (▲ краще · ＝ приблизно так само · ▼ гірше)</h3>
+      <table class="cmp"><thead><tr><th></th><th>Ця модель</th><th>Galaxy A14</th></tr></thead><tbody><tr><td>Екран</td><td><span class="down">▼</span> 6,9″ IPS, 1600×720 (HD+), до 120 Гц</td><td>6,6″ FHD+ PLS LCD, 60 Гц (5G-версія: 90 Гц)</td></tr><tr><td>Процесор</td><td><span class="up">▲</span> Helio G91 Ultra</td><td>Helio G80 / Exynos 850</td></tr><tr><td>Пам’ять</td><td><span class="same">＝</span> 4 / 128 ГБ</td><td>4–6 ГБ / 64–128 ГБ</td></tr><tr><td>Батарея</td><td><span class="up">▲</span> 7500 мАг, 45 Вт</td><td>5000 мАг, 15 Вт</td></tr><tr><td>Камера</td><td><span class="same">＝</span> 50 Мп; фронт 8 Мп</td><td>50 + 5 + 2 Мп; фронт 13 Мп</td></tr><tr><td>Android</td><td><span class="up">▲</span> Android 16 (HyperOS 3)</td><td>Android 13 → 15; обіцяли 2 оновлення ОС і 4 роки патчів</td></tr><tr><td>NFC / 5G</td><td><span class="same">＝</span> NFC є; 5G немає</td><td>NFC є; 4G (є окрема 5G-версія)</td></tr></tbody></table>
+      
+      <h3 class="sub">Відгуки покупців (коротко)</h3>
+      <dl class="rev"><div><dt>Середні ≈3★</dt><dd>Відгуків не знайдено.</dd></div><div><dt>Погані 1–2★</dt><dd>Відгуків не знайдено.</dd></div></dl>
+      <h3 class="sub">Інші ціни</h3><ul class="kv"><li><a href="https://www.morele.net/smartfon-xiaomi-redmi-17-4-128gb-czarny-600321835/" rel="noopener">Morele (чорний, продавець GeekStore)</a> — 699 zł</li></ul>
+      <a class="go" href="https://www.empik.com/smartfon-xiaomi-redmi-17-4gb-128gb-zielony-6-9-7500mah-nfc-xiaomi,p1773336387,elektronika-p" rel="noopener">Відкрити в магазині ↗</a>
+    </div>
+  </article>
+<article class="card" id="a6k">
+    <div class="gallery" data-gal><div class="track" tabindex="0" aria-label="Фото, гортай"><figure class="slide"><img src="img/a6k-1.jpg" alt="OPPO A6k 4/256 ГБ, фото 1" loading="lazy"></figure><figure class="slide"><img src="img/a6k-2.jpg" alt="OPPO A6k 4/256 ГБ, фото 2" loading="lazy"></figure><figure class="slide"><img src="img/a6k-3.jpg" alt="OPPO A6k 4/256 ГБ, фото 3" loading="lazy"></figure></div><button type="button" class="gbtn prev" data-prev aria-label="Попереднє фото">‹</button><button type="button" class="gbtn next" data-next aria-label="Наступне фото">›</button><span class="gcount">1 / 3</span></div>
+    <div class="body">
+      <div class="top"><span class="rank">9</span><h2>OPPO A6k 4/256 ГБ</h2><a class="ext" href="https://mediamarkt.pl/pl/product/_smartfon-oppo-a6k-4g-lte-4-gb-256-gb-jasny-fiolet-1509295.html" rel="noopener" aria-label="Відкрити в магазині" title="Відкрити в магазині"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      <div class="row"><span class="price">799,00 zł</span><span class="site">MediaMarkt</span></div>
+      <div class="row"><span class="rate"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:80%">★★★★★</span></span><b>4,0/5</b> · 2 оцінки (MediaMarkt Іспанія)</span></div>
+      <div class="chipsrow"><span class="spec">⚠ HD+ 720p</span><span class="spec">Snapdragon 685</span><span class="spec">4/256 ГБ</span><span class="spec">6100 мАг</span><span class="spec">50 Мп</span><span class="spec">NFC</span></div>
+      <div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>256 ГБ пам’яті</li><li>6100 мАг, захист IP64</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Екран HD+</li><li>4 ГБ RAM, зарядка лише 15 Вт</li></ul></div></div>
+      <div class="hl good">Для тих, кому потрібно багато місця під фото.</div>
+      <p class="note1"><b>Слабке місце:</b> За 799 zł екран 720p — слабкий обмін.</p>
+    </div>
+    <button type="button" class="toggle" aria-expanded="false" aria-controls="a6k-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+    <div class="more" id="a6k-more" hidden>
+      <h3 class="sub">Порівняно з Galaxy A14 (▲ краще · ＝ приблизно так само · ▼ гірше)</h3>
+      <table class="cmp"><thead><tr><th></th><th>Ця модель</th><th>Galaxy A14</th></tr></thead><tbody><tr><td>Екран</td><td><span class="down">▼</span> 6,75″ LCD, 1570×720 (HD+), до 120 Гц</td><td>6,6″ FHD+ PLS LCD, 60 Гц (5G-версія: 90 Гц)</td></tr><tr><td>Процесор</td><td><span class="up">▲</span> Snapdragon 685</td><td>Helio G80 / Exynos 850</td></tr><tr><td>Пам’ять</td><td><span class="same">＝</span> 4 / 256 ГБ</td><td>4–6 ГБ / 64–128 ГБ</td></tr><tr><td>Батарея</td><td><span class="up">▲</span> 6100 мАг, 15 Вт</td><td>5000 мАг, 15 Вт</td></tr><tr><td>Камера</td><td><span class="same">＝</span> 50 Мп</td><td>50 + 5 + 2 Мп; фронт 13 Мп</td></tr><tr><td>Android</td><td><span class="same">＝</span> Android (ColorOS); версію магазин не вказує</td><td>Android 13 → 15; обіцяли 2 оновлення ОС і 4 роки патчів</td></tr><tr><td>NFC / 5G</td><td><span class="same">＝</span> NFC є; 5G немає</td><td>NFC є; 4G (є окрема 5G-версія)</td></tr></tbody></table>
+      
+      <h3 class="sub">Відгуки покупців (коротко)</h3>
+      <dl class="rev"><div><dt>Середні ≈3★</dt><dd>Середніх відгуків немає: лише дві оцінки 4★.</dd></div><div><dt>Погані 1–2★</dt><dd>Оцінок 1–2★ немає.</dd></div></dl>
+      
+      <a class="go" href="https://mediamarkt.pl/pl/product/_smartfon-oppo-a6k-4g-lte-4-gb-256-gb-jasny-fiolet-1509295.html" rel="noopener">Відкрити в магазині ↗</a>
+    </div>
+  </article>
+<article class="card" id="c71">
+    <div class="gallery" data-gal><div class="track" tabindex="0" aria-label="Фото, гортай"><figure class="slide"><img src="img/c71-1.jpg" alt="realme C71 4/256 ГБ, фото 1" loading="lazy"></figure><figure class="slide"><img src="img/c71-2.jpg" alt="realme C71 4/256 ГБ, фото 2" loading="lazy"></figure><figure class="slide"><img src="img/c71-3.jpg" alt="realme C71 4/256 ГБ, фото 3" loading="lazy"></figure></div><button type="button" class="gbtn prev" data-prev aria-label="Попереднє фото">‹</button><button type="button" class="gbtn next" data-next aria-label="Наступне фото">›</button><span class="gcount">1 / 3</span></div>
+    <div class="body">
+      <div class="top"><span class="rank">10</span><h2>realme C71 4/256 ГБ</h2><a class="ext" href="https://mediamarkt.pl/pl/product/_smartfon-realme-c71-4256gb-zielony-1505737.html" rel="noopener" aria-label="Відкрити в магазині" title="Відкрити в магазині"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      <div class="row"><span class="price">629,00 zł</span><span class="site">MediaMarkt</span></div>
+      <div class="row"><span class="rate"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:74%">★★★★★</span></span><b>3,7/5</b> · 7 оцінок (MediaMarkt)</span></div>
+      <div class="chipsrow"><span class="spec">⚠ HD+ 720p</span><span class="spec">Unisoc T7250</span><span class="spec">4/256 ГБ</span><span class="spec">6000 мАг · 45 Вт</span><span class="spec">50 Мп</span><span class="spec">NFC</span></div>
+      <div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Найдешевший: 629 zł за 256 ГБ</li><li>6000 мАг, 45 Вт</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Екран HD+, найслабший чип</li><li>Фронтальна камера 5 Мп</li></ul></div></div>
+      <div class="hl good">Лише якщо бюджет треба стиснути максимально.</div>
+      <p class="note1"><b>Слабке місце:</b> Плавність і селфі можуть бути гіршими, ніж у твого A14.</p>
+    </div>
+    <button type="button" class="toggle" aria-expanded="false" aria-controls="c71-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+    <div class="more" id="c71-more" hidden>
+      <h3 class="sub">Порівняно з Galaxy A14 (▲ краще · ＝ приблизно так само · ▼ гірше)</h3>
+      <table class="cmp"><thead><tr><th></th><th>Ця модель</th><th>Galaxy A14</th></tr></thead><tbody><tr><td>Екран</td><td><span class="down">▼</span> 6,67″ IPS, 1604×720 (HD+), 120 Гц</td><td>6,6″ FHD+ PLS LCD, 60 Гц (5G-версія: 90 Гц)</td></tr><tr><td>Процесор</td><td><span class="same">＝</span> Unisoc T7250 (приблизно рівень G80, не вище)</td><td>Helio G80 / Exynos 850</td></tr><tr><td>Пам’ять</td><td><span class="same">＝</span> 4 / 256 ГБ</td><td>4–6 ГБ / 64–128 ГБ</td></tr><tr><td>Батарея</td><td><span class="up">▲</span> 6000 мАг, 45 Вт</td><td>5000 мАг, 15 Вт</td></tr><tr><td>Камера</td><td><span class="down">▼</span> 50 Мп; фронт 5 Мп</td><td>50 + 5 + 2 Мп; фронт 13 Мп</td></tr><tr><td>Android</td><td><span class="same">＝</span> Android 15</td><td>Android 13 → 15; обіцяли 2 оновлення ОС і 4 роки патчів</td></tr><tr><td>NFC / 5G</td><td><span class="same">＝</span> NFC є; 5G немає</td><td>NFC є; 4G (є окрема 5G-версія)</td></tr></tbody></table>
+      
+      <h3 class="sub">Відгуки покупців (коротко)</h3>
+      <dl class="rev"><div><dt>Середні ≈3★</dt><dd>Оцінок 2–3★ немає.</dd></div><div><dt>Погані 1–2★</dt><dd>Дві оцінки 1★; один текст: зависає, слабкі батарея й камера.</dd></div></dl>
+      <h3 class="sub">Інші ціни</h3><ul class="kv"><li><a href="https://www.empik.com/smartfon-realme-c71-4-256gb-6-67-120hz-zielony-realme,p1764777458,elektronika-p" rel="noopener">Empik (зелений, продавець Max Elektro)</a> — 799 zł</li></ul>
+      <a class="go" href="https://mediamarkt.pl/pl/product/_smartfon-realme-c71-4256gb-zielony-1505737.html" rel="noopener">Відкрити в магазині ↗</a>
+    </div>
+  </article>
+<footer>
+    <p>Пошук 24.12.2026. Ціни й наявність швидко змінюються, перед оплатою перевір ціну, продавця і що товар новий. Ціни без доставки. Нічого не додавав у кошик і не купував.</p>
+    <p><b>Охоплення:</b> перевірено сторінки MediaMarkt, Empik і Morele. x-kom, Media Expert, RTV Euro AGD, Allegro, Komputronik та Neonet не пустили автоматичний перегляд; Ceneo, Amazon.pl і Morele почали блокувати під час пошуку. Блокування я не обходив, тому там можуть бути дешевші пропозиції. Відгуків часто мало: там, де їх немає, так і написано.</p>
+    <p><b>Відсіяно:</b> вживані — Redmi 13 8/256 (749 zł) і moto g35 8/128 (799 zł) на Empik; понад 800 zł — moto g17 power 8/256 (839 zł), POCO M8 (≈949 zł), Redmi Note 15 5G (від ≈1119 zł); немає в наявності — Redmi Note 14 8/256 (794 zł, Morele), nubia Neo 3 5G; «moto g17 5G» на Morele — схоже, той самий g17 4G з помилкою в назві; екран 720p і слабші за вибрані — moto g06 / g06 Power, Redmi 15C, Redmi A7 Pro; захищені телефони маловідомих брендів (Ulefone, Oukitel, Blackview тощо) — через камеру й оновлення.</p>
+    <p>Дані A14: GSMArena та Notebookcheck.</p>
+  </footer>
+</div>
+<script>(function () {
+  function setOpen(btn, open) {
+    var more = document.getElementById(btn.getAttribute('aria-controls'));
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    more.hidden = !open;
+  }
+  document.querySelectorAll('.toggle').forEach(function (btn) {
+    btn.addEventListener('click', function () { setOpen(btn, btn.getAttribute('aria-expanded') !== 'true'); });
+  });
+  var all = document.querySelector('[data-all]');
+  if (all) all.addEventListener('click', function () {
+    var btns = document.querySelectorAll('.toggle');
+    var open = [].some.call(btns, function (b) { return b.getAttribute('aria-expanded') !== 'true'; });
+    btns.forEach(function (b) { setOpen(b, open); });
+    all.setAttribute('aria-pressed', open ? 'true' : 'false'); all.setAttribute('aria-label', open ? 'Згорнути всі картки' : 'Розгорнути всі картки'); all.title = open ? 'Згорнути всі' : 'Розгорнути всі';
+  });
+  document.querySelectorAll('[data-gal]').forEach(function (g) {
+    var track = g.querySelector('.track'), slides = track.children, prev = g.querySelector('[data-prev]'), next = g.querySelector('[data-next]'), count = g.querySelector('.gcount'), cur = 0;
+    function show(i) { cur = i; count.textContent = (i + 1) + ' / ' + slides.length; prev.disabled = i === 0; next.disabled = i === slides.length - 1; }
+    // Snap index from scroll position, so a finger swipe updates the counter too.
+    function fromScroll() { var best = 0, d = Infinity; for (var i = 0; i < slides.length; i++) { var x = Math.abs(slides[i].offsetLeft - track.scrollLeft); if (x < d) { d = x; best = i; } } show(best); }
+    function go(step) { var i = Math.max(0, Math.min(slides.length - 1, cur + step)); show(i); track.scrollTo({ left: slides[i].offsetLeft, behavior: 'smooth' }); }
+    prev.addEventListener('click', function () { go(-1); });
+    next.addEventListener('click', function () { go(1); });
+    track.addEventListener('keydown', function (e) { if (e.key === 'ArrowRight') { e.preventDefault(); go(1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); } });
+    var t; track.addEventListener('scroll', function () { clearTimeout(t); t = setTimeout(fromScroll, 120); }, { passive: true });
+    show(0);
+  });
+  window.addEventListener('beforeprint', function () { document.querySelectorAll('.more').forEach(function (m) { m.hidden = false; }); });
+})();
+</script>
+</body>
+</html>
