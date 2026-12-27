@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Redmi Note 17 Pro, Note 15 Pro+ чи POCO X8 Pro</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%93%B1%3C/text%3E%3C/svg%3E">
+<style>  :root { --bg:#f2f6ef; --surface:#fff; --ink:#1d2421; --muted:#5b665f; --line:#dbe4d8; --accent:#5d8a4e; --amber:#a86f12; --good:#1f7a4d; --good-soft:#e2f2e7; --bad:#b3261e; --bad-soft:#fcebe9; --warn:#8f5800; --warn-soft:#fcf0d9; --link:#0b5bb7; --drive:#5b3fa8; --drive-soft:#eee8fb; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { color-scheme: dark; --bg:#141815; --surface:#1c211d; --ink:#e7ece8; --muted:#9faba3; --line:#2d3530; --accent:#8fbf7d; --amber:#e8b04a; --good:#62cf95; --good-soft:#15291f; --bad:#ff8a80; --bad-soft:#3a1714; --warn:#f0b03c; --warn-soft:#2f2410; --link:#7db4ff; --drive:#c4b2ff; --drive-soft:#272040; } }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { background: var(--bg); color: var(--ink); font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; margin: 0; }
+  img { max-width: 100%; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 20px 16px 40px; display: grid; gap: 12px; border-top: 4px solid var(--accent); }
+  .meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; }
+  .eyebrow { font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); font-weight: 600; }
+  .upd { font-size: .8rem; color: var(--accent); font-weight: 600; }
+  h1 { font-size: 1.6rem; line-height: 1.15; margin: 0; }
+  .note { background: var(--warn-soft); border-left: 3px solid var(--warn); padding: 8px 12px; border-radius: 4px; font-size: .9rem; }
+  .note b { color: var(--warn); }
+    button { font: inherit; cursor: pointer; }
+  .mright { display: inline-flex; align-items: center; gap: 8px; }
+  .allbtn { display: inline-grid; place-items: center; width: 30px; height: 30px; padding: 0; background: var(--surface); color: var(--link); border: 1px solid var(--line); border-radius: 8px; }
+  .allbtn svg { width: 18px; height: 18px; transition: transform .2s; }
+  .allbtn[aria-pressed="true"] svg { transform: rotate(180deg); }
+  .ext { display: inline-grid; place-items: center; width: 30px; height: 30px; margin: -6px -4px; color: var(--link); border-radius: 8px; align-self: center; }
+  .ext svg { width: 17px; height: 17px; }
+  .ext:hover { background: var(--good-soft); }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 6px 12px; align-items: start; }
+  .card.pick { border-color: var(--good); box-shadow: 0 0 0 1px var(--good); }
+  .body { display: grid; gap: 5px; min-width: 0; overflow-wrap: anywhere; }
+  .top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+  .rank { font-weight: 800; color: var(--amber); font-size: 1.25rem; }
+  h2 { font-size: 1.1rem; margin: 0; }
+  .badge { background: var(--good-soft); color: var(--good); border-radius: 999px; padding: 1px 9px; font-size: .75rem; font-weight: 700; }
+  .badge.lowb { background: var(--warn-soft); color: var(--warn); }
+  .row { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; font-size: .9rem; }
+  .price { font-weight: 700; font-size: 1rem; }
+  .rate { display: inline-flex; gap: 6px; align-items: center; padding: 1px 8px; border-radius: 6px; font-size: .85rem; }
+  .rate.good { background: var(--good-soft); } .rate.mid { background: var(--warn-soft); }
+  .stars { position: relative; display: inline-block; color: #d6d0bf; letter-spacing: 1px; line-height: 1; white-space: nowrap; flex-shrink: 0; } .rate b { white-space: nowrap; flex-shrink: 0; }
+  .s-fill { position: absolute; left: 0; top: 0; overflow: hidden; white-space: nowrap; color: #e0a100; }
+  .note1 { margin: 0; font-size: .88rem; color: var(--muted); }
+  .hl { font-size: .86rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; }
+  .hl.bad { color: var(--bad); background: var(--bad-soft); } .hl.bad::before { content: "▼ "; }
+  .hl.good { color: var(--good); background: var(--good-soft); } .hl.good::before { content: "▲ "; }
+  .chips { display: flex; flex-wrap: wrap; gap: 4px; }
+  .chip { border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px 1px 5px; font-size: .8rem; white-space: nowrap; color: var(--ink); text-decoration: none; background: var(--surface); }
+  .chip::after { content: " ↗"; color: var(--link); font-size: .75em; }
+  .dot { display: inline-block; width: .75em; height: .75em; border-radius: 50%; margin-right: 4px; vertical-align: -1px; border: 1px solid #0003; }
+  .go { font-weight: 600; font-size: .85rem; color: var(--link); text-decoration: none; }
+  .toggle { grid-column: 1 / -1; display: flex; align-items: center; justify-content: center; gap: 4px; width: 100%; min-height: 36px; margin-top: 4px; padding: 5px 14px; background: var(--bg); color: var(--link); border: 1px solid var(--line); border-radius: 8px; font-weight: 600; font-size: .88rem; }
+  .toggle:hover { border-color: var(--link); }
+  .toggle .t-close, .toggle[aria-expanded="true"] .t-open { display: none; }
+  .toggle[aria-expanded="true"] .t-close { display: inline; }
+  .chev { display: inline-grid; place-items: center; }
+  .chev svg { width: 22px; height: 22px; transition: transform .2s; }
+  .toggle[aria-expanded="true"] .chev svg { transform: rotate(180deg); }
+  .more { grid-column: 1 / -1; display: grid; gap: 8px; font-size: .88rem; min-width: 0; }
+  .more[hidden] { display: none; }
+  .fmt { margin: 0; }
+  .pc { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 16px; }
+  .pc h3 { font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; margin: 0 0 2px; }
+  .pc .plus { color: var(--good); } .pc .minus { color: var(--bad); }
+  .pc ul { margin: 0; padding-left: 1.1em; }
+  .rev { margin: 0; display: grid; gap: 4px; }
+  .rev div { display: grid; grid-template-columns: 8.5em 1fr; gap: 8px; }
+  .rev dt { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 700; padding-top: .15em; }
+  .rev dd { margin: 0; }
+  .gallery { position: relative; width: 100%; min-width: 0; }
+  .track { position: relative; display: flex; gap: 0; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; scrollbar-width: none; border-radius: 8px; }
+  .track::-webkit-scrollbar { display: none; }
+  .slide { flex: 0 0 100%; margin: 0; scroll-snap-align: start; }
+  .slide img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); display: block; }
+  .slide { position: relative; }
+  .slide figcaption { position: absolute; left: 5px; bottom: 5px; font-size: .68rem; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: #fff; background: #0008; padding: 2px 8px; border-radius: 999px; max-width: calc(100% - 16px); }
+  .gbtn { position: absolute; top: 50%; transform: translateY(-50%); width: 34px; height: 34px; border-radius: 50%; border: 0; background: rgba(255,255,255,.14); color: #fff; font-size: 1.6rem; font-weight: 300; line-height: 1; box-shadow: none; text-shadow: 0 1px 3px rgba(0,0,0,.65), 0 0 1px rgba(0,0,0,.5); border: 1px solid rgba(255,255,255,.35); -webkit-backdrop-filter: none; backdrop-filter: none; display: grid; place-items: center; padding: 0 0 3px; }
+  .gbtn.prev { left: 4px; } .gbtn.next { right: 4px; }
+  @media (hover: hover) { .gbtn:hover { background: rgba(255,255,255,.28); } }
+  .gbtn:disabled { opacity: 0; pointer-events: none; }
+  .gcount { position: absolute; top: 5px; right: 5px; font-size: .68rem; line-height: 1.3; color: #fff; background: #0008; padding: 2px 8px; border-radius: 999px; }
+  button:focus-visible, a:focus-visible, .track:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+  footer { color: var(--muted); font-size: .78rem; }
+  @media screen and (max-width: 640px) {
+    body { font-size: 16px; }
+    .wrap { padding: 14px 16px 32px; gap: 14px; }
+    h1 { font-size: 1.4rem; }
+    .card { grid-template-columns: minmax(0, 1fr); padding: 14px; }
+    .slide img { aspect-ratio: 4 / 3; }
+    .gbtn { width: 44px; height: 44px; font-size: 1.7rem; }
+    .gbtn.prev { left: 8px; } .gbtn.next { right: 8px; }
+    .gcount { top: 8px; right: 8px; font-size: .75rem; }
+    .slide figcaption { left: 8px; bottom: 8px; font-size: .78rem; }
+    h2 { font-size: 1.2rem; }
+    .row, .note1, .hl, .more { font-size: .95rem; }
+    .chips { gap: 8px; }
+    .chip { display: inline-flex; align-items: center; min-height: 44px; padding: 6px 12px 6px 10px; font-size: .9rem; white-space: normal; }
+    .toggle { min-height: 44px; font-size: 1rem; }
+    .allbtn, .ext { width: 44px; height: 44px; }
+    .ext { margin: -10px -8px; }
+    .pc { grid-template-columns: 1fr; }
+    .rev div { grid-template-columns: 1fr; gap: 0; }
+    .gallery { max-width: none; }
+    footer { font-size: .85rem; }
+  }
+  @media print {
+    :root, :root[data-theme] { color-scheme: light; --bg:#fff; --surface:#fff; --ink:#1d2421; --muted:#5b665f; --line:#dbe4d8; --accent:#5d8a4e; --good:#1f7a4d; --good-soft:#e2f2e7; --bad:#b3261e; --bad-soft:#fcebe9; --warn:#8f5800; --warn-soft:#fcf0d9; --link:#0b5bb7; --drive:#5b3fa8; --drive-soft:#eee8fb; }
+    @page { size: A4; margin: 9mm; }
+    body { font-size: 8.8pt; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .wrap { display: block; max-width: none; padding: 0; border: 0; }
+    .wrap > * { margin-bottom: 6px; }
+    .allbtn, .toggle, .gbtn, .gcount { display: none !important; }
+    .ext { width: 16px; height: 16px; margin: 0; } .ext svg { width: 11px; height: 11px; }
+    .gallery, .slide { position: static; }
+    .card { break-inside: avoid; box-shadow: none; grid-template-columns: 80px 1fr; padding: 7px 9px; gap: 3px 10px; }
+    .card.pick { border-width: 2px; box-shadow: none; }
+    .gallery { width: 80px; }
+    .slide img { width: 80px; height: 80px; aspect-ratio: auto; }
+    .more, .more[hidden] { display: grid !important; gap: 3px; font-size: 8.5pt; }
+    .more, .more[hidden] { grid-template-columns: 1fr 1fr; column-gap: 12px; }
+    .fmt { grid-column: 1 / -1; }
+    .pc { grid-template-columns: 1fr; gap: 2px; }
+    .rev div { grid-template-columns: 1fr; gap: 0; }
+    .rev dt { font-size: 7pt; }
+    .gallery { max-width: none; }
+    .track { overflow: hidden; }
+    .slide { flex: 0 0 100%; }
+    .slide ~ .slide { display: none; }
+    .slide figcaption { display: none; }
+    .slide img { border-radius: 3px; }
+    a { text-decoration: none; }
+  }
+
+  .tbl { overflow-x: auto; -webkit-overflow-scrolling: touch; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+  .tbl table { border-collapse: collapse; width: 100%; font-size: .84rem; min-width: 640px; }
+  .tbl th, .tbl td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .tbl th { font-size: .7rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+  .tbl tr.pick td { background: var(--good-soft); }
+  .tbl tr:last-child td { border-bottom: 0; }
+  .note.info { background: var(--good-soft); border-left-color: var(--good); }
+  .note.info b { color: var(--good); }
+  .facts { margin: 0; padding-left: 1.1em; }
+  .facts li { margin: 2px 0; }
+  .uv { color: var(--warn); font-weight: 600; font-size: .8em; }
+  .rate.none { background: var(--warn-soft); color: var(--warn); }
+
+  .q { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+  .q li { border-left: 3px solid var(--line); padding: 2px 0 2px 8px; }
+  .q li.p { border-color: var(--good); } .q li.m { border-color: var(--warn); } .q li.n { border-color: var(--bad); }
+  .q .src { color: var(--muted); font-size: .8rem; }
+  .facts { margin: 0; padding-left: 1.1em; }
+  .tbl table { min-width: 560px; }
+  .tbl td.incl { min-width: 260px; font-size: .8rem; }
+  .lnk { display: inline-block; font-size: .78em; font-weight: 700; color: var(--link); background: var(--surface); border: 1px solid var(--link); border-radius: 6px; padding: 0 6px; white-space: nowrap; }
+  .score { display: inline-block; font-weight: 800; font-size: .85rem; color: var(--good); background: var(--good-soft); border-radius: 6px; padding: 0 6px; white-space: nowrap; }
+  .why { display: block; margin-top: 2px; font-size: .9em; }
+
+
+  .card { grid-template-columns: 300px minmax(0, 1fr); }
+  .slide img { aspect-ratio: 4 / 3; }
+  .gbtn { background: rgba(255,255,255,.12); }
+  .kv { margin: 0; padding-left: 1.1em; display: grid; gap: 2px; font-size: .88rem; }
+  .kv li.warn b { color: var(--warn); } .kv li.good b { color: var(--good); }
+  .site { font-size: .75rem; font-weight: 700; border: 1px solid var(--line); border-radius: 999px; padding: 0 8px; color: var(--muted); }
+  .memb { font-size: .75rem; color: var(--warn); }
+  .memb.ok { color: var(--muted); }
+  .eur { font-size: .85rem; color: var(--muted); font-weight: 600; }
+  .drive { justify-self: start; font-size: .9rem; font-weight: 700; color: var(--drive); background: var(--drive-soft); border-radius: 6px; padding: 2px 8px; }
+  .chipsrow { display: flex; flex-wrap: wrap; gap: 6px; } .spec { border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 2px 10px; font-size: .82rem; }
+  h3.sub { font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; margin: 4px 0 0; }
+  .tbl td small { color: var(--muted); }
+  @media screen and (max-width: 640px) { .card { grid-template-columns: minmax(0, 1fr); } .kv { font-size: .95rem; } }
+</style><style>
+  .slide img { object-fit: contain; background:#fff; }
+  .gallery figcaption { display:none; }
+  .gallery .gbtn { background:rgba(17,17,17,.78); color:#fff; border:2px solid #fff; box-shadow:0 1px 6px rgba(0,0,0,.45); opacity:1; }
+  .gallery .gbtn:hover { background:#000; }
+  .card h2 { font-size:1.1rem; flex:1 1 0; min-width:0; }
+  .card .top { flex-wrap:nowrap; align-items:center; }
+  .card .top .badge { white-space:nowrap; }
+  .card .top a.ext { flex:0 0 auto; margin-left:auto; }
+  .card .row .rate { display:block; width:100%; line-height:1.45; }
+  .card .row .rate .stars { margin-right:6px; vertical-align:baseline; }
+  @media (max-width:430px) { .card .top { flex-wrap:wrap; } .card .top h2 { order:3; flex:1 0 100%; } }
+  .sect { grid-column:1/-1; margin:18px 0 0; font-size:1.15rem; }
+  .cmp { border-collapse: collapse; width:100%; font-size:.84rem; }
+  .cmp th,.cmp td { text-align:left; vertical-align:top; padding:4px 6px; border-bottom:1px solid var(--line); overflow-wrap:anywhere; }
+  .cmp th { font-size:.7rem; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); }
+  .cmp td:first-child { font-weight:600; width:1%; white-space:nowrap; overflow-wrap:normal; font-size:.76rem; }
+  .up { color:var(--good); font-weight:700; } .down { color:var(--bad); font-weight:700; } .same { color:var(--muted); font-weight:700; }
+  .rate:not(.good):not(.mid) { padding-left:0; padding-right:0; }
+  @media screen and (max-width: 640px) { .top h2 { flex:1 1 calc(100% - 70px); min-width:0; } }
+</style><style>
+ .cat{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:grid;gap:8px}
+ .cat h3{margin:0;font-size:1.02rem}
+ .trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+ .cell{border:1px solid var(--line);border-radius:8px;padding:7px 9px;font-size:.86rem;min-width:0;overflow-wrap:anywhere}
+ .cell b.n{display:block;font-size:.74rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+ .cell.win{border:2px solid var(--good);background:var(--good-soft)}
+ .cell.win b.n{color:var(--good)} .cell.win b.n::after{content:" · переможець"}
+ .verdict{margin:0;font-size:.88rem;color:var(--muted)}
+ .badge.lowb{background:var(--warn-soft)}
+ .st{font-size:.75rem;font-weight:700;border-radius:999px;padding:1px 9px;background:var(--good-soft);color:var(--good)}
+ .st.w{background:var(--warn-soft);color:var(--warn)}
+ footer a{color:var(--link)} footer li{overflow-wrap:anywhere}
+ @media screen and (max-width:640px){.trio{grid-template-columns:minmax(0,1fr)}.cell{font-size:.95rem}}
+</style></head><body><div class="wrap">
+<div class="meta"><span class="eyebrow">Scout · смартфони Xiaomi</span><span class="mright"><span class="upd">Оновлено: 27.12.2026</span><button type="button" class="allbtn" data-all aria-label="Розгорнути всі картки" title="Розгорнути всі"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l5 5 5-5M7 13l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></span></div>
+<h1>Redmi Note 17 Pro, Note 15 Pro+ чи POCO X8 Pro</h1>
+<div class="chipsrow"><span class="spec">Польща</span><span class="spec">новий</span><span class="spec">512 ГБ</span><span class="spec">12 або 8 ГБ RAM</span><span class="spec">NFC</span></div>
+<p class="note"><b>Важливо:</b> Redmi Note 17 Pro 5G <b>12/512 не знайдено</b> — порівнюється 8/512. POCO X8 Pro 8/512 — не з офіційної польської лінійки; <b>12/512 за 1899 zł</b> вигідніший. Усі три моделі вже офіційні; характеристик, відомих лише з чуток, тут немає.</p>
+<article class="card pick" id="x8">
+<div class="gallery" data-gal><div class="track" tabindex="0" aria-label="Фото, гортай"><figure class="slide"><img src="img/x8-1.jpg" alt="POCO X8 Pro 5G (8/512 · бери 12/512), фото 1" loading="lazy"></figure><figure class="slide"><img src="img/x8-2.jpg" alt="POCO X8 Pro 5G (8/512 · бери 12/512), фото 2" loading="lazy"></figure><figure class="slide"><img src="img/x8-3.jpg" alt="POCO X8 Pro 5G (8/512 · бери 12/512), фото 3" loading="lazy"></figure><figure class="slide"><img src="img/x8-4.jpg" alt="POCO X8 Pro 5G (8/512 · бери 12/512), фото 4" loading="lazy"></figure></div><button type="button" class="gbtn prev" data-prev aria-label="Попереднє фото">‹</button><button type="button" class="gbtn next" data-next aria-label="Наступне фото">›</button><span class="gcount"></span></div>
+<div class="body">
+<div class="top"><span class="badge">Мій вибір</span><h2>POCO X8 Pro 5G (8/512 · бери 12/512)</h2><a class="ext" href="https://mediamarkt.pl/pl/product/_smartfon-poco-x8-pro-5g-12-gb-512-gb-bialy-1503307.html" rel="noopener" aria-label="Відкрити в магазині"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="st">Офіційно</span></div>
+<div class="row"><span class="price">1899 zł</span><span class="site">MediaMarkt, 12/512 білий, доставка 0 zł</span></div>
+<p class="note1">Запитаний 8/512: від <b>1868,99 zł</b> + доставка від 10,49 zł (Allegro, <a href="https://www.ceneo.pl/195223436" rel="noopener">видно через Ceneo</a>; продавця не перевірено). Польська лінійка — тільки 8/256 і 12/512.</p>
+<div class="row"><span class="rate">MediaMarkt: <b>4,9/5</b> (8 оцінок, 12/512) · 5/5 (6, 8/512)</span></div>
+<div class="chipsrow"><span class="spec">Dimensity 8500-Ultra</span><span class="spec">6,59″ AMOLED 120 Гц</span><span class="spec">6500 мАг · 100 Вт</span><span class="spec">50 Мп OIS · 4K60</span><span class="spec">IP68 · NFC</span></div>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Найшвидший із трьох, з великим відривом</li><li>Металева рамка, 201 г, найкомпактніший</li><li>Отримав найвищу з трьох оцінку Notebookcheck: 84%</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Немає eSIM і зарядки в коробці</li><li>Слабка ультраширока, реклама й зайві програми</li><li>Гріється під навантаженням</li></ul></div></div>
+<div class="hl good"><b>Чому мій вибір:</b> набагато швидший за обидва Redmi, а 12/512 з польської мережі коштує на 500 zł менше за Note 15 Pro+.</div>
+</div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="x8-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="x8-more" hidden>
+<h3 class="sub">Відгуки покупців</h3><dl class="rev"><div><dt>Середні ≈3★</dt><dd>Окремих відгуків на 3★ не знайдено. У загалом добрих відгуках скаржаться на зайві програми, рекламу й неточний датчик освітлення.</dd></div><div><dt>Погані 1–2★</dt><dd>Знайдено лише ≈3 відгуки 1★ (Amazon, переказ із пошуку): реклама, в одного — бліді лінії на екрані. Повторюваної поломки не видно.</dd></div></dl>
+<h3 class="sub">Експерти</h3><ul class="kv"><li>Notebookcheck 84%: яскравий OLED, швидкий чип, стерео; мінуси — тротлінг, USB 2.0</li><li>instalki.pl: швидкість і батарея; мінуси — ультраширока, подряпини на спинці, реклама</li></ul>
+<h3 class="sub">Інші пропозиції</h3><ul class="kv"><li><a href="https://mediamarkt.pl/pl/product/_smartfon-xiaomi-poco-x8-pro-5g-8-gb-512-gb-czarny-173633813.html" rel="noopener">MediaMarkt 8/512 чорний</a>: ціни немає, недоступний</li><li><a href="https://www.ceneo.pl/195242503" rel="noopener">Ceneo 8/512 чорний</a>: 0 пропозицій</li></ul>
+<a class="go" href="https://mediamarkt.pl/pl/product/_smartfon-poco-x8-pro-5g-12-gb-512-gb-bialy-1503307.html" rel="noopener">Відкрити в магазині ↗</a>
+</div></article><article class="card" id="n15">
+<div class="gallery" data-gal><div class="track" tabindex="0" aria-label="Фото, гортай"><figure class="slide"><img src="img/n15-1.jpg" alt="Redmi Note 15 Pro+ 5G 12/512, фото 1" loading="lazy"></figure><figure class="slide"><img src="img/n15-2.jpg" alt="Redmi Note 15 Pro+ 5G 12/512, фото 2" loading="lazy"></figure></div><button type="button" class="gbtn prev" data-prev aria-label="Попереднє фото">‹</button><button type="button" class="gbtn next" data-next aria-label="Наступне фото">›</button><span class="gcount"></span></div>
+<div class="body">
+<div class="top"><h2>Redmi Note 15 Pro+ 5G 12/512</h2><a class="ext" href="https://www.proshop.pl/Telefon-komorkowy/Xiaomi-Redmi-Note-15-Pro-512GB12GB-Black/3466924" rel="noopener" aria-label="Відкрити в магазині"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="st">Офіційно</span></div>
+<div class="row"><span class="price">2399 zł</span><span class="site">Proshop.pl, чорний, + доставка від 20 zł</span></div>
+<p class="note1">Дешевші пропозиції зараз без товару: Amazon.pl 1911,99 zł, Morele 1759,16 zł. Стартова ціна була 2299 zł.</p>
+<div class="row"><span class="rate">Amazon.pl: <b>4,5/5</b> (94) · Ceneo: 4,8/5 (26)</span></div>
+<div class="chipsrow"><span class="spec">Snapdragon 7s Gen 4</span><span class="spec">6,83″ AMOLED 120 Гц</span><span class="spec">6500 мАг · 100 Вт</span><span class="spec">200 Мп OIS · фронт 32 Мп</span><span class="spec">IP66/68 · NFC · eSIM</span></div>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Найкраща камера для фото з трьох</li><li>Гучні динаміки, яскравий на вулиці</li><li>Офіційно 6 років патчів безпеки, є eSIM</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Найдорожчий, а чип середнього класу</li><li>UFS 2.2 і USB 2.0, трапляються мікрозатримки</li><li>Немає телефото й зарядки в коробці</li></ul></div></div>
+<div class="hl good">Брати, якщо найважливіші фото, селфі та eSIM. За швидкість тут переплата.</div>
+</div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="n15-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="n15-more" hidden>
+<h3 class="sub">Відгуки покупців</h3><dl class="rev"><div><dt>Середні ≈3★</dt><dd>Справжніх відгуків на 3★ не знайдено; найближчий (3,5 на Ceneo) лає сервіс Xiaomi.</dd></div><div><dt>Погані 1–2★</dt><dd>Прочитано 3 з 5: у двох повторюється повільність; поодинокі — батарея на 120 Гц, SIM, перенесення даних.</dd></div></dl>
+<h3 class="sub">Експерти</h3><ul class="kv"><li>Notebookcheck 79%: міцний, добрий OLED; яскравість швидко падає, є затримки</li><li>gsmManiaK 7,4/10: камера й батарея добрі; реклама, пластикова рамка</li></ul>
+<h3 class="sub">Інші пропозиції</h3><ul class="kv"><li><a href="https://www.proshop.pl/Telefon-komorkowy/Xiaomi-Redmi-Note-15-Pro-512GB12GB-Glacier-Blue/3466926" rel="noopener">Proshop блакитний</a> — 2399 zł</li><li><a href="https://www.amazon.pl/dp/B0G3TSD4FD" rel="noopener">Amazon.pl чорний</a> — 1911,99 zł, тимчасово немає</li><li><a href="https://www.morele.net/smartfon-xiaomi-redmi-note-15-pro-5g-12-512gb-czarny-71129-15741855/" rel="noopener">Morele</a> — 1759,16 zł, немає в наявності</li></ul>
+<a class="go" href="https://www.proshop.pl/Telefon-komorkowy/Xiaomi-Redmi-Note-15-Pro-512GB12GB-Black/3466924" rel="noopener">Відкрити в магазині ↗</a>
+</div></article><article class="card" id="n17">
+<div class="gallery" data-gal><div class="track" tabindex="0" aria-label="Фото, гортай"><figure class="slide"><img src="img/n17-1.jpg" alt="Redmi Note 17 Pro 5G 8/512, фото 1" loading="lazy"></figure><figure class="slide"><img src="img/n17-2.jpg" alt="Redmi Note 17 Pro 5G 8/512, фото 2" loading="lazy"></figure></div><button type="button" class="gbtn prev" data-prev aria-label="Попереднє фото">‹</button><button type="button" class="gbtn next" data-next aria-label="Наступне фото">›</button><span class="gcount"></span></div>
+<div class="body">
+<div class="top"><h2>Redmi Note 17 Pro 5G 8/512</h2><a class="ext" href="https://mediamarkt.pl/pl/product/_smartfon-xiaomi-redmi-note-17-pro-5g-8-gb-512-gb-czarny-182920948.html" rel="noopener" aria-label="Відкрити в магазині"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="st">Офіційно</span><span class="st w">12/512 не знайдено</span></div>
+<div class="row"><span class="price">1773,68 zł</span><span class="site">MediaMarkt, продавець Bestdigit PL (маркетплейс), доставка 0 zł</span></div>
+<p class="note1"><b>Версії 12/512 у Польщі немає</b> (mi.com/pl: лише 6/256 і 8/512), тому порівнюю 8/512.</p>
+<div class="row"><span class="rate">Amazon.pl: <b>4,4/5</b> (440; можливо, разом з іншими варіантами)</span></div>
+<div class="chipsrow"><span class="spec">Snapdragon 6s Gen 4</span><span class="spec">6,83″ AMOLED 120 Гц</span><span class="spec">8340 мАг · 67 Вт</span><span class="spec">50 Мп OIS · 1080p</span><span class="spec">IP66/68 · NFC · eSIM</span></div>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Найбільша батарея: 29 год Wi-Fi-тесту</li><li>Найдешевший, є eSIM і 6 років патчів</li><li>Добрий захист від води</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Дуже слабкий чип для цієї ціни</li><li>Відео тільки 1080p/30</li><li>Важкий: 223 г, пластик</li></ul></div></div>
+<div class="hl good">Брати тільки заради автономності. За швидкістю й камерою відстає.</div>
+</div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="n17-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="n17-more" hidden>
+<h3 class="sub">Відгуки покупців</h3><dl class="rev"><div><dt>Середні ≈3★</dt><dd>Знайдено 2 з 5: в одному — повільно відкриваються програми й млява камера, в другому — «звичайний телефон, але батарея добра».</dd></div><div><dt>Погані 1–2★</dt><dd>Відгуків 1–2★ прочитати не вдалося.</dd></div></dl>
+<h3 class="sub">Експерти</h3><ul class="kv"><li>Notebookcheck 76,7%: екран і батарея чудові, але в цьому класі не радить через слабкий чип</li><li>Tabletowo 6,2/10 (тест 6 ГБ): реклама, ціна; GSMonline: не для ігор</li></ul>
+<h3 class="sub">Інші пропозиції</h3><ul class="kv"><li><a href="https://www.amazon.pl/dp/B0H6WRY4NJ" rel="noopener">Amazon.pl (x-planet)</a> — 1819 zł</li><li><a href="https://www.ceneo.pl/200380827" rel="noopener">Ceneo, синій</a> — Empik 1773,68 zł (магазин не відкривав)</li></ul>
+<a class="go" href="https://mediamarkt.pl/pl/product/_smartfon-xiaomi-redmi-note-17-pro-5g-8-gb-512-gb-czarny-182920948.html" rel="noopener">Відкрити в магазині ↗</a>
+</div></article>
+<h2 class="sect">Порівняння за категоріями</h2>
+<section class="cat"><h3>Процесор</h3><div class="trio"><div class="cell win"><b class="n">POCO X8 Pro</b>MediaTek Dimensity 8500-Ultra, 4 нм, LPDDR5X, UFS 4.1.<br>AnTuTu v11 ≈2,07 млн*; Geekbench 6: 1564 / 6478</div><div class="cell"><b class="n">Note 15 Pro+</b>Snapdragon 7s Gen 4, 4 нм, LPDDR4X, UFS 2.2.<br>AnTuTu <u>v10</u> ≈818 тис.; Geekbench 6: 1221 / 3209</div><div class="cell"><b class="n">Note 17 Pro</b>Snapdragon 6s Gen 4, 4 нм, LPDDR4X, UFS 3.1.<br>AnTuTu v11 ≈848 тис.; Geekbench 6: 1012 / 2898 (тест 6 ГБ)</div></div><p class="verdict">POCO приблизно вдвічі швидший у багатоядерному тесті. Версії AnTuTu v10 і v11 між собою не порівнюються.</p></section><section class="cat"><h3>Екран</h3><div class="trio"><div class="cell"><b class="n">POCO X8 Pro</b>6,59″ AMOLED, 2756×1268, 120 Гц. Заявлено 2000 HBM / 3500 пік; виміряно пік 3475, авто ≈1090 ніт*. ШІМ 3840 Гц, є й мерехтіння 120 Гц. Gorilla Glass 7i</div><div class="cell win"><b class="n">Note 15 Pro+</b>6,83″ AMOLED, 2772×1280, 120 Гц, Dolby Vision. Заявлено пік 3200; виміряно 1509 (GSMArena) – 1709 ніт, HDR-пік 2965. ШІМ 3840 Гц, є 120 Гц. Victus 2</div><div class="cell"><b class="n">Note 17 Pro</b>6,83″ AMOLED, 2772×1280, 120 Гц. Заявлено 1060 типова / 3500 пік; виміряно 1072 ніт. ШІМ 3840 Гц + DC dimming, є 120 Гц. Victus 2</div></div><p class="verdict">Невелика перевага Note 15 Pro+: яскравіший на вулиці й великий. Виміри зроблені різними методами; чутливим до мерехтіння жоден не гарантує комфорту.</p></section><section class="cat"><h3>Динаміки</h3><div class="trio"><div class="cell"><b class="n">POCO X8 Pro</b>Стерео, Dolby Atmos. −24,8 LUFS «дуже добре»*, Notebookcheck 90,6 дБ; чіткий голос, мало басу</div><div class="cell win"><b class="n">Note 15 Pro+</b>Стерео, Dolby Atmos. −20,1 LUFS «відмінно» (GSMArena). Думки про якість різні: від «соковито» до «без басу»</div><div class="cell"><b class="n">Note 17 Pro</b>Стерео, Dolby Atmos. 86,7 дБ (Notebookcheck): досить гучно, басу майже немає</div></div><p class="verdict">За гучністю GSMArena перший Note 15 Pro+. За якістю явного лідера немає.</p></section><section class="cat"><h3>Камери</h3><div class="trio"><div class="cell"><b class="n">POCO X8 Pro</b>Головна 50 Мп f/1.5 OIS, ультраширока 8 Мп, телефото/макро немає, фронт 20 Мп. Відео 4K60; фронт 1080p60</div><div class="cell win"><b class="n">Note 15 Pro+</b>Головна 200 Мп f/1.7 1/1,4″ OIS, ультраширока 8 Мп, телефото/макро немає, фронт 32 Мп. Відео 4K30; фронт 1080p60</div><div class="cell"><b class="n">Note 17 Pro</b>Головна 50 Мп f/1.8 OIS, ультраширока 8 Мп, телефото/макро немає, фронт 16 Мп. Відео лише 1080p30</div></div><p class="verdict">Фото й селфі — Note 15 Pro+. Якщо важливіше відео (4K60) — POCO. Оцінок DXOMARK не знайдено.</p></section><section class="cat"><h3>Батарея й зарядка</h3><div class="trio"><div class="cell"><b class="n">POCO X8 Pro</b>6500 мАг, 100 Вт (повний ≈41–50 хв), бездротової немає. Зарядки в коробці немає. Active Use 16:52*</div><div class="cell"><b class="n">Note 15 Pro+</b>6500 мАг, 100 Вт (≈40–47 хв), бездротової немає. Зарядки в коробці немає. Active Use 16:04</div><div class="cell win"><b class="n">Note 17 Pro</b>8340 мАг, 67 Вт (≈65–89 хв), бездротової немає. Зарядки в коробці немає. Wi-Fi-тест 29 год (POCO — 19 год)</div></div><p class="verdict">Note 17 Pro тримає помітно довше; POCO і Note 15 Pro+ швидше заряджаються.</p></section><section class="cat"><h3>Оновлення</h3><div class="trio"><div class="cell win"><b class="n">POCO X8 Pro</b>Android 16 / HyperOS 3. 4 версії Android + 6 років безпеки (Notebookcheck, Tech Advisor; офіційної сторінки не відкрив)</div><div class="cell"><b class="n">Note 15 Pro+</b>Вийшов з Android 15 / HyperOS 2. 6 років безпеки (mi.com/pl, офіційно); 4 версії Android (GSMArena, Chip.pl)</div><div class="cell"><b class="n">Note 17 Pro</b>Android 16 / HyperOS 3. 6 років безпеки (mi.com/pl, офіційно); кількість версій Android офіційно не знайдена</div></div><p class="verdict">Невелика й не остаточна перевага POCO: новіша стартова версія Android. За патчами безпеки всі три однакові.</p></section><section class="cat"><h3>Захист від води (IP)</h3><div class="trio"><div class="cell"><b class="n">POCO X8 Pro</b>IP68 (1,5 м, 30 хв)</div><div class="cell win"><b class="n">Note 15 Pro+</b>IP66/IP68 (2 м, 30 хв). IP69K в оглядах mi.com/pl не підтверджує</div><div class="cell win"><b class="n">Note 17 Pro</b>IP66/IP68 (2 м, за mi.com/pl — лабораторні умови). Для ЄС не розраховуй на IP69K</div></div><p class="verdict">Обидва Redmi мають трохи кращий захист. Вода все одно зазвичай не входить у гарантію.</p></section><section class="cat"><h3>NFC, eSIM та інше</h3><div class="trio"><div class="cell"><b class="n">POCO X8 Pro</b>NFC є, <b>eSIM немає</b>, 2 nano-SIM, ІЧ-порт, Wi-Fi 6, BT 6.0, USB 2.0</div><div class="cell win"><b class="n">Note 15 Pro+</b>NFC, eSIM, ІЧ-порт, BT 5.4, USB 2.0, без microSD</div><div class="cell"><b class="n">Note 17 Pro</b>NFC, eSIM, ІЧ-порт, Wi-Fi 5, BT 5.1, USB 2.0, без microSD</div></div><p class="verdict">Note 15 Pro+: eSIM і новіші модулі, ніж у Note 17 Pro.</p></section><section class="cat"><h3>Корпус і вага</h3><div class="trio"><div class="cell win"><b class="n">POCO X8 Pro</b>Металева рамка; спинка — склопластик або пластик (джерела різняться). 157,5×75,2×8,4 мм, 201 г</div><div class="cell"><b class="n">Note 15 Pro+</b>Victus 2, пластикова рамка, склопластик / екошкіра. 163,3×78,3×8,2 мм, 207–208 г</div><div class="cell"><b class="n">Note 17 Pro</b>Victus 2, пластикові рамка й спинка. 163,5×78,3×8,6 мм, 223 г</div></div><p class="verdict">POCO найменший, найлегший і єдиний з металевою рамкою.</p></section><section class="cat"><h3>Global чи China, гарантія</h3><div class="trio"><div class="cell"><b class="n">POCO X8 Pro</b>Китайський близнюк Redmi Turbo 5 має 7560 мАг. POCO Polska: 24 міс. за загальними умовами. Для імпортного 8/512 перевір версію й гарантію</div><div class="cell"><b class="n">Note 15 Pro+</b>Китайська версія інша: 7000 мАг, 90 Вт, 50 Мп + телефото. Бери EU (MZB0LW2EU). Строк гарантії виробника не перевірено</div><div class="cell"><b class="n">Note 17 Pro</b>Китайська інша: 9000 мАг, без ультраширокої. Строк гарантії виробника не підтверджено. Акція з заміною екрана скінчилась 31.10.2026</div></div><p class="verdict">Купуй лише EU/Global-версію. Окрім гарантії виробника, продавець у ЄС зазвичай 2 роки відповідає за дефекти товару.</p></section>
+<footer>
+<p>Пошук 27.12.2026. Ціни швидко змінюються; перед оплатою перевір продавця, стан «новий», EU-версію та гарантію. Нічого не додавав у кошик і не купував.</p>
+<p><b>Не вдалося перевірити:</b> x-kom, Media Expert, RTV Euro AGD, Komputronik і Allegro не пустили автоматичний перегляд; mi.com/pl не показав цін. Тому нижчі пропозиції там можливі. Ціна Proshop взята зі сторінки, завантаженої під час пошуку; повторно у браузері її відкрити не вдалося (перевірка «чи ви не бот»). Ціна Ceneo для POCO 8/512 теж не перевірена повторно.</p>
+<p>* — цифри GSMArena для POCO X8 Pro видно лише в пошукових уривках. По 5 відгуків 3★ і 1–2★ на модель зібрати не вдалося. Фото — з карток MediaMarkt, Amazon і сайтів Xiaomi.</p>
+<p><b>Джерела:</b></p><ul><li><a href="https://www.mi.com/pl/product/poco-x8-pro/specs/" rel="noopener">www.mi.com/pl/product/poco-x8-pro/specs/</a></li><li><a href="https://www.mi.com/pl/product/redmi-note-15-pro-plus-5g/specs/" rel="noopener">www.mi.com/pl/product/redmi-note-15-pro-plus-5g/specs/</a></li><li><a href="https://www.mi.com/pl/product/redmi-note-17-pro-5g/specs/" rel="noopener">www.mi.com/pl/product/redmi-note-17-pro-5g/specs/</a></li><li><a href="https://www.mi.com/pl/product/redmi-note-17-pro-5g/" rel="noopener">www.mi.com/pl/product/redmi-note-17-pro-5g/</a></li><li><a href="https://www.po.co/global/service/support/warranty/pl.html" rel="noopener">www.po.co/global/service/support/warranty/pl.html</a></li><li><a href="https://www.mi.com/pl/support/warranty/" rel="noopener">www.mi.com/pl/support/warranty/</a></li><li><a href="https://www.gsmarena.com/poco_x8_pro-review-2946p3.php" rel="noopener">www.gsmarena.com/poco_x8_pro-review-2946p3.php</a></li><li><a href="https://www.gsmarena.com/xiaomi_redmi_note_15_pro+_5g_(global)-14326.php" rel="noopener">www.gsmarena.com/xiaomi_redmi_note_15_pro+_5g_(global)-14326.php</a></li><li><a href="https://www.gsmarena.com/xiaomi_redmi_note_17_pro_5g-14844.php" rel="noopener">www.gsmarena.com/xiaomi_redmi_note_17_pro_5g-14844.php</a></li><li><a href="https://www.notebookcheck.net/Amazing-price-performance-for-an-inexpensive-smartphone-Xiaomi-Poco-X8-Pro-review.1277617.0.html" rel="noopener">www.notebookcheck.net/Amazing-price-performance-for-an-inexpensive-sma</a></li><li><a href="https://www.notebookcheck.net/Xiaomi-Redmi-Note-15-Pro-Plus-goes-global-with-200-MP-camera-large-battery-and-more.1188787.0.html" rel="noopener">www.notebookcheck.net/Xiaomi-Redmi-Note-15-Pro-Plus-goes-global-with-2</a></li><li><a href="https://www.techadvisor.com/article/3122573/xiaomi-poco-x8-pro-review.html/" rel="noopener">www.techadvisor.com/article/3122573/xiaomi-poco-x8-pro-review.html/</a></li><li><a href="https://www.instalki.pl/testy/hardware/poco-x8-pro-recenzja-test/" rel="noopener">www.instalki.pl/testy/hardware/poco-x8-pro-recenzja-test/</a></li><li><a href="https://www.tabletowo.pl/recenzja-redmi-note-17-pro-5g-test-opinia/" rel="noopener">www.tabletowo.pl/recenzja-redmi-note-17-pro-5g-test-opinia/</a></li><li><a href="https://gsmonline.pl/artykuly/test-redmi-note-17-pro-5g-genialna-bateria-i-wyglad-ale-to-nie-jest-telefon-dla-graczy" rel="noopener">gsmonline.pl/artykuly/test-redmi-note-17-pro-5g-genialna-bateria-i-wyg</a></li><li><a href="https://android.com.pl/tech/1085702-xiaomi-redmi-note-17-polskie-ceny/" rel="noopener">android.com.pl/tech/1085702-xiaomi-redmi-note-17-polskie-ceny/</a></li><li><a href="https://www.gizmochina.com/2026/07/14/redmi-note-17-pro-launched-specs-price/" rel="noopener">www.gizmochina.com/2026/07/14/redmi-note-17-pro-launched-specs-price/</a></li><li><a href="https://catalog.onliner.by/mobile/xiaomi/redminote15p2br/reviews" rel="noopener">catalog.onliner.by/mobile/xiaomi/redminote15p2br/reviews</a></li><li><a href="https://www.mgsm.pl/pl/katalog/poco/x8-pro/ceny/" rel="noopener">www.mgsm.pl/pl/katalog/poco/x8-pro/ceny/</a></li><li><a href="https://www.notebookcheck.net/Brilliant-battery-life-incredible-camera-Redmi-Note-17-Pro-5G-smartphone-review.1415600.0.html" rel="noopener">www.notebookcheck.net/Brilliant-battery-life-incredible-camera-Redmi-N</a></li><li><a href="https://www.notebookcheck.net/Redmi-Note-15-Pro-5G-Review-This-Xiaomi-phone-s-highlight-becomes-a-beach-nightmare.1227138.0.html" rel="noopener">www.notebookcheck.net/Redmi-Note-15-Pro-5G-Review-This-Xiaomi-phone-s-</a></li></ul>
+</footer></div>
+<script>(function () {
+  function setOpen(btn, open) {
+    var more = document.getElementById(btn.getAttribute('aria-controls'));
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    more.hidden = !open;
+  }
+  document.querySelectorAll('.toggle').forEach(function (btn) {
+    btn.addEventListener('click', function () { setOpen(btn, btn.getAttribute('aria-expanded') !== 'true'); });
+  });
+  var all = document.querySelector('[data-all]');
+  if (all) all.addEventListener('click', function () {
+    var btns = document.querySelectorAll('.toggle');
+    var open = [].some.call(btns, function (b) { return b.getAttribute('aria-expanded') !== 'true'; });
+    btns.forEach(function (b) { setOpen(b, open); });
+    all.setAttribute('aria-pressed', open ? 'true' : 'false'); all.setAttribute('aria-label', open ? 'Згорнути всі картки' : 'Розгорнути всі картки'); all.title = open ? 'Згорнути всі' : 'Розгорнути всі';
+  });
+  document.querySelectorAll('[data-gal]').forEach(function (g) {
+    var track = g.querySelector('.track'), slides = track.children, prev = g.querySelector('[data-prev]'), next = g.querySelector('[data-next]'), count = g.querySelector('.gcount'), cur = 0;
+    function show(i) { cur = i; count.textContent = (i + 1) + ' / ' + slides.length; prev.disabled = i === 0; next.disabled = i === slides.length - 1; }
+    // Snap index from scroll position, so a finger swipe updates the counter too.
+    function fromScroll() { var best = 0, d = Infinity; for (var i = 0; i < slides.length; i++) { var x = Math.abs(slides[i].offsetLeft - track.scrollLeft); if (x < d) { d = x; best = i; } } show(best); }
+    function go(step) { var i = Math.max(0, Math.min(slides.length - 1, cur + step)); show(i); track.scrollTo({ left: slides[i].offsetLeft, behavior: 'smooth' }); }
+    prev.addEventListener('click', function () { go(-1); });
+    next.addEventListener('click', function () { go(1); });
+    track.addEventListener('keydown', function (e) { if (e.key === 'ArrowRight') { e.preventDefault(); go(1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); } });
+    var t; track.addEventListener('scroll', function () { clearTimeout(t); t = setTimeout(fromScroll, 120); }, { passive: true });
+    show(0);
+  });
+  window.addEventListener('beforeprint', function () { document.querySelectorAll('.more').forEach(function (m) { m.hidden = false; }); });
+})();
+</script>
+</body></html>
