@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Носидельце з позицією «przodem do świata»</title>
+<style>  :root { --bg:#f2f6ef; --surface:#fff; --ink:#1d2421; --muted:#5b665f; --line:#dbe4d8; --accent:#5d8a4e; --amber:#a86f12; --good:#1f7a4d; --good-soft:#e2f2e7; --bad:#b3261e; --bad-soft:#fcebe9; --warn:#8f5800; --warn-soft:#fcf0d9; --link:#0b5bb7; --drive:#5b3fa8; --drive-soft:#eee8fb; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { color-scheme: dark; --bg:#141815; --surface:#1c211d; --ink:#e7ece8; --muted:#9faba3; --line:#2d3530; --accent:#8fbf7d; --amber:#e8b04a; --good:#62cf95; --good-soft:#15291f; --bad:#ff8a80; --bad-soft:#3a1714; --warn:#f0b03c; --warn-soft:#2f2410; --link:#7db4ff; --drive:#c4b2ff; --drive-soft:#272040; } }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { background: var(--bg); color: var(--ink); font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; margin: 0; }
+  img { max-width: 100%; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 20px 16px 40px; display: grid; gap: 12px; border-top: 4px solid var(--accent); }
+  .meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; }
+  .eyebrow { font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); font-weight: 600; }
+  .upd { font-size: .8rem; color: var(--accent); font-weight: 600; }
+  h1 { font-size: 1.6rem; line-height: 1.15; margin: 0; }
+  .note { background: var(--warn-soft); border-left: 3px solid var(--warn); padding: 8px 12px; border-radius: 4px; font-size: .9rem; }
+  .note b { color: var(--warn); }
+    button { font: inherit; cursor: pointer; }
+  .mright { display: inline-flex; align-items: center; gap: 8px; }
+  .allbtn { display: inline-grid; place-items: center; width: 30px; height: 30px; padding: 0; background: var(--surface); color: var(--link); border: 1px solid var(--line); border-radius: 8px; }
+  .allbtn svg { width: 18px; height: 18px; transition: transform .2s; }
+  .allbtn[aria-pressed="true"] svg { transform: rotate(180deg); }
+  .ext { display: inline-grid; place-items: center; width: 30px; height: 30px; margin: -6px -4px; color: var(--link); border-radius: 8px; align-self: center; }
+  .ext svg { width: 17px; height: 17px; }
+  .ext:hover { background: var(--good-soft); }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 6px 12px; align-items: start; }
+  .card.pick { border-color: var(--good); box-shadow: 0 0 0 1px var(--good); }
+  .body { display: grid; gap: 5px; min-width: 0; overflow-wrap: anywhere; }
+  .top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+  .rank { font-weight: 800; color: var(--amber); font-size: 1.25rem; }
+  h2 { font-size: 1.1rem; margin: 0; }
+  .badge { background: var(--good-soft); color: var(--good); border-radius: 999px; padding: 1px 9px; font-size: .75rem; font-weight: 700; }
+  .badge.lowb { background: var(--warn-soft); color: var(--warn); }
+  .row { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; font-size: .9rem; }
+  .price { font-weight: 700; font-size: 1rem; }
+  .rate { display: inline-flex; gap: 6px; align-items: center; padding: 1px 8px; border-radius: 6px; font-size: .85rem; }
+  .rate.good { background: var(--good-soft); } .rate.mid { background: var(--warn-soft); }
+  .stars { position: relative; display: inline-block; color: #d6d0bf; letter-spacing: 1px; line-height: 1; white-space: nowrap; flex-shrink: 0; } .rate b { white-space: nowrap; flex-shrink: 0; }
+  .s-fill { position: absolute; left: 0; top: 0; overflow: hidden; white-space: nowrap; color: #e0a100; }
+  .note1 { margin: 0; font-size: .88rem; color: var(--muted); }
+  .hl { font-size: .86rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; }
+  .hl.bad { color: var(--bad); background: var(--bad-soft); } .hl.bad::before { content: "▼ "; }
+  .hl.good { color: var(--good); background: var(--good-soft); } .hl.good::before { content: "▲ "; }
+  .chips { display: flex; flex-wrap: wrap; gap: 4px; }
+  .chip { border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px 1px 5px; font-size: .8rem; white-space: nowrap; color: var(--ink); text-decoration: none; background: var(--surface); }
+  .chip::after { content: " ↗"; color: var(--link); font-size: .75em; }
+  .dot { display: inline-block; width: .75em; height: .75em; border-radius: 50%; margin-right: 4px; vertical-align: -1px; border: 1px solid #0003; }
+  .go { font-weight: 600; font-size: .85rem; color: var(--link); text-decoration: none; }
+  .toggle { grid-column: 1 / -1; display: flex; align-items: center; justify-content: center; gap: 4px; width: 100%; min-height: 36px; margin-top: 4px; padding: 5px 14px; background: var(--bg); color: var(--link); border: 1px solid var(--line); border-radius: 8px; font-weight: 600; font-size: .88rem; }
+  .toggle:hover { border-color: var(--link); }
+  .toggle .t-close, .toggle[aria-expanded="true"] .t-open { display: none; }
+  .toggle[aria-expanded="true"] .t-close { display: inline; }
+  .chev { display: inline-grid; place-items: center; }
+  .chev svg { width: 22px; height: 22px; transition: transform .2s; }
+  .toggle[aria-expanded="true"] .chev svg { transform: rotate(180deg); }
+  .more { grid-column: 1 / -1; display: grid; gap: 8px; font-size: .88rem; min-width: 0; }
+  .more[hidden] { display: none; }
+  .fmt { margin: 0; }
+  .pc { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 16px; }
+  .pc h3 { font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; margin: 0 0 2px; }
+  .pc .plus { color: var(--good); } .pc .minus { color: var(--bad); }
+  .pc ul { margin: 0; padding-left: 1.1em; }
+  .rev { margin: 0; display: grid; gap: 4px; }
+  .rev div { display: grid; grid-template-columns: 8.5em 1fr; gap: 8px; }
+  .rev dt { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 700; padding-top: .15em; }
+  .rev dd { margin: 0; }
+  .gallery { position: relative; width: 100%; min-width: 0; }
+  .track { position: relative; display: flex; gap: 0; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; scrollbar-width: none; border-radius: 8px; }
+  .track::-webkit-scrollbar { display: none; }
+  .slide { flex: 0 0 100%; margin: 0; scroll-snap-align: start; }
+  .slide img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); display: block; }
+  .slide { position: relative; }
+  .slide figcaption { position: absolute; left: 5px; bottom: 5px; font-size: .68rem; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: #fff; background: #0008; padding: 2px 8px; border-radius: 999px; max-width: calc(100% - 16px); }
+  .gbtn { position: absolute; top: 50%; transform: translateY(-50%); width: 34px; height: 34px; border-radius: 50%; border: 0; background: rgba(255,255,255,.14); color: #fff; font-size: 1.6rem; font-weight: 300; line-height: 1; box-shadow: none; text-shadow: 0 1px 3px rgba(0,0,0,.65), 0 0 1px rgba(0,0,0,.5); border: 1px solid rgba(255,255,255,.35); -webkit-backdrop-filter: none; backdrop-filter: none; display: grid; place-items: center; padding: 0 0 3px; }
+  .gbtn.prev { left: 4px; } .gbtn.next { right: 4px; }
+  @media (hover: hover) { .gbtn:hover { background: rgba(255,255,255,.28); } }
+  .gbtn:disabled { opacity: 0; pointer-events: none; }
+  .gcount { position: absolute; top: 5px; right: 5px; font-size: .68rem; line-height: 1.3; color: #fff; background: #0008; padding: 2px 8px; border-radius: 999px; }
+  button:focus-visible, a:focus-visible, .track:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+  footer { color: var(--muted); font-size: .78rem; }
+  @media screen and (max-width: 640px) {
+    body { font-size: 16px; }
+    .wrap { padding: 14px 16px 32px; gap: 14px; }
+    h1 { font-size: 1.4rem; }
+    .card { grid-template-columns: minmax(0, 1fr); padding: 14px; }
+    .slide img { aspect-ratio: 4 / 3; }
+    .gbtn { width: 44px; height: 44px; font-size: 1.7rem; }
+    .gbtn.prev { left: 8px; } .gbtn.next { right: 8px; }
+    .gcount { top: 8px; right: 8px; font-size: .75rem; }
+    .slide figcaption { left: 8px; bottom: 8px; font-size: .78rem; }
+    h2 { font-size: 1.2rem; }
+    .row, .note1, .hl, .more { font-size: .95rem; }
+    .chips { gap: 8px; }
+    .chip { display: inline-flex; align-items: center; min-height: 44px; padding: 6px 12px 6px 10px; font-size: .9rem; white-space: normal; }
+    .toggle { min-height: 44px; font-size: 1rem; }
+    .allbtn, .ext { width: 44px; height: 44px; }
+    .ext { margin: -10px -8px; }
+    .pc { grid-template-columns: 1fr; }
+    .rev div { grid-template-columns: 1fr; gap: 0; }
+    .gallery { max-width: none; }
+    footer { font-size: .85rem; }
+  }
+  @media print {
+    :root, :root[data-theme] { color-scheme: light; --bg:#fff; --surface:#fff; --ink:#1d2421; --muted:#5b665f; --line:#dbe4d8; --accent:#5d8a4e; --good:#1f7a4d; --good-soft:#e2f2e7; --bad:#b3261e; --bad-soft:#fcebe9; --warn:#8f5800; --warn-soft:#fcf0d9; --link:#0b5bb7; --drive:#5b3fa8; --drive-soft:#eee8fb; }
+    @page { size: A4; margin: 9mm; }
+    body { font-size: 8.8pt; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .wrap { display: block; max-width: none; padding: 0; border: 0; }
+    .wrap > * { margin-bottom: 6px; }
+    .allbtn, .toggle, .gbtn, .gcount { display: none !important; }
+    .ext { width: 16px; height: 16px; margin: 0; } .ext svg { width: 11px; height: 11px; }
+    .gallery, .slide { position: static; }
+    .card { break-inside: avoid; box-shadow: none; grid-template-columns: 80px 1fr; padding: 7px 9px; gap: 3px 10px; }
+    .card.pick { border-width: 2px; box-shadow: none; }
+    .gallery { width: 80px; }
+    .slide img { width: 80px; height: 80px; aspect-ratio: auto; }
+    .more, .more[hidden] { display: grid !important; gap: 3px; font-size: 8.5pt; }
+    .more, .more[hidden] { grid-template-columns: 1fr 1fr; column-gap: 12px; }
+    .fmt { grid-column: 1 / -1; }
+    .pc { grid-template-columns: 1fr; gap: 2px; }
+    .rev div { grid-template-columns: 1fr; gap: 0; }
+    .rev dt { font-size: 7pt; }
+    .gallery { max-width: none; }
+    .track { overflow: hidden; }
+    .slide { flex: 0 0 100%; }
+    .slide ~ .slide { display: none; }
+    .slide figcaption { display: none; }
+    .slide img { border-radius: 3px; }
+    a { text-decoration: none; }
+  }
+
+  .tbl { overflow-x: auto; -webkit-overflow-scrolling: touch; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+  .tbl table { border-collapse: collapse; width: 100%; font-size: .84rem; min-width: 640px; }
+  .tbl th, .tbl td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .tbl th { font-size: .7rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+  .tbl tr.pick td { background: var(--good-soft); }
+  .tbl tr:last-child td { border-bottom: 0; }
+  .note.info { background: var(--good-soft); border-left-color: var(--good); }
+  .note.info b { color: var(--good); }
+  .facts { margin: 0; padding-left: 1.1em; }
+  .facts li { margin: 2px 0; }
+  .uv { color: var(--warn); font-weight: 600; font-size: .8em; }
+  .rate.none { background: var(--warn-soft); color: var(--warn); }
+
+  .q { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+  .q li { border-left: 3px solid var(--line); padding: 2px 0 2px 8px; }
+  .q li.p { border-color: var(--good); } .q li.m { border-color: var(--warn); } .q li.n { border-color: var(--bad); }
+  .q .src { color: var(--muted); font-size: .8rem; }
+  .facts { margin: 0; padding-left: 1.1em; }
+  .tbl table { min-width: 560px; }
+  .tbl td.incl { min-width: 260px; font-size: .8rem; }
+  .lnk { display: inline-block; font-size: .78em; font-weight: 700; color: var(--link); background: var(--surface); border: 1px solid var(--link); border-radius: 6px; padding: 0 6px; white-space: nowrap; }
+  .score { display: inline-block; font-weight: 800; font-size: .85rem; color: var(--good); background: var(--good-soft); border-radius: 6px; padding: 0 6px; white-space: nowrap; }
+  .why { display: block; margin-top: 2px; font-size: .9em; }
+
+
+  .card { grid-template-columns: 300px minmax(0, 1fr); }
+  .slide img { aspect-ratio: 4 / 3; }
+  .gbtn { background: rgba(255,255,255,.12); }
+  .kv { margin: 0; padding-left: 1.1em; display: grid; gap: 2px; font-size: .88rem; }
+  .kv li.warn b { color: var(--warn); } .kv li.good b { color: var(--good); }
+  .site { font-size: .75rem; font-weight: 700; border: 1px solid var(--line); border-radius: 999px; padding: 0 8px; color: var(--muted); }
+  .memb { font-size: .75rem; color: var(--warn); }
+  .memb.ok { color: var(--muted); }
+  .eur { font-size: .85rem; color: var(--muted); font-weight: 600; }
+  .drive { justify-self: start; font-size: .9rem; font-weight: 700; color: var(--drive); background: var(--drive-soft); border-radius: 6px; padding: 2px 8px; }
+  .chipsrow { display: flex; flex-wrap: wrap; gap: 6px; } .spec { border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 2px 10px; font-size: .82rem; }
+  h3.sub { font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; margin: 4px 0 0; }
+  .tbl td small { color: var(--muted); }
+  @media screen and (max-width: 640px) { .card { grid-template-columns: minmax(0, 1fr); } .kv { font-size: .95rem; } }
+  .chipsrow { display:flex; flex-wrap:wrap; gap:6px; }
+  .spec { border:1px solid var(--line); background:var(--surface); border-radius:999px; padding:2px 10px; font-size:.82rem; }
+  .card .slide img { object-fit: contain; background:#fff; }
+  .lk { color: var(--link); }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="meta"><span class="eyebrow">Scout · носиделька · Польща</span><span class="mright"><span class="upd">Оновлено: 27.12.2026</span><button type="button" class="allbtn" data-all aria-label="Розгорнути всі картки" title="Розгорнути всі"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l5 5 5-5M7 13l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></span></div>
+<h1>Ергономічне носидельце з позицією обличчям уперед</h1>
+<div class="chipsrow"><span class="spec">≈7 місяців</span><span class="spec">przodem do świata</span><span class="spec">спина батьків</span><span class="spec">ціни в zł</span></div>
+<div class="note"><b>Важливо:</b> перед покупкою зваж дитину: від ваги залежить, чи можна носити обличчям уперед і як довго. Відгуків із 1–3★ є мало: по 5+5 на модель набрати не вдалося, скільки прочитано — написано в картках.</div>
+<article class="card pick" id="c1">
+<div class="gallery" data-gal><div class="track" tabindex="0" aria-label="Фото, гортай"><figure class="slide"><img src="img/ergo-2.jpg" alt="Ergobaby Omni Deluxe Mesh, фото 1" loading="lazy"></figure><figure class="slide"><img src="img/ergo-1.jpg" alt="Ergobaby Omni Deluxe Mesh, фото 2" loading="lazy"></figure><figure class="slide"><img src="img/ergo-3.jpg" alt="Ergobaby Omni Deluxe Mesh, фото 3" loading="lazy"></figure><figure class="slide"><img src="img/ergo-4.jpg" alt="Ergobaby Omni Deluxe Mesh, фото 4" loading="lazy"></figure></div><button type="button" class="gbtn prev" data-prev aria-label="Попереднє фото">‹</button><button type="button" class="gbtn next" data-next aria-label="Наступне фото">›</button><span class="gcount">1 / 4</span></div>
+<div class="body"><div class="top"><span class="rank">1</span><span class="badge">Мій вибір</span><h2>Ergobaby Omni Deluxe Mesh</h2><a class="ext" href="https://babysling.pl/pl/ergobaby-omni-deluxe/8013-ergobaby-omni-deluxe-mesh-natural-beige-1220000209954.html" aria-label="Відкрити: Купити: babysling.pl (Natural Beige)" title="Купити: babysling.pl (Natural Beige)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="price">801 zł (зі знижки 942 zł)</span><span>babysling.pl (склад у Вільнюсі)</span></div>
+<div class="row"><span class="rate none">відгуків саме про Deluxe не читав</span></div>
+<div class="hl good">Магазин обіцяє 30–31.12 (FedEx, безкоштовно) для кольорів Natural Beige, Soft Olive, Pearl Grey</div>
+<p class="note1">Найкращий запас на виріст і підтримка спини для батьків. Вибір зроблено за конструкцією, а не за відгуками.</p>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Пояс на стегнах і підтримка попереку</li><li>Сітка, регульована ширина сидіння</li><li>4 позиції, 3,2–20,4 кг</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Мало перевірених відгуків</li><li>Пряжки й лямки треба навчитися підганяти</li><li>Дорожче за Tula й Mini</li></ul></div></div></div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="c1-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="c1-more" hidden><ul class="facts"><li>Магазин: позиції «живіт до живота», «до світу», на стегні, на спині; від народження до 4 років.</li><li>Обличчям уперед: для попередніх моделей Omni виробник дозволяє 6,4–13,6 кг і лише коли дитина впевнено тримає голову (≈5–6 міс). Для Deluxe перевір інструкцію.</li><li>Підтверджень IHDI саме для Deluxe я не перевірив.</li><li>Магазин сам попереджає, що через свята доставка може затриматися. Чорний колір: 14–15.01.</li><li>Дешевша сестра: Omni Dream (бавовна, тепліша) 745 zł, доставка 14–15.01.</li></ul><dl class="rev"><div><dt>Середні (≈3★)</dt><dd>Про Deluxe нічого не знайшов.</dd></div><div><dt>Погані (1–2★)</dt><dd>Про старшу Omni 360 прочитав 5–6 негативних (переважно 5–8 років, оцінки біля тексту не видно): важко одягати самому й дістати задню пряжку, синіли стопи, сповзав регулятор сидіння, завелике для худорлявих.</dd></div></dl><ul class="facts"><li><a class="lk" href="https://babysling.pl/pl/ergobaby-omni-deluxe/8013-ergobaby-omni-deluxe-mesh-natural-beige-1220000209954.html">Купити: babysling.pl (Natural Beige)</a></li><li><a class="lk" href="https://babysling.pl/pl/31-ergobaby-omni-dream">Omni Dream на babysling.pl</a></li><li><a class="lk" href="https://www.productreview.com.au/listings/ergobaby-all-position-omni-360-carrier">Відгуки про Omni 360</a></li></ul></div>
+</article><article class="card" id="c2">
+<div class="gallery" data-gal><div class="track" tabindex="0" aria-label="Фото, гортай"><figure class="slide"><img src="img/harm-1.webp" alt="BabyBjörn Harmony 3D Mesh, фото 1" loading="lazy"></figure><figure class="slide"><img src="img/harm-2.webp" alt="BabyBjörn Harmony 3D Mesh, фото 2" loading="lazy"></figure><figure class="slide"><img src="img/harm-3.webp" alt="BabyBjörn Harmony 3D Mesh, фото 3" loading="lazy"></figure></div><button type="button" class="gbtn prev" data-prev aria-label="Попереднє фото">‹</button><button type="button" class="gbtn next" data-next aria-label="Наступне фото">›</button><span class="gcount">1 / 3</span></div>
+<div class="body"><div class="top"><span class="rank">2</span><h2>BabyBjörn Harmony 3D Mesh</h2><a class="ext" href="https://www.okazje.info.pl/szukaj/babybjorn-nosidelko-harmony-3d-mesh-srebrny/ceny.html" aria-label="Відкрити: Ціна: okazje.info.pl → Empik" title="Ціна: okazje.info.pl → Empik"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="price">899,99 zł</span><span>Empik (за okazje.info.pl)</span></div>
+<div class="row"><span class="rate good"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:96%">★★★★★</span></span><b>4,8/5</b> · 320 відгуків на Babylist</span></div>
+<div class="hl good">Okazje: відправлення за 1 день, доставка безкоштовна. Дату в Краків не перевірено</div>
+<p class="note1">Найзручніший із BabyBjörn для спини. Головна альтернатива першому місцю, якщо важливіші відгуки.</p>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Пояс і м’яка підтримка спини</li><li>Дихаюча 3D-сітка</li><li>Заява IHDI на сайті BabyBjörn</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Найдорожче</li><li>До 15 кг</li><li>Були скарги на тиск на ніжки</li></ul></div></div></div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="c2-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="c2-more" hidden><ul class="facts"><li>Інструкція: 3,2–15 кг, 53–100 см. Обличчям уперед: коли сам тримає голову (≈5 міс), приблизно до 15 місяців і до 12 кг.</li><li>Прочитано 4 відгуки на 3★ і 3 на 1–2★ (більше не було доступно).</li><li>Лямки не перехрещуються на спині.</li></ul><dl class="rev"><div><dt>Середні (≈3★)</dt><dd>Незручно застібати, великий у сумці, дорогий; скарги на посадку ніжок.</dd></div><div><dt>Погані (1–2★)</dt><dd>Найчастіше: сині чи червоні ніжки й тугі отвори (≈4–5 з 8 прочитаних); один синець від блискавки. Перевір отвори для ніжок після 10 хвилин.</dd></div></dl><ul class="facts"><li><a class="lk" href="https://www.okazje.info.pl/szukaj/babybjorn-nosidelko-harmony-3d-mesh-srebrny/ceny.html">Ціна: okazje.info.pl → Empik</a></li><li><a class="lk" href="https://www.tanga.com/deals/6a497fa7fe81/babybjorn-carrier-harmony-in-3d-mesh-silver/reviews?rating=3">Відгуки: Tanga, 3★</a></li><li><a class="lk" href="https://www.babybjorn.com/about/position-statement-from-international-hip-dysplasia-institute/">Заява IHDI</a></li></ul></div>
+</article><article class="card" id="c3">
+<div class="gallery" data-gal><div class="track" tabindex="0" aria-label="Фото, гортай"><figure class="slide"><img src="img/tula-1.jpg" alt="Tula Explore, фото 1" loading="lazy"></figure><figure class="slide"><img src="img/tula-2.jpg" alt="Tula Explore, фото 2" loading="lazy"></figure><figure class="slide"><img src="img/tula-3.jpg" alt="Tula Explore, фото 3" loading="lazy"></figure></div><button type="button" class="gbtn prev" data-prev aria-label="Попереднє фото">‹</button><button type="button" class="gbtn next" data-next aria-label="Наступне фото">›</button><span class="gcount">1 / 3</span></div>
+<div class="body"><div class="top"><span class="rank">3</span><h2>Tula Explore</h2><a class="ext" href="https://babysling.pl/pl/147-tula-explore" aria-label="Відкрити: babysling.pl" title="babysling.pl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="price">578 zł (зі знижки 770 zł)</span><span>babysling.pl</span></div>
+<div class="row"><span class="rate good"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:92%">★★★★★</span></span><b>4,6/5</b> · 1097 відгуків на Babylist</span></div>
+<div class="hl good">Доставка 14–15.01</div>
+<p class="note1">Гарна ергономіка дешевше, але обличчям уперед недовго.</p>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Пояс на стегнах</li><li>Регульоване сидіння</li><li>Дешевша за обидві преміальні</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Уперед лише до 10 кг</li><li>Чекати до середини січня</li><li>Погані відгуки прочитати не вдалося</li></ul></div></div></div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="c3-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="c3-more" hidden><ul class="facts"><li>Інструкція: 3,2–20,4 кг; обличчям уперед 6,4–10 кг, 5–12 місяців.</li><li>Показано принти з каталогу; наявність залежить від принта.</li><li>Babylist: 35 відгуків на 3★, 27 на 2★, 37 на 1★, але тексти були недоступні.</li></ul><dl class="rev"><div><dt>Середні (≈3★)</dt><dd>Тексти не прочитані.</dd></div><div><dt>Погані (1–2★)</dt><dd>Тексти не прочитані. З оглядів: складно регулювати самому, велика для дрібних немовлят.</dd></div></dl><ul class="facts"><li><a class="lk" href="https://babysling.pl/pl/147-tula-explore">babysling.pl</a></li><li><a class="lk" href="https://cdn.shopify.com/s/files/1/0115/0582/files/Explore_IM-ForWeb.pdf">Інструкція</a></li></ul></div>
+</article><article class="card" id="c4">
+<div class="gallery" data-gal><div class="track" tabindex="0" aria-label="Фото, гортай"><figure class="slide"><img src="img/lio-1.jpg" alt="Lionelo Margareet Air, фото 1" loading="lazy"></figure><figure class="slide"><img src="img/lio-2.jpg" alt="Lionelo Margareet Air, фото 2" loading="lazy"></figure><figure class="slide"><img src="img/lio-3.jpg" alt="Lionelo Margareet Air, фото 3" loading="lazy"></figure><figure class="slide"><img src="img/lio-4.jpg" alt="Lionelo Margareet Air, фото 4" loading="lazy"></figure></div><button type="button" class="gbtn prev" data-prev aria-label="Попереднє фото">‹</button><button type="button" class="gbtn next" data-next aria-label="Наступне фото">›</button><span class="gcount">1 / 4</span></div>
+<div class="body"><div class="top"><span class="rank">4</span><h2>Lionelo Margareet Air</h2><a class="ext" href="https://www.smyk.com/pl/pl/p/lionelo-margareet-air-nosidelko-ergonomiczne-beige-4m-i8206622" aria-label="Відкрити: Картка на Smyk" title="Картка на Smyk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="price">179 zł</span><span>Smyk (онлайн)</span></div>
+<div class="row"><span class="rate none">відгуків не знайшов</span></div>
+<div class="hl good">Прогноз доставки 29–30.12, «останні штуки»</div>
+<p class="note1">Бюджетний варіант, але уперед лише якщо дитина вже важить 7,8 кг.</p>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>У 4–5 разів дешевше</li><li>Пояс на стегнах, сітка</li><li>До 20 кг</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Уперед: від 6 міс і від 7,8 кг</li><li>Немає відгуків покупців</li><li>Простіша підгонка</li></ul></div></div></div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="c4-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="c4-more" hidden><ul class="facts"><li>Інструкція: загалом від 4 місяців і 5,5 кг; обличчям уперед від 6 місяців і 7,8 кг, голова тримається рівно.</li><li>Заяви продавців про IHDI я не підтвердив.</li><li>У краківських магазинах Smyk залишків не показано.</li></ul><dl class="rev"><div><dt>Середні (≈3★)</dt><dd>Немає.</dd></div><div><dt>Погані (1–2★)</dt><dd>Немає.</dd></div></dl><ul class="facts"><li><a class="lk" href="https://www.smyk.com/pl/pl/p/lionelo-margareet-air-nosidelko-ergonomiczne-beige-4m-i8206622">Картка на Smyk</a></li><li><a class="lk" href="https://www.mediaexpert.pl/products/files/97/9753342/instrukcja-LIONELO-Margareet-Air.pdf">Інструкція</a></li></ul></div>
+</article><article class="card" id="c5">
+<div class="gallery" data-gal><div class="track" tabindex="0" aria-label="Фото, гортай"><figure class="slide"><img src="img/mini-1.jpg" alt="BabyBjörn Mini 3D Mesh, фото 1" loading="lazy"></figure><figure class="slide"><img src="img/mini-2.jpg" alt="BabyBjörn Mini 3D Mesh, фото 2" loading="lazy"></figure><figure class="slide"><img src="img/mini-3.jpg" alt="BabyBjörn Mini 3D Mesh, фото 3" loading="lazy"></figure><figure class="slide"><img src="img/mini-4.jpg" alt="BabyBjörn Mini 3D Mesh, фото 4" loading="lazy"></figure></div><button type="button" class="gbtn prev" data-prev aria-label="Попереднє фото">‹</button><button type="button" class="gbtn next" data-next aria-label="Наступне фото">›</button><span class="gcount">1 / 4</span></div>
+<div class="body"><div class="top"><span class="rank">5</span><h2>BabyBjörn Mini 3D Mesh</h2><a class="ext" href="https://www.smyk.com/pl/pl/p/babybjrn-mini-3d-mesh-nosidelko-szare-i6684476" aria-label="Відкрити: Картка на Smyk" title="Картка на Smyk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="price">395 zł</span><span>Smyk (продавець Scandinavian Baby)</span></div>
+<div class="row"><span class="rate good"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:94%">★★★★★</span></span><b>4,7/5</b> · 653 відгуків на Babylist</span></div>
+<div class="hl good">Smyk: 8–11.01. Швидше: ≈519 zł, відправлення за 1 день (okazje.info.pl)</div>
+<p class="note1">Для 7-місячної дитини це вже пізно: немає пояса і ліміт 11 кг.</p>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Дуже просте одягання</li><li>Легке й дихає</li><li>Заява IHDI на сайті BabyBjörn</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Немає пояса: вага на плечах</li><li>Лише 3,2–11 кг</li><li>Вузьке сидіння для більших дітей</li></ul></div></div></div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="c5-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="c5-more" hidden><ul class="facts"><li>Інструкція: 3,2–11 кг, від 53 см; обличчям до себе щонайменше до 5 місяців і поки не тримає голову.</li><li>Прочитано ≈10 відгуків на 3★ і ≈10 на 1★; відгуків на 2★ не бачив.</li><li>Носіння на спині немає.</li></ul><dl class="rev"><div><dt>Середні (≈3★)</dt><dd>Болять плечі й спина, коли дитина росте; дитина впирається в застібку.</dd></div><div><dt>Погані (1–2★)</dt><dd>Переважає біль у спині без пояса; поодинокі: зламана кліпса, подразнення від тканини.</dd></div></dl><ul class="facts"><li><a class="lk" href="https://www.smyk.com/pl/pl/p/babybjrn-mini-3d-mesh-nosidelko-szare-i6684476">Картка на Smyk</a></li><li><a class="lk" href="https://www.okazje.info.pl/szukaj/babybjorn-mini-3d-mesh-nosidelko-szary/ceny.html">Швидша ціна: okazje.info.pl</a></li><li><a class="lk" href="https://www.tanga.com/deals/041e2761c0f9/babybjorn-baby-carrier-mini-newborn-hands-free-adjustable-support-black/reviews?rating=1">Відгуки: Tanga, 1★</a></li></ul></div>
+</article>
+<h2>Порівняння</h2><div class="tbl" tabindex="0"><table><tr><th>Модель</th><th>Обличчям уперед</th><th>Вага загалом</th><th>Пояс</th><th>Дихання</th><th>Стегна</th></tr><tr class="pick"><td>Ergobaby Omni</td><td>6,4–13,6 кг, ≈5–6 міс*</td><td>3,2–20,4 кг</td><td>так + поперек</td><td>сітка</td><td>M-позиція, ширина регулюється; IHDI не перевірено</td></tr><tr><td>BB Harmony</td><td>≈5–15 міс, до 12 кг</td><td>3,2–15 кг</td><td>так</td><td>3D-сітка</td><td>заява IHDI від BabyBjörn</td></tr><tr><td>Tula Explore</td><td>5–12 міс, 6,4–10 кг</td><td>3,2–20,4 кг</td><td>так</td><td>є сітчаста версія</td><td>регульоване сидіння; IHDI не перевірено</td></tr><tr><td>Lionelo Margareet Air</td><td>від 6 міс і 7,8 кг</td><td>5,5–20 кг</td><td>так</td><td>сітка</td><td>IHDI не перевірено</td></tr><tr><td>BB Mini</td><td>від ≈5 міс, до 11 кг</td><td>3,2–11 кг</td><td>ні</td><td>3D-сітка</td><td>заява IHDI від BabyBjörn</td></tr></table></div><p class="note1">* За попередніми моделями Omni; для Deluxe перевір інструкцію.</p><p class="note1"><b>Як носити обличчям уперед:</b> тільки коли дитина не спить і впевнено тримає голову, короткими проміжками; стегна мають бути підтримані, а не звисати на промежині. Обличчям до батьків M-позиція («жабка», коліна вище попи) виходить краще.</p>
+<footer>Перевірено 27.12.2026: babysling.pl, smyk.com, okazje.info.pl, інструкції виробників, відгуки Tanga, Babylist, Nordstrom, productreview.com.au. Ціни й строки можуть змінитися. Allegro, Ceneo, Amazon не віддали даних (перевірка на ботів). Самовивіз чи примірку в Кракові не підтверджено. Не увійшли: Ergobaby Omni Breeze (≈1160 zł і вище, ненадійні дані про ціну), Infantino (скарги на біль у спині після ≈7 кг), Chicco Skin Fit / Easy Fit (обмеження 9 кг, уперед у Skin Fit не підтверджено), Kinderkraft (позицію вперед не підтверджено).</footer>
+</div>
+<script>(function () {
+  function setOpen(btn, open) {
+    var more = document.getElementById(btn.getAttribute('aria-controls'));
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    more.hidden = !open;
+  }
+  document.querySelectorAll('.toggle').forEach(function (btn) {
+    btn.addEventListener('click', function () { setOpen(btn, btn.getAttribute('aria-expanded') !== 'true'); });
+  });
+  var all = document.querySelector('[data-all]');
+  if (all) all.addEventListener('click', function () {
+    var btns = document.querySelectorAll('.toggle');
+    var open = [].some.call(btns, function (b) { return b.getAttribute('aria-expanded') !== 'true'; });
+    btns.forEach(function (b) { setOpen(b, open); });
+    all.setAttribute('aria-pressed', open ? 'true' : 'false'); all.setAttribute('aria-label', open ? 'Згорнути всі картки' : 'Розгорнути всі картки'); all.title = open ? 'Згорнути всі' : 'Розгорнути всі';
+  });
+  document.querySelectorAll('[data-gal]').forEach(function (g) {
+    var track = g.querySelector('.track'), slides = track.children, prev = g.querySelector('[data-prev]'), next = g.querySelector('[data-next]'), count = g.querySelector('.gcount'), cur = 0;
+    function show(i) { cur = i; count.textContent = (i + 1) + ' / ' + slides.length; prev.disabled = i === 0; next.disabled = i === slides.length - 1; }
+    // Snap index from scroll position, so a finger swipe updates the counter too.
+    function fromScroll() { var best = 0, d = Infinity; for (var i = 0; i < slides.length; i++) { var x = Math.abs(slides[i].offsetLeft - track.scrollLeft); if (x < d) { d = x; best = i; } } show(best); }
+    function go(step) { var i = Math.max(0, Math.min(slides.length - 1, cur + step)); show(i); track.scrollTo({ left: slides[i].offsetLeft, behavior: 'smooth' }); }
+    prev.addEventListener('click', function () { go(-1); });
+    next.addEventListener('click', function () { go(1); });
+    track.addEventListener('keydown', function (e) { if (e.key === 'ArrowRight') { e.preventDefault(); go(1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); } });
+    var t; track.addEventListener('scroll', function () { clearTimeout(t); t = setTimeout(fromScroll, 120); }, { passive: true });
+    show(0);
+  });
+  window.addEventListener('beforeprint', function () { document.querySelectorAll('.more').forEach(function (m) { m.hidden = false; }); });
+})();
+</script>
+</body>
+</html>
