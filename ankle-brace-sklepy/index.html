@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Де замовити два ортези McDavid</title>
+<style>  :root { --bg:#f2f6ef; --surface:#fff; --ink:#1d2421; --muted:#5b665f; --line:#dbe4d8; --accent:#5d8a4e; --amber:#a86f12; --good:#1f7a4d; --good-soft:#e2f2e7; --bad:#b3261e; --bad-soft:#fcebe9; --warn:#8f5800; --warn-soft:#fcf0d9; --link:#0b5bb7; --drive:#5b3fa8; --drive-soft:#eee8fb; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { color-scheme: dark; --bg:#141815; --surface:#1c211d; --ink:#e7ece8; --muted:#9faba3; --line:#2d3530; --accent:#8fbf7d; --amber:#e8b04a; --good:#62cf95; --good-soft:#15291f; --bad:#ff8a80; --bad-soft:#3a1714; --warn:#f0b03c; --warn-soft:#2f2410; --link:#7db4ff; --drive:#c4b2ff; --drive-soft:#272040; } }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { background: var(--bg); color: var(--ink); font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; margin: 0; }
+  img { max-width: 100%; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 20px 16px 40px; display: grid; gap: 12px; border-top: 4px solid var(--accent); }
+  .meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; }
+  .eyebrow { font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); font-weight: 600; }
+  .upd { font-size: .8rem; color: var(--accent); font-weight: 600; }
+  h1 { font-size: 1.6rem; line-height: 1.15; margin: 0; }
+  .note { background: var(--warn-soft); border-left: 3px solid var(--warn); padding: 8px 12px; border-radius: 4px; font-size: .9rem; }
+  .note b { color: var(--warn); }
+    button { font: inherit; cursor: pointer; }
+  .mright { display: inline-flex; align-items: center; gap: 8px; }
+  .allbtn { display: inline-grid; place-items: center; width: 30px; height: 30px; padding: 0; background: var(--surface); color: var(--link); border: 1px solid var(--line); border-radius: 8px; }
+  .allbtn svg { width: 18px; height: 18px; transition: transform .2s; }
+  .allbtn[aria-pressed="true"] svg { transform: rotate(180deg); }
+  .ext { display: inline-grid; place-items: center; width: 30px; height: 30px; margin: -6px -4px; color: var(--link); border-radius: 8px; align-self: center; }
+  .ext svg { width: 17px; height: 17px; }
+  .ext:hover { background: var(--good-soft); }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 6px 12px; align-items: start; }
+  .card.pick { border-color: var(--good); box-shadow: 0 0 0 1px var(--good); }
+  .body { display: grid; gap: 5px; min-width: 0; overflow-wrap: anywhere; }
+  .top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+  .rank { font-weight: 800; color: var(--amber); font-size: 1.25rem; }
+  h2 { font-size: 1.1rem; margin: 0; }
+  .badge { background: var(--good-soft); color: var(--good); border-radius: 999px; padding: 1px 9px; font-size: .75rem; font-weight: 700; }
+  .badge.lowb { background: var(--warn-soft); color: var(--warn); }
+  .row { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; font-size: .9rem; }
+  .price { font-weight: 700; font-size: 1rem; }
+  .rate { display: inline-flex; gap: 6px; align-items: center; padding: 1px 8px; border-radius: 6px; font-size: .85rem; }
+  .rate.good { background: var(--good-soft); } .rate.mid { background: var(--warn-soft); }
+  .stars { position: relative; display: inline-block; color: #d6d0bf; letter-spacing: 1px; line-height: 1; white-space: nowrap; flex-shrink: 0; } .rate b { white-space: nowrap; flex-shrink: 0; }
+  .s-fill { position: absolute; left: 0; top: 0; overflow: hidden; white-space: nowrap; color: #e0a100; }
+  .note1 { margin: 0; font-size: .88rem; color: var(--muted); }
+  .hl { font-size: .86rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; }
+  .hl.bad { color: var(--bad); background: var(--bad-soft); } .hl.bad::before { content: "▼ "; }
+  .hl.good { color: var(--good); background: var(--good-soft); } .hl.good::before { content: "▲ "; }
+  .chips { display: flex; flex-wrap: wrap; gap: 4px; }
+  .chip { border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px 1px 5px; font-size: .8rem; white-space: nowrap; color: var(--ink); text-decoration: none; background: var(--surface); }
+  .chip::after { content: " ↗"; color: var(--link); font-size: .75em; }
+  .dot { display: inline-block; width: .75em; height: .75em; border-radius: 50%; margin-right: 4px; vertical-align: -1px; border: 1px solid #0003; }
+  .go { font-weight: 600; font-size: .85rem; color: var(--link); text-decoration: none; }
+  .toggle { grid-column: 1 / -1; display: flex; align-items: center; justify-content: center; gap: 4px; width: 100%; min-height: 36px; margin-top: 4px; padding: 5px 14px; background: var(--bg); color: var(--link); border: 1px solid var(--line); border-radius: 8px; font-weight: 600; font-size: .88rem; }
+  .toggle:hover { border-color: var(--link); }
+  .toggle .t-close, .toggle[aria-expanded="true"] .t-open { display: none; }
+  .toggle[aria-expanded="true"] .t-close { display: inline; }
+  .chev { display: inline-grid; place-items: center; }
+  .chev svg { width: 22px; height: 22px; transition: transform .2s; }
+  .toggle[aria-expanded="true"] .chev svg { transform: rotate(180deg); }
+  .more { grid-column: 1 / -1; display: grid; gap: 8px; font-size: .88rem; min-width: 0; }
+  .more[hidden] { display: none; }
+  .fmt { margin: 0; }
+  .pc { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 16px; }
+  .pc h3 { font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; margin: 0 0 2px; }
+  .pc .plus { color: var(--good); } .pc .minus { color: var(--bad); }
+  .pc ul { margin: 0; padding-left: 1.1em; }
+  .rev { margin: 0; display: grid; gap: 4px; }
+  .rev div { display: grid; grid-template-columns: 8.5em 1fr; gap: 8px; }
+  .rev dt { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 700; padding-top: .15em; }
+  .rev dd { margin: 0; }
+  .gallery { position: relative; width: 100%; min-width: 0; }
+  .track { position: relative; display: flex; gap: 0; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; scrollbar-width: none; border-radius: 8px; }
+  .track::-webkit-scrollbar { display: none; }
+  .slide { flex: 0 0 100%; margin: 0; scroll-snap-align: start; }
+  .slide img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); display: block; }
+  .slide { position: relative; }
+  .slide figcaption { position: absolute; left: 5px; bottom: 5px; font-size: .68rem; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: #fff; background: #0008; padding: 2px 8px; border-radius: 999px; max-width: calc(100% - 16px); }
+  .gbtn { position: absolute; top: 50%; transform: translateY(-50%); width: 34px; height: 34px; border-radius: 50%; border: 0; background: rgba(255,255,255,.14); color: #fff; font-size: 1.6rem; font-weight: 300; line-height: 1; box-shadow: none; text-shadow: 0 1px 3px rgba(0,0,0,.65), 0 0 1px rgba(0,0,0,.5); border: 1px solid rgba(255,255,255,.35); -webkit-backdrop-filter: none; backdrop-filter: none; display: grid; place-items: center; padding: 0 0 3px; }
+  .gbtn.prev { left: 4px; } .gbtn.next { right: 4px; }
+  @media (hover: hover) { .gbtn:hover { background: rgba(255,255,255,.28); } }
+  .gbtn:disabled { opacity: 0; pointer-events: none; }
+  .gcount { position: absolute; top: 5px; right: 5px; font-size: .68rem; line-height: 1.3; color: #fff; background: #0008; padding: 2px 8px; border-radius: 999px; }
+  button:focus-visible, a:focus-visible, .track:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+  footer { color: var(--muted); font-size: .78rem; }
+  @media screen and (max-width: 640px) {
+    body { font-size: 16px; }
+    .wrap { padding: 14px 16px 32px; gap: 14px; }
+    h1 { font-size: 1.4rem; }
+    .card { grid-template-columns: minmax(0, 1fr); padding: 14px; }
+    .slide img { aspect-ratio: 4 / 3; }
+    .gbtn { width: 44px; height: 44px; font-size: 1.7rem; }
+    .gbtn.prev { left: 8px; } .gbtn.next { right: 8px; }
+    .gcount { top: 8px; right: 8px; font-size: .75rem; }
+    .slide figcaption { left: 8px; bottom: 8px; font-size: .78rem; }
+    h2 { font-size: 1.2rem; }
+    .row, .note1, .hl, .more { font-size: .95rem; }
+    .chips { gap: 8px; }
+    .chip { display: inline-flex; align-items: center; min-height: 44px; padding: 6px 12px 6px 10px; font-size: .9rem; white-space: normal; }
+    .toggle { min-height: 44px; font-size: 1rem; }
+    .allbtn, .ext { width: 44px; height: 44px; }
+    .ext { margin: -10px -8px; }
+    .pc { grid-template-columns: 1fr; }
+    .rev div { grid-template-columns: 1fr; gap: 0; }
+    .gallery { max-width: none; }
+    footer { font-size: .85rem; }
+  }
+  @media print {
+    :root, :root[data-theme] { color-scheme: light; --bg:#fff; --surface:#fff; --ink:#1d2421; --muted:#5b665f; --line:#dbe4d8; --accent:#5d8a4e; --good:#1f7a4d; --good-soft:#e2f2e7; --bad:#b3261e; --bad-soft:#fcebe9; --warn:#8f5800; --warn-soft:#fcf0d9; --link:#0b5bb7; --drive:#5b3fa8; --drive-soft:#eee8fb; }
+    @page { size: A4; margin: 9mm; }
+    body { font-size: 8.8pt; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .wrap { display: block; max-width: none; padding: 0; border: 0; }
+    .wrap > * { margin-bottom: 6px; }
+    .allbtn, .toggle, .gbtn, .gcount { display: none !important; }
+    .ext { width: 16px; height: 16px; margin: 0; } .ext svg { width: 11px; height: 11px; }
+    .gallery, .slide { position: static; }
+    .card { break-inside: avoid; box-shadow: none; grid-template-columns: 80px 1fr; padding: 7px 9px; gap: 3px 10px; }
+    .card.pick { border-width: 2px; box-shadow: none; }
+    .gallery { width: 80px; }
+    .slide img { width: 80px; height: 80px; aspect-ratio: auto; }
+    .more, .more[hidden] { display: grid !important; gap: 3px; font-size: 8.5pt; }
+    .more, .more[hidden] { grid-template-columns: 1fr 1fr; column-gap: 12px; }
+    .fmt { grid-column: 1 / -1; }
+    .pc { grid-template-columns: 1fr; gap: 2px; }
+    .rev div { grid-template-columns: 1fr; gap: 0; }
+    .rev dt { font-size: 7pt; }
+    .gallery { max-width: none; }
+    .track { overflow: hidden; }
+    .slide { flex: 0 0 100%; }
+    .slide ~ .slide { display: none; }
+    .slide figcaption { display: none; }
+    .slide img { border-radius: 3px; }
+    a { text-decoration: none; }
+  }
+
+  .tbl { overflow-x: auto; -webkit-overflow-scrolling: touch; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+  .tbl table { border-collapse: collapse; width: 100%; font-size: .84rem; min-width: 640px; }
+  .tbl th, .tbl td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .tbl th { font-size: .7rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+  .tbl tr.pick td { background: var(--good-soft); }
+  .tbl tr:last-child td { border-bottom: 0; }
+  .note.info { background: var(--good-soft); border-left-color: var(--good); }
+  .note.info b { color: var(--good); }
+  .facts { margin: 0; padding-left: 1.1em; }
+  .facts li { margin: 2px 0; }
+  .uv { color: var(--warn); font-weight: 600; font-size: .8em; }
+  .rate.none { background: var(--warn-soft); color: var(--warn); }
+
+  .q { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+  .q li { border-left: 3px solid var(--line); padding: 2px 0 2px 8px; }
+  .q li.p { border-color: var(--good); } .q li.m { border-color: var(--warn); } .q li.n { border-color: var(--bad); }
+  .q .src { color: var(--muted); font-size: .8rem; }
+  .facts { margin: 0; padding-left: 1.1em; }
+  .tbl table { min-width: 560px; }
+  .tbl td.incl { min-width: 260px; font-size: .8rem; }
+  .lnk { display: inline-block; font-size: .78em; font-weight: 700; color: var(--link); background: var(--surface); border: 1px solid var(--link); border-radius: 6px; padding: 0 6px; white-space: nowrap; }
+  .score { display: inline-block; font-weight: 800; font-size: .85rem; color: var(--good); background: var(--good-soft); border-radius: 6px; padding: 0 6px; white-space: nowrap; }
+  .why { display: block; margin-top: 2px; font-size: .9em; }
+
+
+  .card { grid-template-columns: 300px minmax(0, 1fr); }
+  .slide img { aspect-ratio: 4 / 3; }
+  .gbtn { background: rgba(255,255,255,.12); }
+  .kv { margin: 0; padding-left: 1.1em; display: grid; gap: 2px; font-size: .88rem; }
+  .kv li.warn b { color: var(--warn); } .kv li.good b { color: var(--good); }
+  .site { font-size: .75rem; font-weight: 700; border: 1px solid var(--line); border-radius: 999px; padding: 0 8px; color: var(--muted); }
+  .memb { font-size: .75rem; color: var(--warn); }
+  .memb.ok { color: var(--muted); }
+  .eur { font-size: .85rem; color: var(--muted); font-weight: 600; }
+  .drive { justify-self: start; font-size: .9rem; font-weight: 700; color: var(--drive); background: var(--drive-soft); border-radius: 6px; padding: 2px 8px; }
+  .chipsrow { display: flex; flex-wrap: wrap; gap: 6px; } .spec { border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 2px 10px; font-size: .82rem; }
+  h3.sub { font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; margin: 4px 0 0; }
+  .tbl td small { color: var(--muted); }
+  @media screen and (max-width: 640px) { .card { grid-template-columns: minmax(0, 1fr); } .kv { font-size: .95rem; } }
+  .chipsrow { display:flex; flex-wrap:wrap; gap:6px; }
+  .spec { border:1px solid var(--line); background:var(--surface); border-radius:999px; padding:2px 10px; font-size:.82rem; }
+  .card .slide img { object-fit: contain; background:#fff; }
+  .lk { color: var(--link); }
+  .fwd { border:1px solid var(--line); border-left:3px solid var(--link); border-radius:6px; padding:6px 10px; font-size:.9rem; }
+
+  .tbl { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+  .tbl table { border-collapse: collapse; width: 100%; min-width: 0; font-size: .85rem; }
+  .tbl th, .tbl td { padding: 6px 6px; border-bottom: 1px solid var(--line); text-align: center; }
+  .tbl th:first-child, .tbl td:first-child { text-align: left; font-weight: 700; }
+  .sec { font-size: 1.1rem; margin: 8px 0 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="meta"><span class="eyebrow">Scout · ортези · Краків</span><span class="mright"><span class="upd">Оновлено: 28.12.2026</span><button type="button" class="allbtn" data-all aria-label="Розгорнути всі картки" title="Розгорнути всі"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l5 5 5-5M7 13l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></span></div>
+<h1>Два ортези на примірку: де замовити й один повернути</h1>
+<div class="chipsrow"><span class="spec">EU 44</span><span class="spec">195 — M</span><span class="spec">Stealth 3+ — L</span><span class="spec">Краків</span></div>
+<div class="note"><b>Stealth Cleat 3+ бери L, не M.</b> За <a class="lk" href="https://cdn.blazimg.com/wysiwyg/brands/size_grids/mc_david.pdf">таблицею McDavid</a> M — це EU 41–42,5, L — 42,5–45. Перевір щиколотку (стоячи, на 2,5 см вище внутрішньої кісточки): L 22,9–24,1 см, менше 22,9 см — тоді M. McDavid 195 на EU 44: M (42,5–44,5).</div>
+<article class="card pick" id="c1">
+<div class="gallery" data-gal><div class="track" tabindex="0" aria-label="Фото, гортай"><figure class="slide"><img src="img/m195-1.jpg" alt="195 з amazon.pl + Stealth L з varuste.net, фото 1" loading="lazy"></figure><figure class="slide"><img src="img/stealth-1.jpg" alt="195 з amazon.pl + Stealth L з varuste.net, фото 2" loading="lazy"></figure><figure class="slide"><img src="img/m195-2.jpg" alt="195 з amazon.pl + Stealth L з varuste.net, фото 3" loading="lazy"></figure><figure class="slide"><img src="img/stealth-3.jpg" alt="195 з amazon.pl + Stealth L з varuste.net, фото 4" loading="lazy"></figure></div><button type="button" class="gbtn prev" data-prev aria-label="Попереднє фото">‹</button><button type="button" class="gbtn next" data-next aria-label="Наступне фото">›</button><span class="gcount">1 / 4</span></div>
+<div class="body"><div class="top"><span class="rank">1</span><span class="badge">Мій вибір</span><h2>195 з amazon.pl + Stealth L з varuste.net</h2><a class="ext" href="https://varuste.net/pl/p108301/mcdavid-stealth-cleat-ankle-brace-4314" aria-label="Відкрити: varuste.net" title="varuste.net"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="price">339,77 zł + доставка з Фінляндії</span><span>2 посилки; доставку Varuste в Польщу покаже кошик</span></div>
+<div class="row"><span class="rate good"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:90%">★★★★★</span></span><b>4,5/5</b> · 195: ≈12,6 тис. оцінок, amazon.pl</span><span class="rate good"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:86%">★★★★★</span></span><b>4,3/5</b> · Stealth: 6, varuste.net</span></div>
+<div class="hl good">195 уже 30.12, Stealth ≈4–14.01. Повернення: 30 днів (Amazon) і 60 днів (Varuste)</div>
+<p class="note1">Найдешевша пара. Stealth коштує 37,43 € (≈166 zł); акція закінчується приблизно 31.12, далі 49,90 €.</p>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Stealth на ≈100 zł дешевший за handball-store, навіть без урахування доставки</li><li>Розмір L є на складі, відправка «одразу»</li><li>60 днів на повернення Stealth</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Ціна доставки в Польщу невідома</li><li>Повернення Stealth у Фінляндію за твій кошт</li><li>Два замовлення</li></ul></div></div></div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="c1-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="c1-more" hidden><dl class="rev"><div><dt>Доставка Stealth</dt><dd>Обробка 1–3 робочі дні + 3–8 днів за кордон (дані магазину). Дата ≈4–14.01 — моя оцінка.</dd></div><div><dt>Повернення Stealth</dt><dd>60 днів, гроші протягом 14 днів після отримання. За межами Фінляндії пересилку платиш ти, ціну етикетки не знайшов. Якщо повертаєш усе замовлення, вертають і стандартну доставку.</dd></div><div><dt>Повернення 195</dt><dd>30 днів із доставки, повне відшкодування. Зазвичай Amazon дає безкоштовну етикетку (InPost), але цього я не підтвердив: перевір у «Zwróć lub wymień».</dd></div><div><dt>Перед оплатою</dt><dd>Якщо доставка Varuste більша за ≈20 € (≈90 zł), пара майже зрівняється з варіантом 2.</dd></div></dl><ul class="facts"><li><a class="lk" href="https://www.amazon.pl/dp/B000V413TW">195 чорний M: amazon.pl</a></li><li><a class="lk" href="https://varuste.net/pl/p108301/mcdavid-stealth-cleat-ankle-brace-4314">Stealth Cleat 3+: varuste.net (обери L)</a></li><li><a class="lk" href="https://varuste.net/en/help-terms-of-delivery">Умови доставки й повернення Varuste</a></li></ul></div>
+</article><article class="card" id="c2">
+<div class="gallery" data-gal><div class="track" tabindex="0" aria-label="Фото, гортай"><figure class="slide"><img src="img/m195-1.jpg" alt="195 з amazon.pl + Stealth L з handball-store.pl, фото 1" loading="lazy"></figure><figure class="slide"><img src="img/stealth-1.jpg" alt="195 з amazon.pl + Stealth L з handball-store.pl, фото 2" loading="lazy"></figure><figure class="slide"><img src="img/m195-2.jpg" alt="195 з amazon.pl + Stealth L з handball-store.pl, фото 3" loading="lazy"></figure><figure class="slide"><img src="img/stealth-3.jpg" alt="195 з amazon.pl + Stealth L з handball-store.pl, фото 4" loading="lazy"></figure></div><button type="button" class="gbtn prev" data-prev aria-label="Попереднє фото">‹</button><button type="button" class="gbtn next" data-next aria-label="Наступне фото">›</button><span class="gcount">1 / 4</span></div>
+<div class="body"><div class="top"><span class="rank">2</span><span class="badge lowb">Відома сума</span><h2>195 з amazon.pl + Stealth L з handball-store.pl</h2><a class="ext" href="https://handball-store.pl/4314r-bl-orteza-stawu-skokowego-mcdavid-stealth-cleat-czarny" aria-label="Відкрити: handball-store.pl" title="handball-store.pl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="price">439,62 zł разом</span><span>173,63 + 211,00 + 54,99 доставка</span></div>
+<div class="row"><span class="rate good"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:90%">★★★★★</span></span><b>4,5/5</b> · 195: ≈12,6 тис. оцінок, amazon.pl</span></div>
+<div class="hl good">Повна сума відома, повернення Stealth аж до 31.01.2027</div>
+<p class="note1">Той самий французький магазин, що direct-volley: Stealth L не відправляється одразу.</p>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Без сюрпризів із ціною</li><li>Повернення до 31.01.2027</li><li>195 приїде 30.12</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Stealth ≈8–15.01 (оцінка: відправка 8 днів + 2–6 у дорозі)</li><li>Повернення у Францію за твій кошт</li><li>Доставка 54,99 zł</li></ul></div></div></div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="c2-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="c2-more" hidden><dl class="rev"><div><dt>Повернення Stealth</dt><dd>Замовлення з 18.11 до 31.12 можна повернути до 31.01.2027. Пересилку платиш ти; передплачену етикетку, якщо доступна, відрахують із повернення. Ціну показують лише під час оформлення.</dd></div><div><dt>Умови 195</dt><dd>Як у варіанті 1.</dd></div></dl><ul class="facts"><li><a class="lk" href="https://www.amazon.pl/dp/B000V413TW">195 чорний M: amazon.pl</a></li><li><a class="lk" href="https://handball-store.pl/4314r-bl-orteza-stawu-skokowego-mcdavid-stealth-cleat-czarny">Stealth: handball-store.pl (обери L)</a></li><li><a class="lk" href="https://handball-store.pl/zwroty-refundacje">Правила повернення</a></li></ul></div>
+</article><article class="card" id="c3">
+<div class="gallery" data-gal><div class="track" tabindex="0" aria-label="Фото, гортай"><figure class="slide"><img src="img/m195-1.jpg" alt="195 з weron.pl + Stealth L з handball-store.pl, фото 1" loading="lazy"></figure><figure class="slide"><img src="img/stealth-1.jpg" alt="195 з weron.pl + Stealth L з handball-store.pl, фото 2" loading="lazy"></figure><figure class="slide"><img src="img/m195-2.jpg" alt="195 з weron.pl + Stealth L з handball-store.pl, фото 3" loading="lazy"></figure><figure class="slide"><img src="img/stealth-3.jpg" alt="195 з weron.pl + Stealth L з handball-store.pl, фото 4" loading="lazy"></figure></div><button type="button" class="gbtn prev" data-prev aria-label="Попереднє фото">‹</button><button type="button" class="gbtn next" data-next aria-label="Наступне фото">›</button><span class="gcount">1 / 4</span></div>
+<div class="body"><div class="top"><span class="rank">3</span><h2>195 з weron.pl + Stealth L з handball-store.pl</h2><a class="ext" href="https://weron.pl/110-mcdavid-stabilizator-stawu-skokowego-czarny-195.html" aria-label="Відкрити: weron.pl" title="weron.pl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="price">459,99 zł разом</span><span>179 + 15 InPost + 211 + 54,99</span></div>
+<div class="row"><span class="rate good"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:97%">★★★★★</span></span><b>4,85/5</b> · 195: 68, mcdavid.eu</span></div>
+<div class="hl bad">Дорожче й гірше за amazon.pl: 14 днів і повернення за твій кошт</div>
+<p class="note1">Запас, якщо на amazon.pl закінчиться M.</p>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Польський магазин (Жешув), InPost</li><li>M на складі (10 шт. на 28.12)</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>14 днів на відмову, пересилку платиш ти</li><li>Дату доставки магазин не називає</li></ul></div></div></div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="c3-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="c3-more" hidden><dl class="rev"><div><dt>Повернення 195</dt><dd>За регламентом: 14 днів, прямі витрати на повернення несе покупець. Власна InPost-посилка, ціну не перевіряв.</dd></div></dl><ul class="facts"><li><a class="lk" href="https://weron.pl/110-mcdavid-stabilizator-stawu-skokowego-czarny-195.html">195: weron.pl</a></li><li><a class="lk" href="https://weron.pl/cms/20/regulamin">Regulamin weron.pl</a></li><li><a class="lk" href="https://handball-store.pl/4314r-bl-orteza-stawu-skokowego-mcdavid-stealth-cleat-czarny">Stealth: handball-store.pl</a></li></ul></div>
+</article><article class="card" id="c4">
+<div class="gallery" data-gal><div class="track" tabindex="0" aria-label="Фото, гортай"><figure class="slide"><img src="img/m195-1.jpg" alt="Обидва з amazon.pl (одна доставка не виходить), фото 1" loading="lazy"></figure><figure class="slide"><img src="img/stealth-1.jpg" alt="Обидва з amazon.pl (одна доставка не виходить), фото 2" loading="lazy"></figure><figure class="slide"><img src="img/m195-2.jpg" alt="Обидва з amazon.pl (одна доставка не виходить), фото 3" loading="lazy"></figure><figure class="slide"><img src="img/stealth-3.jpg" alt="Обидва з amazon.pl (одна доставка не виходить), фото 4" loading="lazy"></figure></div><button type="button" class="gbtn prev" data-prev aria-label="Попереднє фото">‹</button><button type="button" class="gbtn next" data-next aria-label="Наступне фото">›</button><span class="gcount">1 / 4</span></div>
+<div class="body"><div class="top"><span class="rank">4</span><span class="badge lowb">Дорого</span><h2>Обидва з amazon.pl (одна доставка не виходить)</h2><a class="ext" href="https://www.amazon.pl/dp/B07X84LJD3" aria-label="Відкрити: amazon.pl" title="amazon.pl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="price">496,20 zł разом</span><span>173,63 + 216,05 + 106,52 доставка</span></div>
+<div class="row"><span class="rate good"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:90%">★★★★★</span></span><b>4,5/5</b> · 195: ≈12,6 тис. оцінок, amazon.pl</span></div>
+<div class="hl bad">Stealth платно з-за кордону й лише 5–8.01</div>
+<p class="note1">Один акаунт, але дві окремі посилки: Stealth L продає й відправляє Global Distributions SAS.</p>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Усе в одному акаунті</li><li>Обидва з поверненням 30 днів</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Доставка Stealth 106,52 zł</li><li>Найдорожчий варіант</li><li>Умови й ціна повернення Stealth продавцю невідомі</li></ul></div></div></div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="c4-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="c4-more" hidden><dl class="rev"><div><dt>Stealth</dt><dd>216,05 zł, доставка 5–8 січня. Перед купівлею прочитай правила повернення цього продавця.</dd></div></dl><ul class="facts"><li><a class="lk" href="https://www.amazon.pl/dp/B07X84LJD3">Stealth 4314 L: amazon.pl</a></li><li><a class="lk" href="https://www.amazon.pl/dp/B000V413TW">195 чорний M: amazon.pl</a></li></ul></div>
+</article>
+<p class="note1"><b>Щоб повернення прийняли:</b> міряй удома на чистий носок, не грай у них, збережи упаковку й етикетки. <b>195, amazon.pl:</b> 173,63 zł, доставка 0 zł, <b>30.12</b> (найшвидше 29.12), на 28.12 лишалося 4 шт. Продає UnitedSportsBrands, відправляє Amazon. Повернення 30 днів.</p>
+<footer>Перевірено 28.12.2026, ціни й наявність можуть змінитися; 1 € = 4,4388 zł (NBP, 23.12), банк порахує трохи інакше. Відпали: mcdavid.eu (не доставляє в Польщу), efloorball.net (Stealth розпродано), florbalstore.pl (сторінка Stealth зникла), amazon.de (не перевірив повну ціну з доставкою для L). Decathlon не відкрився. Нічого не додавав у кошик і не замовляв.</footer>
+</div>
+<script>(function () {
+  function setOpen(btn, open) {
+    var more = document.getElementById(btn.getAttribute('aria-controls'));
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    more.hidden = !open;
+  }
+  document.querySelectorAll('.toggle').forEach(function (btn) {
+    btn.addEventListener('click', function () { setOpen(btn, btn.getAttribute('aria-expanded') !== 'true'); });
+  });
+  var all = document.querySelector('[data-all]');
+  if (all) all.addEventListener('click', function () {
+    var btns = document.querySelectorAll('.toggle');
+    var open = [].some.call(btns, function (b) { return b.getAttribute('aria-expanded') !== 'true'; });
+    btns.forEach(function (b) { setOpen(b, open); });
+    all.setAttribute('aria-pressed', open ? 'true' : 'false'); all.setAttribute('aria-label', open ? 'Згорнути всі картки' : 'Розгорнути всі картки'); all.title = open ? 'Згорнути всі' : 'Розгорнути всі';
+  });
+  document.querySelectorAll('[data-gal]').forEach(function (g) {
+    var track = g.querySelector('.track'), slides = track.children, prev = g.querySelector('[data-prev]'), next = g.querySelector('[data-next]'), count = g.querySelector('.gcount'), cur = 0;
+    function show(i) { cur = i; count.textContent = (i + 1) + ' / ' + slides.length; prev.disabled = i === 0; next.disabled = i === slides.length - 1; }
+    // Snap index from scroll position, so a finger swipe updates the counter too.
+    function fromScroll() { var best = 0, d = Infinity; for (var i = 0; i < slides.length; i++) { var x = Math.abs(slides[i].offsetLeft - track.scrollLeft); if (x < d) { d = x; best = i; } } show(best); }
+    function go(step) { var i = Math.max(0, Math.min(slides.length - 1, cur + step)); show(i); track.scrollTo({ left: slides[i].offsetLeft, behavior: 'smooth' }); }
+    prev.addEventListener('click', function () { go(-1); });
+    next.addEventListener('click', function () { go(1); });
+    track.addEventListener('keydown', function (e) { if (e.key === 'ArrowRight') { e.preventDefault(); go(1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); } });
+    var t; track.addEventListener('scroll', function () { clearTimeout(t); t = setTimeout(fromScroll, 120); }, { passive: true });
+    show(0);
+  });
+  window.addEventListener('beforeprint', function () { document.querySelectorAll('.more').forEach(function (m) { m.hidden = false; }); });
+})();
+</script>
+</body>
+</html>
