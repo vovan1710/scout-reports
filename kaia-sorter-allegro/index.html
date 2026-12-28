@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Сортери для Каї (6–7 міс) на Allegro: топ 5</title>
+<style>  :root { --bg:#f2f6ef; --surface:#fff; --ink:#1d2421; --muted:#5b665f; --line:#dbe4d8; --accent:#5d8a4e; --amber:#a86f12; --good:#1f7a4d; --good-soft:#e2f2e7; --bad:#b3261e; --bad-soft:#fcebe9; --warn:#8f5800; --warn-soft:#fcf0d9; --link:#0b5bb7; --drive:#5b3fa8; --drive-soft:#eee8fb; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { color-scheme: dark; --bg:#141815; --surface:#1c211d; --ink:#e7ece8; --muted:#9faba3; --line:#2d3530; --accent:#8fbf7d; --amber:#e8b04a; --good:#62cf95; --good-soft:#15291f; --bad:#ff8a80; --bad-soft:#3a1714; --warn:#f0b03c; --warn-soft:#2f2410; --link:#7db4ff; --drive:#c4b2ff; --drive-soft:#272040; } }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { background: var(--bg); color: var(--ink); font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; margin: 0; }
+  img { max-width: 100%; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 20px 16px 40px; display: grid; gap: 12px; border-top: 4px solid var(--accent); }
+  .meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; }
+  .eyebrow { font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); font-weight: 600; }
+  .upd { font-size: .8rem; color: var(--accent); font-weight: 600; }
+  h1 { font-size: 1.6rem; line-height: 1.15; margin: 0; }
+  .note { background: var(--warn-soft); border-left: 3px solid var(--warn); padding: 8px 12px; border-radius: 4px; font-size: .9rem; }
+  .note b { color: var(--warn); }
+    button { font: inherit; cursor: pointer; }
+  .mright { display: inline-flex; align-items: center; gap: 8px; }
+  .allbtn { display: inline-grid; place-items: center; width: 30px; height: 30px; padding: 0; background: var(--surface); color: var(--link); border: 1px solid var(--line); border-radius: 8px; }
+  .allbtn svg { width: 18px; height: 18px; transition: transform .2s; }
+  .allbtn[aria-pressed="true"] svg { transform: rotate(180deg); }
+  .ext { display: inline-grid; place-items: center; width: 30px; height: 30px; margin: -6px -4px; color: var(--link); border-radius: 8px; align-self: center; }
+  .ext svg { width: 17px; height: 17px; }
+  .ext:hover { background: var(--good-soft); }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 6px 12px; align-items: start; }
+  .card.pick { border-color: var(--good); box-shadow: 0 0 0 1px var(--good); }
+  .body { display: grid; gap: 5px; min-width: 0; overflow-wrap: anywhere; }
+  .top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+  .rank { font-weight: 800; color: var(--amber); font-size: 1.25rem; }
+  h2 { font-size: 1.1rem; margin: 0; }
+  .badge { background: var(--good-soft); color: var(--good); border-radius: 999px; padding: 1px 9px; font-size: .75rem; font-weight: 700; }
+  .badge.lowb { background: var(--warn-soft); color: var(--warn); }
+  .row { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; font-size: .9rem; }
+  .price { font-weight: 700; font-size: 1rem; }
+  .rate { display: inline-flex; gap: 6px; align-items: center; padding: 1px 8px; border-radius: 6px; font-size: .85rem; }
+  .rate.good { background: var(--good-soft); } .rate.mid { background: var(--warn-soft); }
+  .stars { position: relative; display: inline-block; color: #d6d0bf; letter-spacing: 1px; line-height: 1; white-space: nowrap; flex-shrink: 0; } .rate b { white-space: nowrap; flex-shrink: 0; }
+  .s-fill { position: absolute; left: 0; top: 0; overflow: hidden; white-space: nowrap; color: #e0a100; }
+  .note1 { margin: 0; font-size: .88rem; color: var(--muted); }
+  .hl { font-size: .86rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; }
+  .hl.bad { color: var(--bad); background: var(--bad-soft); } .hl.bad::before { content: "▼ "; }
+  .hl.good { color: var(--good); background: var(--good-soft); } .hl.good::before { content: "▲ "; }
+  .chips { display: flex; flex-wrap: wrap; gap: 4px; }
+  .chip { border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px 1px 5px; font-size: .8rem; white-space: nowrap; color: var(--ink); text-decoration: none; background: var(--surface); }
+  .chip::after { content: " ↗"; color: var(--link); font-size: .75em; }
+  .dot { display: inline-block; width: .75em; height: .75em; border-radius: 50%; margin-right: 4px; vertical-align: -1px; border: 1px solid #0003; }
+  .go { font-weight: 600; font-size: .85rem; color: var(--link); text-decoration: none; }
+  .toggle { grid-column: 1 / -1; display: flex; align-items: center; justify-content: center; gap: 4px; width: 100%; min-height: 36px; margin-top: 4px; padding: 5px 14px; background: var(--bg); color: var(--link); border: 1px solid var(--line); border-radius: 8px; font-weight: 600; font-size: .88rem; }
+  .toggle:hover { border-color: var(--link); }
+  .toggle .t-close, .toggle[aria-expanded="true"] .t-open { display: none; }
+  .toggle[aria-expanded="true"] .t-close { display: inline; }
+  .chev { display: inline-grid; place-items: center; }
+  .chev svg { width: 22px; height: 22px; transition: transform .2s; }
+  .toggle[aria-expanded="true"] .chev svg { transform: rotate(180deg); }
+  .more { grid-column: 1 / -1; display: grid; gap: 8px; font-size: .88rem; min-width: 0; }
+  .more[hidden] { display: none; }
+  .fmt { margin: 0; }
+  .pc { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 16px; }
+  .pc h3 { font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; margin: 0 0 2px; }
+  .pc .plus { color: var(--good); } .pc .minus { color: var(--bad); }
+  .pc ul { margin: 0; padding-left: 1.1em; }
+  .rev { margin: 0; display: grid; gap: 4px; }
+  .rev div { display: grid; grid-template-columns: 8.5em 1fr; gap: 8px; }
+  .rev dt { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 700; padding-top: .15em; }
+  .rev dd { margin: 0; }
+  .gallery { position: relative; width: 100%; min-width: 0; }
+  .track { position: relative; display: flex; gap: 0; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; scrollbar-width: none; border-radius: 8px; }
+  .track::-webkit-scrollbar { display: none; }
+  .slide { flex: 0 0 100%; margin: 0; scroll-snap-align: start; }
+  .slide img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); display: block; }
+  .slide { position: relative; }
+  .slide figcaption { position: absolute; left: 5px; bottom: 5px; font-size: .68rem; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: #fff; background: #0008; padding: 2px 8px; border-radius: 999px; max-width: calc(100% - 16px); }
+  .gbtn { position: absolute; top: 50%; transform: translateY(-50%); width: 34px; height: 34px; border-radius: 50%; border: 0; background: rgba(255,255,255,.14); color: #fff; font-size: 1.6rem; font-weight: 300; line-height: 1; box-shadow: none; text-shadow: 0 1px 3px rgba(0,0,0,.65), 0 0 1px rgba(0,0,0,.5); border: 1px solid rgba(255,255,255,.35); -webkit-backdrop-filter: none; backdrop-filter: none; display: grid; place-items: center; padding: 0 0 3px; }
+  .gbtn.prev { left: 4px; } .gbtn.next { right: 4px; }
+  @media (hover: hover) { .gbtn:hover { background: rgba(255,255,255,.28); } }
+  .gbtn:disabled { opacity: 0; pointer-events: none; }
+  .gcount { position: absolute; top: 5px; right: 5px; font-size: .68rem; line-height: 1.3; color: #fff; background: #0008; padding: 2px 8px; border-radius: 999px; }
+  button:focus-visible, a:focus-visible, .track:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+  footer { color: var(--muted); font-size: .78rem; }
+  @media screen and (max-width: 640px) {
+    body { font-size: 16px; }
+    .wrap { padding: 14px 16px 32px; gap: 14px; }
+    h1 { font-size: 1.4rem; }
+    .card { grid-template-columns: minmax(0, 1fr); padding: 14px; }
+    .slide img { aspect-ratio: 4 / 3; }
+    .gbtn { width: 44px; height: 44px; font-size: 1.7rem; }
+    .gbtn.prev { left: 8px; } .gbtn.next { right: 8px; }
+    .gcount { top: 8px; right: 8px; font-size: .75rem; }
+    .slide figcaption { left: 8px; bottom: 8px; font-size: .78rem; }
+    h2 { font-size: 1.2rem; }
+    .row, .note1, .hl, .more { font-size: .95rem; }
+    .chips { gap: 8px; }
+    .chip { display: inline-flex; align-items: center; min-height: 44px; padding: 6px 12px 6px 10px; font-size: .9rem; white-space: normal; }
+    .toggle { min-height: 44px; font-size: 1rem; }
+    .allbtn, .ext { width: 44px; height: 44px; }
+    .ext { margin: -10px -8px; }
+    .pc { grid-template-columns: 1fr; }
+    .rev div { grid-template-columns: 1fr; gap: 0; }
+    .gallery { max-width: none; }
+    footer { font-size: .85rem; }
+  }
+  @media print {
+    :root, :root[data-theme] { color-scheme: light; --bg:#fff; --surface:#fff; --ink:#1d2421; --muted:#5b665f; --line:#dbe4d8; --accent:#5d8a4e; --good:#1f7a4d; --good-soft:#e2f2e7; --bad:#b3261e; --bad-soft:#fcebe9; --warn:#8f5800; --warn-soft:#fcf0d9; --link:#0b5bb7; --drive:#5b3fa8; --drive-soft:#eee8fb; }
+    @page { size: A4; margin: 9mm; }
+    body { font-size: 8.8pt; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .wrap { display: block; max-width: none; padding: 0; border: 0; }
+    .wrap > * { margin-bottom: 6px; }
+    .allbtn, .toggle, .gbtn, .gcount { display: none !important; }
+    .ext { width: 16px; height: 16px; margin: 0; } .ext svg { width: 11px; height: 11px; }
+    .gallery, .slide { position: static; }
+    .card { break-inside: avoid; box-shadow: none; grid-template-columns: 80px 1fr; padding: 7px 9px; gap: 3px 10px; }
+    .card.pick { border-width: 2px; box-shadow: none; }
+    .gallery { width: 80px; }
+    .slide img { width: 80px; height: 80px; aspect-ratio: auto; }
+    .more, .more[hidden] { display: grid !important; gap: 3px; font-size: 8.5pt; }
+    .more, .more[hidden] { grid-template-columns: 1fr 1fr; column-gap: 12px; }
+    .fmt { grid-column: 1 / -1; }
+    .pc { grid-template-columns: 1fr; gap: 2px; }
+    .rev div { grid-template-columns: 1fr; gap: 0; }
+    .rev dt { font-size: 7pt; }
+    .gallery { max-width: none; }
+    .track { overflow: hidden; }
+    .slide { flex: 0 0 100%; }
+    .slide ~ .slide { display: none; }
+    .slide figcaption { display: none; }
+    .slide img { border-radius: 3px; }
+    a { text-decoration: none; }
+  }
+
+  .tbl { overflow-x: auto; -webkit-overflow-scrolling: touch; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+  .tbl table { border-collapse: collapse; width: 100%; font-size: .84rem; min-width: 640px; }
+  .tbl th, .tbl td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .tbl th { font-size: .7rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+  .tbl tr.pick td { background: var(--good-soft); }
+  .tbl tr:last-child td { border-bottom: 0; }
+  .note.info { background: var(--good-soft); border-left-color: var(--good); }
+  .note.info b { color: var(--good); }
+  .facts { margin: 0; padding-left: 1.1em; }
+  .facts li { margin: 2px 0; }
+  .uv { color: var(--warn); font-weight: 600; font-size: .8em; }
+  .rate.none { background: var(--warn-soft); color: var(--warn); }
+
+  .q { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+  .q li { border-left: 3px solid var(--line); padding: 2px 0 2px 8px; }
+  .q li.p { border-color: var(--good); } .q li.m { border-color: var(--warn); } .q li.n { border-color: var(--bad); }
+  .q .src { color: var(--muted); font-size: .8rem; }
+  .facts { margin: 0; padding-left: 1.1em; }
+  .tbl table { min-width: 560px; }
+  .tbl td.incl { min-width: 260px; font-size: .8rem; }
+  .lnk { display: inline-block; font-size: .78em; font-weight: 700; color: var(--link); background: var(--surface); border: 1px solid var(--link); border-radius: 6px; padding: 0 6px; white-space: nowrap; }
+  .score { display: inline-block; font-weight: 800; font-size: .85rem; color: var(--good); background: var(--good-soft); border-radius: 6px; padding: 0 6px; white-space: nowrap; }
+  .why { display: block; margin-top: 2px; font-size: .9em; }
+
+
+  .card { grid-template-columns: 300px minmax(0, 1fr); }
+  .slide img { aspect-ratio: 4 / 3; }
+  .gbtn { background: rgba(255,255,255,.12); }
+  .kv { margin: 0; padding-left: 1.1em; display: grid; gap: 2px; font-size: .88rem; }
+  .kv li.warn b { color: var(--warn); } .kv li.good b { color: var(--good); }
+  .site { font-size: .75rem; font-weight: 700; border: 1px solid var(--line); border-radius: 999px; padding: 0 8px; color: var(--muted); }
+  .memb { font-size: .75rem; color: var(--warn); }
+  .memb.ok { color: var(--muted); }
+  .eur { font-size: .85rem; color: var(--muted); font-weight: 600; }
+  .drive { justify-self: start; font-size: .9rem; font-weight: 700; color: var(--drive); background: var(--drive-soft); border-radius: 6px; padding: 2px 8px; }
+  .chipsrow { display: flex; flex-wrap: wrap; gap: 6px; } .spec { border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 2px 10px; font-size: .82rem; }
+  h3.sub { font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; margin: 4px 0 0; }
+  .tbl td small { color: var(--muted); }
+  @media screen and (max-width: 640px) { .card { grid-template-columns: minmax(0, 1fr); } .kv { font-size: .95rem; } }
+  .chipsrow { display:flex; flex-wrap:wrap; gap:6px; }
+  .spec { border:1px solid var(--line); background:var(--surface); border-radius:999px; padding:2px 10px; font-size:.82rem; }
+  .card .slide img { object-fit: contain; background:#fff; }
+  .lk { color: var(--link); }
+  .fwd { border:1px solid var(--line); border-left:3px solid var(--link); border-radius:6px; padding:6px 10px; font-size:.9rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="meta"><span class="eyebrow">Scout · Allegro</span><span class="mright"><span class="upd">Оновлено: 28.12.2026</span><button type="button" class="allbtn" data-all aria-label="Розгорнути всі картки" title="Розгорнути всі"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l5 5 5-5M7 13l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></span></div>
+<h1>Сортери для Каї: топ 5 на Allegro</h1>
+<div class="chipsrow"><span class="spec">6–7 місяців</span><span class="spec">великі фігури</span><span class="spec">куб із гумками · м’які кубики</span><span class="spec">до 200 zł</span></div>
+<div class="note"><b>Що реально в 6–7 міс:</b> хапати, тягнути, трясти й гризти. Вставляти фігуру у свій отвір діти починають ближче до року. Тому першими йдуть куб із гумками та м’які кубики з позначкою 6 міс+. <b>Ціни й оцінки взяті з пошукової видачі:</b> Allegro не пустив напряму, тож перед купівлею перевір їх на сторінці.</div>
+<article class="card pick" id="c1">
+<div class="gallery" data-gal><div class="track" tabindex="0" aria-label="Фото, гортай"><figure class="slide"><img src="img/dumel-1.jpg" alt="TuliFun (Dumel) «Kostka Pełna Kształtów»: куб із гумками TF30113, фото 1" loading="lazy"></figure><figure class="slide"><img src="img/dumel-2.jpg" alt="TuliFun (Dumel) «Kostka Pełna Kształtów»: куб із гумками TF30113, фото 2" loading="lazy"></figure><figure class="slide"><img src="img/dumel-3.jpg" alt="TuliFun (Dumel) «Kostka Pełna Kształtów»: куб із гумками TF30113, фото 3" loading="lazy"></figure></div><button type="button" class="gbtn prev" data-prev aria-label="Попереднє фото">‹</button><button type="button" class="gbtn next" data-next aria-label="Наступне фото">›</button><span class="gcount">1 / 3</span></div>
+<div class="body"><div class="top"><span class="rank">1</span><span class="badge">Мій вибір</span><h2>TuliFun (Dumel) «Kostka Pełna Kształtów»: куб із гумками TF30113</h2><a class="ext" href="https://allegro.pl/listing?string=tulifun+kostka+pe%C5%82na+kszta%C5%82t%C3%B3w" aria-label="Відкрити на Allegro" title="Відкрити на Allegro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="price">≈29 zł</span><span class="site">виробник: 6 міс+</span></div>
+<div class="row"><span class="rate good"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:99%">★★★★★</span></span><b>4,94/5</b> · 182 оцінки на Allegro</span></div>
+<div class="hl good">Саме те, що просили: куб з еластичними стінками, офіційно від 6 місяців</div>
+<p class="note1"><b>Зараз (6–7 міс):</b> тягне кубики крізь гумки, трясе (вони торохтять), бере в рот. <b>До 9–12 міс:</b> сама проштовхуватиме їх усередину.</p>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Найдешевший з п’яти</li><li>6 кубиків різної форми й фактури</li><li>Сертифікати EN 71 (1–3) і REACH у картці Smyk</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Прямої сторінки товару на Allegro не знайшов, лише пошук</li><li>Матеріал і твердість кубиків не описані</li><li>Гумки: грати лише під наглядом</li></ul></div></div>
+<a class="go" href="https://allegro.pl/listing?string=tulifun+kostka+pe%C5%82na+kszta%C5%82t%C3%B3w">Пошук цієї моделі на Allegro →</a></div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="c1-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="c1-more" hidden><ul class="facts"><li>Опис виробника: <a class="lk" href="https://tulifun.com/zabawki/zabawki-sensoryczne/kostka-pelna-ksztaltow/">tulifun.com</a>: куб і 6 кубиків, еластичні шнурочки, від 6 місяців.</li><li>Розмір за карткою на Allegro: 18 × 15 × 15 см. EAN 5905692301136.</li><li>Оцінки в різних знімках пошуку: 4,94–4,97, від 130 до 182. Ціни: ≈28,60–30 zł без доставки.</li><li>Для порівняння: <a class="lk" href="https://www.smyk.com/pl/pl/p/tulifun-kostka-pelna-ksztaltow-sorter-i7831958">та сама модель у Smyk</a> (там же сертифікати).</li><li>Перед першою грою прибери всю упаковку та кріплення, перевір, чи цілі гумки.</li></ul></div>
+</article><article class="card" id="c2">
+<div class="gallery" data-gal><div class="track" tabindex="0" aria-label="Фото, гортай"><figure class="slide"><img src="img/car-1.jpg" alt="Clementoni Soft Clemmy: сенсорне авто-сортер 17315, фото 1" loading="lazy"></figure><figure class="slide"><img src="img/car-2.jpg" alt="Clementoni Soft Clemmy: сенсорне авто-сортер 17315, фото 2" loading="lazy"></figure><figure class="slide"><img src="img/car-3.jpg" alt="Clementoni Soft Clemmy: сенсорне авто-сортер 17315, фото 3" loading="lazy"></figure></div><button type="button" class="gbtn prev" data-prev aria-label="Попереднє фото">‹</button><button type="button" class="gbtn next" data-next aria-label="Наступне фото">›</button><span class="gcount">1 / 3</span></div>
+<div class="body"><div class="top"><span class="rank">2</span><h2>Clementoni Soft Clemmy: сенсорне авто-сортер 17315</h2><a class="ext" href="https://allegro.pl/produkt/clemmy-autko-sensoryczne-z-klockami-sorter-clementoni-17315-96ba5aba-ec18-4fd8-bdaf-92e396fc76e7" aria-label="Відкрити на Allegro" title="Відкрити на Allegro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="price">≈45 zł</span><span class="site">6 міс+ (у частині крамниць 10–12+)</span></div>
+<div class="row"><span class="rate good"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:99%">★★★★★</span></span><b>4,97/5</b> · 5 426 оцінок на Allegro</span></div>
+<div class="hl good">Найбільше довіри: понад 5 тисяч оцінок і 8 м’яких великих кубиків</div>
+<p class="note1"><b>Зараз:</b> мне й гризе м’які кубики, дивиться, як ти катаєш авто. <b>До 9–12 міс:</b> виймає й вставляє кубики крізь віконця, котить машинку.</p>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>М’які великі кубики</li><li>4,97 з 5 426 оцінок</li><li>За описом крамниць, миється в посудомийці</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Вік у крамницях різний: від 6 до 12 міс</li><li>Сортування майже немає: віконця однакові</li><li>Авто займає місце</li></ul></div></div>
+<a class="go" href="https://allegro.pl/produkt/clemmy-autko-sensoryczne-z-klockami-sorter-clementoni-17315-96ba5aba-ec18-4fd8-bdaf-92e396fc76e7">Відкрити на Allegro →</a></div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="c2-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="c2-more" hidden><ul class="facts"><li>У наборі машинка й 8 кубиків. EAN 8005125173150.</li><li>Вік: у частині польських крамниць 6 міс+, в інших 12 міс+, Media Expert пише 10 міс+. Перевір упаковку.</li><li>На інших пропозиціях Allegro ціна ≈47–75 zł.</li><li>Фото: крамниця <a class="lk" href="https://mulan.pl/Autko-Sensoryczne-Z-Klockami-Clementoni-17315-p531731">mulan.pl</a>.</li></ul></div>
+</article><article class="card" id="c3">
+<div class="gallery" data-gal><div class="track" tabindex="0" aria-label="Фото, гортай"><figure class="slide"><img src="img/bucket-1.jpg" alt="Clementoni Soft Clemmy: сенсорне відерце з 15 кубиками 17807, фото 1" loading="lazy"></figure><figure class="slide"><img src="img/bucket-2.jpg" alt="Clementoni Soft Clemmy: сенсорне відерце з 15 кубиками 17807, фото 2" loading="lazy"></figure><figure class="slide"><img src="img/bucket-3.jpg" alt="Clementoni Soft Clemmy: сенсорне відерце з 15 кубиками 17807, фото 3" loading="lazy"></figure></div><button type="button" class="gbtn prev" data-prev aria-label="Попереднє фото">‹</button><button type="button" class="gbtn next" data-next aria-label="Наступне фото">›</button><span class="gcount">1 / 3</span></div>
+<div class="body"><div class="top"><span class="rank">3</span><h2>Clementoni Soft Clemmy: сенсорне відерце з 15 кубиками 17807</h2><a class="ext" href="https://allegro.pl/produkt/clementoni-klocki-clemmy-koszyk-sensoryczny-ae430f73-1e56-4d50-a2d9-7bd8a51ed754" aria-label="Відкрити на Allegro" title="Відкрити на Allegro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="price">≈48–50 zł</span><span class="site">6 міс+</span></div>
+<div class="row"><span class="rate good"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:99%">★★★★★</span></span><b>4,93/5</b> · 216 оцінок на Allegro</span></div>
+<div class="hl good">Великий отвір-«зірка» в кришці та 15 м’яких кубиків</div>
+<p class="note1"><b>Зараз:</b> дістає кубики з відкритого відерця, стискає й гризе. <b>До 9–12 міс:</b> пхає кубики крізь кришку, пробує ставити один на один.</p>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Найбільше кубиків</li><li>М’які, без гострих кутів</li><li>Відерце для зберігання</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Отвір один, форми не сортуються</li><li>Крізь кришку їй ще зарано</li><li>Багато деталей розлітається</li></ul></div></div>
+<a class="go" href="https://allegro.pl/produkt/clementoni-klocki-clemmy-koszyk-sensoryczny-ae430f73-1e56-4d50-a2d9-7bd8a51ed754">Відкрити на Allegro →</a></div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="c3-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="c3-more" hidden><ul class="facts"><li>Відерце приблизно 19 × 20 × 19 см, ≈330 г (за <a class="lk" href="https://www.morele.net/klocki-clemmy-koszyk-sensoryczny-12908924/">morele.net</a>). EAN 8005125178070.</li><li>На іншій пропозиції того ж товару: 4,92 (190 оцінок).</li><li>Це та сама серія, що й авто №2: бери одне з двох.</li></ul></div>
+</article><article class="card" id="c4">
+<div class="gallery" data-gal><div class="track" tabindex="0" aria-label="Фото, гортай"><figure class="slide"><img src="img/oombee-1.jpg" alt="Fat Brain Toys OombeeCube: куб із силіконовими фігурами на шнурках, фото 1" loading="lazy"></figure><figure class="slide"><img src="img/oombee-2.jpg" alt="Fat Brain Toys OombeeCube: куб із силіконовими фігурами на шнурках, фото 2" loading="lazy"></figure><figure class="slide"><img src="img/oombee-3.jpg" alt="Fat Brain Toys OombeeCube: куб із силіконовими фігурами на шнурках, фото 3" loading="lazy"></figure></div><button type="button" class="gbtn prev" data-prev aria-label="Попереднє фото">‹</button><button type="button" class="gbtn next" data-next aria-label="Наступне фото">›</button><span class="gcount">1 / 3</span></div>
+<div class="body"><div class="top"><span class="rank">4</span><h2>Fat Brain Toys OombeeCube: куб із силіконовими фігурами на шнурках</h2><a class="ext" href="https://allegro.pl/produkt/sorter-kostka-fat-brain-toys-oombeecube-24e0f441-a13d-4db5-9499-25fa5a3d681a" aria-label="Відкрити на Allegro" title="Відкрити на Allegro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="price">≈62–90 zł</span><span class="site">6 міс+ у крамницях · 10 міс+ на Amazon</span></div>
+<div class="row"><span class="rate good"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:98%">★★★★★</span></span><b>4,89/5</b> · 479 оцінок на Allegro</span></div>
+<div class="hl bad">Вік суперечливий: Amazon подає мінімум виробника 10 місяців</div>
+<p class="note1"><b>Зараз:</b> гризе й тягне м’які фігури, вони прив’язані й не губляться. <b>До 10–12 міс:</b> вставляє кожну фігуру у свій отвір.</p>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Харчовий силікон без BPA (за описом продавців)</li><li>6 фактурних фігур, добрі для ясен</li><li>Справжній сортер за формою</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Шнурки: лише під наглядом</li><li>Сортувати ще рано</li><li>Вдвічі-втричі дорожчий за №1</li></ul></div></div>
+<a class="go" href="https://allegro.pl/produkt/sorter-kostka-fat-brain-toys-oombeecube-24e0f441-a13d-4db5-9499-25fa5a3d681a">Відкрити на Allegro →</a></div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="c4-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="c4-more" hidden><ul class="facts"><li>Код FA120-1, EAN 811802021083.</li><li>Вік: <a class="lk" href="https://www.amazon.com/Fat-Brain-Toys-Oombee-Cube/dp/B01CKDYOI8">Amazon</a> вказує мінімум виробника 10 міс; частина крамниць пише 6 міс+. Офіційну сторінку Fat Brain перевірити не вдалося.</li><li>Ціни на Allegro в знімках: 61,99 · 75,50 · 75,99 · 89,99 zł.</li><li>Фото: крамниці <a class="lk" href="https://majolinek.pl/9388-sorter-kostka-oombeecube-fat-brain-toys.html">majolinek.pl</a> і Smyk.</li></ul></div>
+</article><article class="card" id="c5">
+<div class="gallery" data-gal><div class="track" tabindex="0" aria-label="Фото, гортай"><figure class="slide"><img src="img/innybin-1.jpg" alt="Fat Brain Toys InnyBin: еластичний куб-сортер, фото 1" loading="lazy"></figure><figure class="slide"><img src="img/innybin-2.jpg" alt="Fat Brain Toys InnyBin: еластичний куб-сортер, фото 2" loading="lazy"></figure></div><button type="button" class="gbtn prev" data-prev aria-label="Попереднє фото">‹</button><button type="button" class="gbtn next" data-next aria-label="Наступне фото">›</button><span class="gcount">1 / 2</span></div>
+<div class="body"><div class="top"><span class="rank">5</span><h2>Fat Brain Toys InnyBin: еластичний куб-сортер</h2><a class="ext" href="https://allegro.pl/produkt/fat-brain-toy-elastyczna-kostka-sorter-innybin-8164b5f8-77bb-447e-b4cd-75981eced68a" aria-label="Відкрити на Allegro" title="Відкрити на Allegro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="price">≈123,50 zł</span><span class="site">виробник: 10 міс+</span></div>
+<div class="row"><span class="rate good"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:99%">★★★★★</span></span><b>4,94/5</b> · 2 483 оцінки на Allegro</span></div>
+<div class="hl bad">На виріст: від 10 місяців, не для 6–7</div>
+<p class="note1">Оригінал куба з гумками. <b>Зараз:</b> хіба що разом з тобою, під наглядом. <b>З 10 міс:</b> сама проштовхує й дістає 6 фігур.</p>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Дуже багато добрих оцінок</li><li>Без BPA, CE та EN 71 (за описом крамниці)</li><li>6 сенсорних фігур</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Вікова позначка 10 міс+</li><li>У 4 рази дорожчий за №1</li></ul></div></div>
+<a class="go" href="https://allegro.pl/produkt/fat-brain-toy-elastyczna-kostka-sorter-innybin-8164b5f8-77bb-447e-b4cd-75981eced68a">Відкрити на Allegro →</a></div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="c5-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="c5-more" hidden><ul class="facts"><li>Куб 14–14,5 см. Вік 10 міс+: <a class="lk" href="https://prostezabawki.com.pl/pl/p/Fat-Brain-Toys-sorter-sensoryczny-elastyczna-kostka-InnyBin/801">prostezabawki.com.pl</a>, <a class="lk" href="https://zosiu.pl/zabawki-dla-dzieci/ukladanie/sortery/elastyczna-kostka-sorter-z-gumkami-innybin-fat-brain-toys">zosiu.pl</a>.</li><li>Дешевше поза Allegro бачив ≈110–116 zł.</li><li>Кількість оцінок у знімках: 2 387–2 483.</li></ul></div>
+</article>
+<footer>Зібрано 28.12.2026. Allegro блокує автоматичний доступ (403), тому ціни, оцінки й кількість оцінок узяті зі знімків пошукової видачі, які можуть бути застарілими. Наявність, доставку й дату прибуття не перевірено. Ціни без доставки. Тексти відгуків не читав (дешеві речі). Фото з польських крамниць. Не увійшли: куби Woopie з гумками (крамниці позначають від 12 місяців або 3 років), плюшевий сортер-вулик (1 оцінка), силіконовий сортер Nattou 6M+ (не знайшов оцінок).</footer>
+</div>
+<script>(function () {
+  function setOpen(btn, open) {
+    var more = document.getElementById(btn.getAttribute('aria-controls'));
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    more.hidden = !open;
+  }
+  document.querySelectorAll('.toggle').forEach(function (btn) {
+    btn.addEventListener('click', function () { setOpen(btn, btn.getAttribute('aria-expanded') !== 'true'); });
+  });
+  var all = document.querySelector('[data-all]');
+  if (all) all.addEventListener('click', function () {
+    var btns = document.querySelectorAll('.toggle');
+    var open = [].some.call(btns, function (b) { return b.getAttribute('aria-expanded') !== 'true'; });
+    btns.forEach(function (b) { setOpen(b, open); });
+    all.setAttribute('aria-pressed', open ? 'true' : 'false'); all.setAttribute('aria-label', open ? 'Згорнути всі картки' : 'Розгорнути всі картки'); all.title = open ? 'Згорнути всі' : 'Розгорнути всі';
+  });
+  document.querySelectorAll('[data-gal]').forEach(function (g) {
+    var track = g.querySelector('.track'), slides = track.children, prev = g.querySelector('[data-prev]'), next = g.querySelector('[data-next]'), count = g.querySelector('.gcount'), cur = 0;
+    function show(i) { cur = i; count.textContent = (i + 1) + ' / ' + slides.length; prev.disabled = i === 0; next.disabled = i === slides.length - 1; }
+    // Snap index from scroll position, so a finger swipe updates the counter too.
+    function fromScroll() { var best = 0, d = Infinity; for (var i = 0; i < slides.length; i++) { var x = Math.abs(slides[i].offsetLeft - track.scrollLeft); if (x < d) { d = x; best = i; } } show(best); }
+    function go(step) { var i = Math.max(0, Math.min(slides.length - 1, cur + step)); show(i); track.scrollTo({ left: slides[i].offsetLeft, behavior: 'smooth' }); }
+    prev.addEventListener('click', function () { go(-1); });
+    next.addEventListener('click', function () { go(1); });
+    track.addEventListener('keydown', function (e) { if (e.key === 'ArrowRight') { e.preventDefault(); go(1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); } });
+    var t; track.addEventListener('scroll', function () { clearTimeout(t); t = setTimeout(fromScroll, 120); }, { passive: true });
+    show(0);
+  });
+  window.addEventListener('beforeprint', function () { document.querySelectorAll('.more').forEach(function (m) { m.hidden = false; }); });
+})();
+</script>
+</body>
+</html>
