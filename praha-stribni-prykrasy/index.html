@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Срібні прикраси в Празі: як Minimal, і з камінням</title>
+<style>  :root { --bg:#f2f6ef; --surface:#fff; --ink:#1d2421; --muted:#5b665f; --line:#dbe4d8; --accent:#5d8a4e; --amber:#a86f12; --good:#1f7a4d; --good-soft:#e2f2e7; --bad:#b3261e; --bad-soft:#fcebe9; --warn:#8f5800; --warn-soft:#fcf0d9; --link:#0b5bb7; --drive:#5b3fa8; --drive-soft:#eee8fb; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { color-scheme: dark; --bg:#141815; --surface:#1c211d; --ink:#e7ece8; --muted:#9faba3; --line:#2d3530; --accent:#8fbf7d; --amber:#e8b04a; --good:#62cf95; --good-soft:#15291f; --bad:#ff8a80; --bad-soft:#3a1714; --warn:#f0b03c; --warn-soft:#2f2410; --link:#7db4ff; --drive:#c4b2ff; --drive-soft:#272040; } }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { background: var(--bg); color: var(--ink); font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; margin: 0; }
+  img { max-width: 100%; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 20px 16px 40px; display: grid; gap: 12px; border-top: 4px solid var(--accent); }
+  .meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; }
+  .eyebrow { font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); font-weight: 600; }
+  .upd { font-size: .8rem; color: var(--accent); font-weight: 600; }
+  h1 { font-size: 1.6rem; line-height: 1.15; margin: 0; }
+  .note { background: var(--warn-soft); border-left: 3px solid var(--warn); padding: 8px 12px; border-radius: 4px; font-size: .9rem; }
+  .note b { color: var(--warn); }
+    button { font: inherit; cursor: pointer; }
+  .mright { display: inline-flex; align-items: center; gap: 8px; }
+  .allbtn { display: inline-grid; place-items: center; width: 30px; height: 30px; padding: 0; background: var(--surface); color: var(--link); border: 1px solid var(--line); border-radius: 8px; }
+  .allbtn svg { width: 18px; height: 18px; transition: transform .2s; }
+  .allbtn[aria-pressed="true"] svg { transform: rotate(180deg); }
+  .ext { display: inline-grid; place-items: center; width: 30px; height: 30px; margin: -6px -4px; color: var(--link); border-radius: 8px; align-self: center; }
+  .ext svg { width: 17px; height: 17px; }
+  .ext:hover { background: var(--good-soft); }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 6px 12px; align-items: start; }
+  .card.pick { border-color: var(--good); box-shadow: 0 0 0 1px var(--good); }
+  .body { display: grid; gap: 5px; min-width: 0; overflow-wrap: anywhere; }
+  .top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+  .rank { font-weight: 800; color: var(--amber); font-size: 1.25rem; }
+  h2 { font-size: 1.1rem; margin: 0; }
+  .badge { background: var(--good-soft); color: var(--good); border-radius: 999px; padding: 1px 9px; font-size: .75rem; font-weight: 700; }
+  .badge.lowb { background: var(--warn-soft); color: var(--warn); }
+  .row { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; font-size: .9rem; }
+  .price { font-weight: 700; font-size: 1rem; }
+  .rate { display: inline-flex; gap: 6px; align-items: center; padding: 1px 8px; border-radius: 6px; font-size: .85rem; }
+  .rate.good { background: var(--good-soft); } .rate.mid { background: var(--warn-soft); }
+  .stars { position: relative; display: inline-block; color: #d6d0bf; letter-spacing: 1px; line-height: 1; white-space: nowrap; flex-shrink: 0; } .rate b { white-space: nowrap; flex-shrink: 0; }
+  .s-fill { position: absolute; left: 0; top: 0; overflow: hidden; white-space: nowrap; color: #e0a100; }
+  .note1 { margin: 0; font-size: .88rem; color: var(--muted); }
+  .hl { font-size: .86rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; }
+  .hl.bad { color: var(--bad); background: var(--bad-soft); } .hl.bad::before { content: "▼ "; }
+  .hl.good { color: var(--good); background: var(--good-soft); } .hl.good::before { content: "▲ "; }
+  .chips { display: flex; flex-wrap: wrap; gap: 4px; }
+  .chip { border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px 1px 5px; font-size: .8rem; white-space: nowrap; color: var(--ink); text-decoration: none; background: var(--surface); }
+  .chip::after { content: " ↗"; color: var(--link); font-size: .75em; }
+  .dot { display: inline-block; width: .75em; height: .75em; border-radius: 50%; margin-right: 4px; vertical-align: -1px; border: 1px solid #0003; }
+  .go { font-weight: 600; font-size: .85rem; color: var(--link); text-decoration: none; }
+  .toggle { grid-column: 1 / -1; display: flex; align-items: center; justify-content: center; gap: 4px; width: 100%; min-height: 36px; margin-top: 4px; padding: 5px 14px; background: var(--bg); color: var(--link); border: 1px solid var(--line); border-radius: 8px; font-weight: 600; font-size: .88rem; }
+  .toggle:hover { border-color: var(--link); }
+  .toggle .t-close, .toggle[aria-expanded="true"] .t-open { display: none; }
+  .toggle[aria-expanded="true"] .t-close { display: inline; }
+  .chev { display: inline-grid; place-items: center; }
+  .chev svg { width: 22px; height: 22px; transition: transform .2s; }
+  .toggle[aria-expanded="true"] .chev svg { transform: rotate(180deg); }
+  .more { grid-column: 1 / -1; display: grid; gap: 8px; font-size: .88rem; min-width: 0; }
+  .more[hidden] { display: none; }
+  .fmt { margin: 0; }
+  .pc { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 16px; }
+  .pc h3 { font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; margin: 0 0 2px; }
+  .pc .plus { color: var(--good); } .pc .minus { color: var(--bad); }
+  .pc ul { margin: 0; padding-left: 1.1em; }
+  .rev { margin: 0; display: grid; gap: 4px; }
+  .rev div { display: grid; grid-template-columns: 8.5em 1fr; gap: 8px; }
+  .rev dt { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 700; padding-top: .15em; }
+  .rev dd { margin: 0; }
+  .gallery { position: relative; width: 100%; min-width: 0; }
+  .track { position: relative; display: flex; gap: 0; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; scrollbar-width: none; border-radius: 8px; }
+  .track::-webkit-scrollbar { display: none; }
+  .slide { flex: 0 0 100%; margin: 0; scroll-snap-align: start; }
+  .slide img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); display: block; }
+  .slide { position: relative; }
+  .slide figcaption { position: absolute; left: 5px; bottom: 5px; font-size: .68rem; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: #fff; background: #0008; padding: 2px 8px; border-radius: 999px; max-width: calc(100% - 16px); }
+  .gbtn { position: absolute; top: 50%; transform: translateY(-50%); width: 34px; height: 34px; border-radius: 50%; border: 0; background: rgba(255,255,255,.14); color: #fff; font-size: 1.6rem; font-weight: 300; line-height: 1; box-shadow: none; text-shadow: 0 1px 3px rgba(0,0,0,.65), 0 0 1px rgba(0,0,0,.5); border: 1px solid rgba(255,255,255,.35); -webkit-backdrop-filter: none; backdrop-filter: none; display: grid; place-items: center; padding: 0 0 3px; }
+  .gbtn.prev { left: 4px; } .gbtn.next { right: 4px; }
+  @media (hover: hover) { .gbtn:hover { background: rgba(255,255,255,.28); } }
+  .gbtn:disabled { opacity: 0; pointer-events: none; }
+  .gcount { position: absolute; top: 5px; right: 5px; font-size: .68rem; line-height: 1.3; color: #fff; background: #0008; padding: 2px 8px; border-radius: 999px; }
+  button:focus-visible, a:focus-visible, .track:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+  footer { color: var(--muted); font-size: .78rem; }
+  @media screen and (max-width: 640px) {
+    body { font-size: 16px; }
+    .wrap { padding: 14px 16px 32px; gap: 14px; }
+    h1 { font-size: 1.4rem; }
+    .card { grid-template-columns: minmax(0, 1fr); padding: 14px; }
+    .slide img { aspect-ratio: 4 / 3; }
+    .gbtn { width: 44px; height: 44px; font-size: 1.7rem; }
+    .gbtn.prev { left: 8px; } .gbtn.next { right: 8px; }
+    .gcount { top: 8px; right: 8px; font-size: .75rem; }
+    .slide figcaption { left: 8px; bottom: 8px; font-size: .78rem; }
+    h2 { font-size: 1.2rem; }
+    .row, .note1, .hl, .more { font-size: .95rem; }
+    .chips { gap: 8px; }
+    .chip { display: inline-flex; align-items: center; min-height: 44px; padding: 6px 12px 6px 10px; font-size: .9rem; white-space: normal; }
+    .toggle { min-height: 44px; font-size: 1rem; }
+    .allbtn, .ext { width: 44px; height: 44px; }
+    .ext { margin: -10px -8px; }
+    .pc { grid-template-columns: 1fr; }
+    .rev div { grid-template-columns: 1fr; gap: 0; }
+    .gallery { max-width: none; }
+    footer { font-size: .85rem; }
+  }
+  @media print {
+    :root, :root[data-theme] { color-scheme: light; --bg:#fff; --surface:#fff; --ink:#1d2421; --muted:#5b665f; --line:#dbe4d8; --accent:#5d8a4e; --good:#1f7a4d; --good-soft:#e2f2e7; --bad:#b3261e; --bad-soft:#fcebe9; --warn:#8f5800; --warn-soft:#fcf0d9; --link:#0b5bb7; --drive:#5b3fa8; --drive-soft:#eee8fb; }
+    @page { size: A4; margin: 9mm; }
+    body { font-size: 8.8pt; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .wrap { display: block; max-width: none; padding: 0; border: 0; }
+    .wrap > * { margin-bottom: 6px; }
+    .allbtn, .toggle, .gbtn, .gcount { display: none !important; }
+    .ext { width: 16px; height: 16px; margin: 0; } .ext svg { width: 11px; height: 11px; }
+    .gallery, .slide { position: static; }
+    .card { break-inside: avoid; box-shadow: none; grid-template-columns: 80px 1fr; padding: 7px 9px; gap: 3px 10px; }
+    .card.pick { border-width: 2px; box-shadow: none; }
+    .gallery { width: 80px; }
+    .slide img { width: 80px; height: 80px; aspect-ratio: auto; }
+    .more, .more[hidden] { display: grid !important; gap: 3px; font-size: 8.5pt; }
+    .more, .more[hidden] { grid-template-columns: 1fr 1fr; column-gap: 12px; }
+    .fmt { grid-column: 1 / -1; }
+    .pc { grid-template-columns: 1fr; gap: 2px; }
+    .rev div { grid-template-columns: 1fr; gap: 0; }
+    .rev dt { font-size: 7pt; }
+    .gallery { max-width: none; }
+    .track { overflow: hidden; }
+    .slide { flex: 0 0 100%; }
+    .slide ~ .slide { display: none; }
+    .slide figcaption { display: none; }
+    .slide img { border-radius: 3px; }
+    a { text-decoration: none; }
+  }
+
+  .tbl { overflow-x: auto; -webkit-overflow-scrolling: touch; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+  .tbl table { border-collapse: collapse; width: 100%; font-size: .84rem; min-width: 640px; }
+  .tbl th, .tbl td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .tbl th { font-size: .7rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+  .tbl tr.pick td { background: var(--good-soft); }
+  .tbl tr:last-child td { border-bottom: 0; }
+  .note.info { background: var(--good-soft); border-left-color: var(--good); }
+  .note.info b { color: var(--good); }
+  .facts { margin: 0; padding-left: 1.1em; }
+  .facts li { margin: 2px 0; }
+  .uv { color: var(--warn); font-weight: 600; font-size: .8em; }
+  .rate.none { background: var(--warn-soft); color: var(--warn); }
+
+  .q { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+  .q li { border-left: 3px solid var(--line); padding: 2px 0 2px 8px; }
+  .q li.p { border-color: var(--good); } .q li.m { border-color: var(--warn); } .q li.n { border-color: var(--bad); }
+  .q .src { color: var(--muted); font-size: .8rem; }
+  .facts { margin: 0; padding-left: 1.1em; }
+  .tbl table { min-width: 560px; }
+  .tbl td.incl { min-width: 260px; font-size: .8rem; }
+  .lnk { display: inline-block; font-size: .78em; font-weight: 700; color: var(--link); background: var(--surface); border: 1px solid var(--link); border-radius: 6px; padding: 0 6px; white-space: nowrap; }
+  .score { display: inline-block; font-weight: 800; font-size: .85rem; color: var(--good); background: var(--good-soft); border-radius: 6px; padding: 0 6px; white-space: nowrap; }
+  .why { display: block; margin-top: 2px; font-size: .9em; }
+
+
+  .card { grid-template-columns: 300px minmax(0, 1fr); }
+  .slide img { aspect-ratio: 4 / 3; }
+  .gbtn { background: rgba(0,0,0,.38); }
+  .kv { margin: 0; padding-left: 1.1em; display: grid; gap: 2px; font-size: .88rem; }
+  .kv li.warn b { color: var(--warn); } .kv li.good b { color: var(--good); }
+  .site { font-size: .75rem; font-weight: 700; border: 1px solid var(--line); border-radius: 999px; padding: 0 8px; color: var(--muted); }
+  .memb { font-size: .75rem; color: var(--warn); }
+  .memb.ok { color: var(--muted); }
+  .eur { font-size: .85rem; color: var(--muted); font-weight: 600; }
+  .drive { justify-self: start; font-size: .9rem; font-weight: 700; color: var(--drive); background: var(--drive-soft); border-radius: 6px; padding: 2px 8px; }
+  .chipsrow { display: flex; flex-wrap: wrap; gap: 6px; } .spec { border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 2px 10px; font-size: .82rem; }
+  h3.sub { font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; margin: 4px 0 0; }
+  .tbl td small { color: var(--muted); }
+  @media screen and (max-width: 640px) { .card { grid-template-columns: minmax(0, 1fr); } .kv { font-size: .95rem; } }
+  .chipsrow { display:flex; flex-wrap:wrap; gap:6px; }
+  .spec { border:1px solid var(--line); background:var(--surface); border-radius:999px; padding:2px 10px; font-size:.82rem; }
+  .card .slide img { object-fit: contain; background:#fff; }
+  .lk { color: var(--link); }
+  .fwd { border:1px solid var(--line); border-left:3px solid var(--link); border-radius:6px; padding:6px 10px; font-size:.9rem; }
+</style>
+<style>h2.part{font-size:1.2rem;margin:10px 0 0}</style>
+</head>
+<body>
+<div class="wrap">
+<div class="meta"><span class="eyebrow">Scout · Прага</span><span class="mright"><span class="upd">Оновлено: 02.01.2027</span><button type="button" class="allbtn" data-all aria-label="Розгорнути всі картки" title="Розгорнути всі"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l5 5 5-5M7 13l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></span></div>
+<h1>Срібні прикраси в Празі: як Minimal, і з камінням</h1>
+<div class="chipsrow"><span class="spec">срібло 925</span><span class="spec">лаконічний дизайн</span><span class="spec">гранат · тигрове око · чорний турмалін · лабрадорит</span><span class="spec">камені до 3 000 Kč</span></div>
+<div class="note"><b>Орієнтир:</b> <a class="lk" href="https://minimal.com.ua/">Minimal</a> — український бренд мінімалістичних прикрас. Срібні каблучки там зараз зі знижками ≈1 090–3 850 грн (≈560–1 960 Kč), сережки ≈1 590–2 490 грн (≈810–1 270 Kč). Празькі бренди здебільша дорожчі. Курс: 1 грн ≈ 0,51 Kč, 1 € ≈ 24,5 Kč.</div>
+<h2 class="part">Частина 1. Крамниці в Празі, схожі на Minimal</h2>
+<article class="card pick" id="s1">
+<div class="gallery" data-gal><div class="track" tabindex="0" aria-label="Фото"><figure class="slide"><img src="img/s-mooyyy-1.jpg" alt="MOOYYY: Serpent Ring, срібло" loading="lazy"><figcaption>MOOYYY: Serpent Ring, срібло</figcaption></figure><figure class="slide"><img src="img/s-mooyyy-2.jpg" alt="MOOYYY: браслет Cyrene, срібло" loading="lazy"><figcaption>MOOYYY: браслет Cyrene, срібло</figcaption></figure></div><button type="button" class="gbtn prev" data-prev aria-label="Попереднє фото">‹</button><button type="button" class="gbtn next" data-next aria-label="Наступне фото">›</button><span class="gcount">1 / 2</span></div>
+<div class="body"><div class="top"><span class="rank">1</span><span class="badge">Мій вибір</span><h2>MOOYYY</h2><a class="ext" href="https://www.mooyyy.cz/" aria-label="Відкрити сайт" title="Відкрити сайт"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="price">≈1 800–3 900 Kč</span><span class="site">Praha 1, Staré Město</span></div><div class="row"><span class="rate good"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:88%">★★★★★</span></span><b>4.4</b> на Google</span></div>
+<div class="hl good">Найближче до Minimal: власний бренд, лаконічне срібло щодня, великий каталог</div>
+<p class="note1"><a class="lk" href="https://www.google.com/maps/search/?api=1&amp;query=MOOYYY+Martinská+5+Praha">Martinská 5, Praha 1</a> · щодня 11:00–19:00. <b>Камені:</b> у фільтрі мінералів на сайті є гранат, лабрадорит і турмалін; тигрового ока немає.</p>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Чеський мінімалістичний бренд, срібло й позолота</li><li>Кілька крамниць, зокрема у Westfield Chodov</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Дорожче за Minimal</li><li>Конкретну модель із цими каменями й ціною я не підтвердив</li></ul></div></div>
+<a class="go" href="https://www.mooyyy.cz/">mooyyy.cz →</a></div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="s1-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="s1-more" hidden><ul class="facts"><li>Схожість: прості форми, каблучки, сережки, ланцюжки на щодень. Відмінність: більше «скульптурних» форм і вищі ціни.</li><li>Друга крамниця: Westfield Chodov, Roztylská 2321/19, 9:00–21:00 (Google 4.0).</li><li>Телефон: на сайті 739 186 345, у Google інший (731 637 858).</li></ul></div>
+</article><article class="card" id="s2">
+<div class="gallery" data-gal><div class="track" tabindex="0" aria-label="Фото"><figure class="slide"><img src="img/s-adda-2.jpg" alt="ADDA: кольє Marsala з гранатом і турмаліном" loading="lazy"><figcaption>ADDA: кольє Marsala з гранатом і турмаліном</figcaption></figure><figure class="slide"><img src="img/p-sangria-1.jpg" alt="ADDA: браслет Sangria з гранатом" loading="lazy"><figcaption>ADDA: браслет Sangria з гранатом</figcaption></figure><figure class="slide"><img src="img/p-verda-1.jpg" alt="ADDA: кольє Verda" loading="lazy"><figcaption>ADDA: кольє Verda</figcaption></figure></div><button type="button" class="gbtn prev" data-prev aria-label="Попереднє фото">‹</button><button type="button" class="gbtn next" data-next aria-label="Наступне фото">›</button><span class="gcount">1 / 3</span></div>
+<div class="body"><div class="top"><span class="rank">2</span><h2>ADDA Prague</h2><a class="ext" href="https://addagems.cz/" aria-label="Відкрити сайт" title="Відкрити сайт"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="price">сережки ≈2 000 Kč</span><span class="site">Praha 3</span></div><div class="row"><span class="rate good"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:96%">★★★★★</span></span><b>4.8</b> на Google</span></div>
+<div class="hl good">Найкраще для «срібло з камінням»: гранат точно є</div>
+<p class="note1"><a class="lk" href="https://www.google.com/maps/search/?api=1&amp;query=ADDA+Prague+Sudoměřská+1707/19">Sudoměřská 1707/19, Praha 3</a> · вт–сб 11:00–19:00. <b>Камені:</b> гранат, турмалін у міксі; тигрового ока й лабрадориту в каталозі не знайшов.</p>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Срібло 925 з натуральними каменями</li><li>Можна приміряти на місці</li><li>Каблучки від 500 Kč</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Не в самому центрі</li><li>Часто позолота, не «білий» метал</li></ul></div></div>
+<a class="go" href="https://addagems.cz/">addagems.cz →</a></div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="s2-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="s2-more" hidden><ul class="facts"><li>Схожість: тонкі доступні прикраси на щодень. Відмінність: кольоровіше, з акцентом на камені.</li><li>Медіана цін у каталозі: сережки ≈1 990 Kč, каблучки ≈2 500 Kč, кольє ≈4 990 Kč.</li><li>У свята крамниця пропонує записуватися через Instagram @adda.prague.</li></ul></div>
+</article><article class="card" id="s3">
+<div class="gallery" data-gal><div class="track" tabindex="0" aria-label="Фото"><figure class="slide"><img src="img/s-ducoeur-1.jpg" alt="Du Coeur: сережки з тигровим оком" loading="lazy"><figcaption>Du Coeur: сережки з тигровим оком</figcaption></figure><figure class="slide"><img src="img/s-ducoeur-2.jpg" alt="Du Coeur: прикраси колекції Zodiac" loading="lazy"><figcaption>Du Coeur: прикраси колекції Zodiac</figcaption></figure></div><button type="button" class="gbtn prev" data-prev aria-label="Попереднє фото">‹</button><button type="button" class="gbtn next" data-next aria-label="Наступне фото">›</button><span class="gcount">1 / 2</span></div>
+<div class="body"><div class="top"><span class="rank">3</span><h2>Du Coeur</h2><a class="ext" href="https://ducoeur.cz/" aria-label="Відкрити сайт" title="Відкрити сайт"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="price">сережки від 1 190 Kč</span><span class="site">Praha 1, Nové Město</span></div><div class="row"><span class="rate good"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:84%">★★★★★</span></span><b>4.2</b> на Google</span></div>
+<div class="hl good">Є тигрове око, лабрадорит і гранат в одній крамниці</div>
+<p class="note1"><a class="lk" href="https://www.google.com/maps/search/?api=1&amp;query=Du+Coeur+Myslíkova+1922/9+Praha">Myslíkova 1922/9, Praha 1</a> · пн–пт 10:00–19:00, сб–нд 10:00–18:00.</p>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Чеський бренд, ніжні прикраси зі сріблом</li><li>Центр, біля Танцюючого дому</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Перед візитом подзвони: на сайті «відпочиваємо й переїжджаємо», замовлення шлють з 4.01</li><li>Кольє від ≈2 300 Kč</li></ul></div></div>
+<a class="go" href="https://ducoeur.cz/">ducoeur.cz →</a></div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="s3-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="s3-more" hidden><ul class="facts"><li>Схожість: мінімалістичні лінійки на щодень. Відмінність: романтичніший стиль, дорожче.</li><li>Каблучки від ≈1 000 Kč.</li><li>Телефон: +420 774 528 108. Адреса крамниці на сайті й у Google та сама; що саме переїжджає, з оголошення не зрозуміло.</li></ul></div>
+</article><article class="card" id="s4">
+<div class="gallery" data-gal><div class="track" tabindex="0" aria-label="Фото"><figure class="slide"><img src="img/s-vika-1.jpg" alt="Vika Mayzel: Noma Ring" loading="lazy"><figcaption>Vika Mayzel: Noma Ring</figcaption></figure><figure class="slide"><img src="img/s-vika-2.jpg" alt="Vika Mayzel: Lina Necklace" loading="lazy"><figcaption>Vika Mayzel: Lina Necklace</figcaption></figure></div><button type="button" class="gbtn prev" data-prev aria-label="Попереднє фото">‹</button><button type="button" class="gbtn next" data-next aria-label="Наступне фото">›</button><span class="gcount">1 / 2</span></div>
+<div class="body"><div class="top"><span class="rank">4</span><h2>Vika Mayzel Jewelry</h2><a class="ext" href="https://www.vikamayzel.com/en/" aria-label="Відкрити сайт" title="Відкрити сайт"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="price">здебільша €120–250 (≈3 000–6 000 Kč)</span><span class="site">Praha 1</span></div><div class="row"><span class="rate good"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:100%">★★★★★</span></span><b>5.0</b> на Google</span></div>
+<div class="hl good">Авторське срібло ручної роботи з фактурою</div>
+<p class="note1"><a class="lk" href="https://www.google.com/maps/search/?api=1&amp;query=Vika+Mayzel+Jewelry+Růžová+970/7+Praha">Růžová 970/7, Praha 1</a> · пн–пт 11:00–18:00, сб 11:00–15:00; до 3.01 зачинено. <b>Камені:</b> чотирьох потрібних у переглянутих розділах не знайшов.</p>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Ательє-шоурум у самому центрі</li><li>Сережки є від €53 (≈1 300 Kč)</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Помітно дорожче за Minimal</li></ul></div></div>
+<a class="go" href="https://www.vikamayzel.com/en/">vikamayzel.com →</a></div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="s4-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="s4-more" hidden><ul class="facts"><li>Схожість: чисті сучасні форми. Відмінність: ручна ювелірна робота, «преміальніше».</li><li>Телефон: +420 773 160 100.</li></ul></div>
+</article>
+<h2 class="part">Частина 2. Конкретні прикраси з камінням</h2>
+<div class="note info"><b>Перед замовленням:</b> натуральні камені в кожної прикраси трохи різні. Для каблучок перевір розмір.</div>
+<article class="card pick" id="p1">
+<div class="gallery"><div class="track" tabindex="0" aria-label="Фото"><figure class="slide"><img src="img/p-kozoroh-2.jpg" alt="Срібний варіант" loading="lazy"><figcaption>Срібний варіант</figcaption></figure></div></div>
+<div class="body"><div class="top"><span class="rank">1</span><span class="badge">Мій вибір</span><h2>Браслет KOZOROH з лабрадоритом, Du Coeur</h2><a class="ext" href="https://ducoeur.cz/products/naramek-kozoroh" aria-label="Відкрити сайт" title="Відкрити сайт"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="price">1 990 Kč</span><span class="site">лабрадорит · є в наявності</span></div>
+<div class="hl good">Тонкий, лаконічний, срібло 925, і крамниця в Празі</div>
+<p class="note1">16 см + 3 см подовжувач. Обери варіант «Stříbrná» (золотий коштує 2 190 Kč).</p>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Найближчий до стилю Minimal</li><li>Камінь переливається, носиться з усім</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>За описом, є й акцент рожевого кварцу</li><li>Наявність у самій крамниці не перевірена</li></ul></div></div>
+<a class="go" href="https://ducoeur.cz/products/naramek-kozoroh">ducoeur.cz →</a></div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="p1-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="p1-more" hidden><ul class="facts"><li>Доставка: Zásilkovna на пункт або адресу; <a class="lk" href="https://ducoeur.cz/pages/doprava-a-vraceni">умови й ціна</a> (суму не перевірив).</li><li>Повернення: 14 днів за законом, пересилка за свій кошт.</li><li>Замовлення відправляють знову з 4.01.2027.</li></ul></div>
+</article><article class="card" id="p2">
+<div class="gallery"><div class="track" tabindex="0" aria-label="Фото"><figure class="slide"><img src="img/p-granat-1.jpg" alt="Родоване срібло, чеський гранат" loading="lazy"><figcaption>Родоване срібло, чеський гранат</figcaption></figure></div></div>
+<div class="body"><div class="top"><span class="rank">2</span><h2>Сережки з чеським гранатом «коло», Granát Turnov</h2><a class="ext" href="https://www.granat.cz/stribrne-nausnice-s-ceskym-granatem--rhodiovane-kruh-33/" aria-label="Відкрити сайт" title="Відкрити сайт"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="price">1 730 Kč</span><span class="site">гранат · є на складі</span></div>
+<div class="hl good">Справжній чеський гранат у «білому» сріблі</div>
+<p class="note1">Виробник показує доставку до 7.01. Має крамниці в Празі: Dlouhá, Panská, Havířská.</p>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Місцевий камінь, гарний подарунок з Чехії</li><li>Родоване срібло менше темніє</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Стиль класичніший за Minimal</li><li>Наявність залежить від варіанта застібки; у крамницях не перевірена</li></ul></div></div>
+<a class="go" href="https://www.granat.cz/stribrne-nausnice-s-ceskym-granatem--rhodiovane-kruh-33/">granat.cz →</a></div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="p2-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="p2-more" hidden><ul class="facts"><li>Доставка: Zásilkovna 89 Kč, пошта 120–169 Kč (поріг безкоштовної доставки не перевірив).</li><li>Повернення: 14 днів, пересилка за свій кошт.</li></ul></div>
+</article><article class="card" id="p3">
+<div class="gallery"><div class="track" tabindex="0" aria-label="Фото"><figure class="slide"><img src="img/p-sangria-1.jpg" alt="Гранат і позолочені намистини" loading="lazy"><figcaption>Гранат і позолочені намистини</figcaption></figure></div></div>
+<div class="body"><div class="top"><span class="rank">3</span><h2>Браслет Sangria з гранатом, ADDA</h2><a class="ext" href="https://addagems.cz/products/naramek-sangria" aria-label="Відкрити сайт" title="Відкрити сайт"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="price">1 590 Kč</span><span class="site">гранат · є в наявності</span></div>
+<div class="hl good">Найдоступніший гранат із празької крамниці</div>
+<p class="note1">Срібло 925 з позолотою 14k. Можна забрати на Sudoměřská 1707/19.</p>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Тонкий, добре в «стосі» браслетів</li><li>Примірка в крамниці</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Виглядає золотим, а не срібним</li></ul></div></div>
+<a class="go" href="https://addagems.cz/products/naramek-sangria">addagems.cz →</a></div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="p3-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="p3-more" hidden><ul class="facts"><li>Кожен камінь трохи відрізняється відтінком.</li><li>Повернення: 14 днів (<a class="lk" href="https://addagems.cz/pages/vraceni-zbozi">правила</a>). Вартість доставки не перевірив.</li></ul></div>
+</article><article class="card" id="p4">
+<div class="gallery"><div class="track" tabindex="0" aria-label="Фото"><figure class="slide"><img src="img/p-tiger-1.jpg" alt="Тигрове око в сріблі, чорний шнурок" loading="lazy"><figcaption>Тигрове око в сріблі, чорний шнурок</figcaption></figure></div></div>
+<div class="body"><div class="top"><span class="rank">4</span><h2>Браслет на шнурку з тигровим оком, Olivie</h2><a class="ext" href="https://www.olivie.cz/7217-provazkovy-naramek-tygri-oko/" aria-label="Відкрити сайт" title="Відкрити сайт"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="price">990 Kč</span><span class="site">тигрове око · 4 шт. на складі</span></div><div class="row"><span class="rate good"><span class="stars" aria-hidden="true">★★★★★<span class="s-fill" style="width:100%">★★★★★</span></span><b>5,0</b> · 6 оцінок у крамниці</span></div>
+<div class="hl good">Дешевий і спокійний варіант з тигровим оком</div>
+<p class="note1">Срібна деталь Ag 925 з каменем на шнурку. Доставка можлива до 7.01.</p>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Повернення 30 днів</li><li>Чеський інтернет-магазин</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Срібло лише в центральній деталі, решта шнурок</li></ul></div></div>
+<a class="go" href="https://www.olivie.cz/7217-provazkovy-naramek-tygri-oko/">olivie.cz →</a></div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="p4-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="p4-more" hidden><ul class="facts"><li>Доставка: Zásilkovna 69 Kč, Balíkovna 79 Kč; безкоштовно від 3 000 Kč.</li></ul></div>
+</article><article class="card" id="p5">
+<div class="gallery"><div class="track" tabindex="0" aria-label="Фото"><figure class="slide"><img src="img/p-ambree-1.jpg" alt="Тигрове око та срібло" loading="lazy"><figcaption>Тигрове око та срібло</figcaption></figure></div></div>
+<div class="body"><div class="top"><span class="rank">5</span><h2>Сережки Sphère Ambrée з тигровим оком, Du Coeur</h2><a class="ext" href="https://ducoeur.cz/products/nausnice-sphere-ambree" aria-label="Відкрити сайт" title="Відкрити сайт"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="price">2 890 Kč</span><span class="site">тигрове око · є в наявності</span></div>
+<div class="hl good">Повністю срібні, виразний камінь</div>
+<p class="note1">Камені-кульки на срібній основі Ag 925.</p>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Можна подивитися в крамниці на Myslíkova</li><li>Теплий камінь на щодень</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Біля верхньої межі бюджету</li></ul></div></div>
+<a class="go" href="https://ducoeur.cz/products/nausnice-sphere-ambree">ducoeur.cz →</a></div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="p5-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="p5-more" hidden><ul class="facts"><li>Доставка й повернення такі ж, як у браслета №1.</li></ul></div>
+</article><article class="card" id="p6">
+<div class="gallery"><div class="track" tabindex="0" aria-label="Фото"><figure class="slide"><img src="img/p-turm-1.jpg" alt="Фото з лота (те саме є в іншого лота)" loading="lazy"><figcaption>Фото з лота (те саме є в іншого лота)</figcaption></figure></div></div>
+<div class="body"><div class="top"><span class="rank">6</span><h2>Каблучка з чорним турмаліном, розмір 57, OrientOko</h2><a class="ext" href="https://www.orientoko.cz/prsten-stribrnyy-s-turmalinem-trojty-57" aria-label="Відкрити сайт" title="Відкрити сайт"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="price">750 Kč</span><span class="site">чорний турмалін · 1 шт.</span></div>
+<div class="hl good">Найдешевший чорний турмалін</div>
+<p class="note1">Срібло 925, ручна робота з Індії, овальний камінь і три тонкі смужки.</p>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Дуже доступно</li><li>Лаконічна форма</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Лише розмір 57</li><li>Фото може бути не цієї каблучки: крамниця ставить його й на лот із лабрадоритом</li></ul></div></div>
+<a class="go" href="https://www.orientoko.cz/prsten-stribrnyy-s-turmalinem-trojty-57">orientoko.cz →</a></div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="p6-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="p6-more" hidden><ul class="facts"><li>Доставка: PPL/DPD на пункт 89 Kč, на адресу 120 Kč; безкоштовно від 2 000 Kč; відправляють зазвичай за 48 год.</li><li>Повернення: 14 днів.</li></ul></div>
+</article><article class="card" id="p7">
+<div class="gallery"><div class="track" tabindex="0" aria-label="Фото"><figure class="slide"><img src="img/p-skoryl-1.jpg" alt="Необроблена фактура каменя" loading="lazy"><figcaption>Необроблена фактура каменя</figcaption></figure></div></div>
+<div class="body"><div class="top"><span class="rank">7</span><h2>Велика каблучка зі скорилом (чорним турмаліном), Šperky a kameny</h2><a class="ext" href="https://www.sperkyakameny.cz/stribrny-prsten-s-turmalinem-skorylem-tu8881r" aria-label="Відкрити сайт" title="Відкрити сайт"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="price">2 290 Kč</span><span class="site">чорний турмалін · 1 шт.</span></div>
+<div class="hl bad">Акцентна прикраса, не мінімалізм</div>
+<p class="note1">Срібло 925, великий камінь з природною фактурою.</p>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Ефектний натуральний камінь</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Масивна, не в стилі Minimal</li><li>Крамниця зачинена до 3.01</li></ul></div></div>
+<a class="go" href="https://www.sperkyakameny.cz/stribrny-prsten-s-turmalinem-skorylem-tu8881r">sperkyakameny.cz →</a></div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="p7-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="p7-more" hidden><ul class="facts"><li>Перед замовленням перевір розмір на сторінці.</li><li>Доставка: <a class="lk" href="https://www.sperkyakameny.cz/doprava">умови крамниці</a>; суму й термін повернення не перевірив.</li></ul></div>
+</article><article class="card" id="p8">
+<div class="gallery"><div class="track" tabindex="0" aria-label="Фото"><figure class="slide"><img src="img/p-lring-1.jpg" alt="Намистини лабрадориту, Ag 925" loading="lazy"><figcaption>Намистини лабрадориту, Ag 925</figcaption></figure></div></div>
+<div class="body"><div class="top"><span class="rank">8</span><h2>Тонка каблучка з намистин лабрадориту, Sylviene</h2><a class="ext" href="https://www.sylviene.cz/prsteny-3/stribrny-koralkovy-prsten-labradorit/" aria-label="Відкрити сайт" title="Відкрити сайт"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="row"><span class="price">290 Kč</span><span class="site">лабрадорит · 2 шт.</span></div>
+<div class="hl good">Маленька й дуже дешева, добра як доповнення</div>
+<p class="note1">Акційна ціна (звичайна 450 Kč). Крамниця позначає Ag 925/1000.</p>
+<div class="pc"><div><h3 class="plus">Плюси</h3><ul><li>Найнижча ціна в добірці</li><li>Повернення 30 днів</li></ul></div><div><h3 class="minus">Мінуси</h3><ul><li>Дуже проста річ, не «дизайнерська»</li></ul></div></div>
+<a class="go" href="https://www.sylviene.cz/prsteny-3/stribrny-koralkovy-prsten-labradorit/">sylviene.cz →</a></div>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="p8-more"><span class="t-open">Більше деталей</span><span class="t-close">Менше деталей</span><span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+<div class="more" id="p8-more" hidden><ul class="facts"><li>Доставка: GLS на пункт 59 Kč, Zásilkovna 79 Kč.</li></ul></div>
+</article>
+<footer>Зібрано 02.01.2027 з сайтів крамниць і Google Maps; ціни, знижки й залишки можуть змінитися. Кількість відгуків Google не вдалося отримати (обмежений режим карт), тому показано лише оцінку; тексти відгуків не читав. Години в свята варто перевірити. Ціни без доставки. Не увійшли: вироби з латуні чи сталі; розпродані позиції; прикраси ADDA з «granát» у формі плоду граната (без каменя); каблучка OrientOko з лабрадоритом (фото не відповідає опису). Нічого не купував і нікому не писав.</footer>
+</div>
+<script>(function () {
+  function setOpen(btn, open) {
+    var more = document.getElementById(btn.getAttribute('aria-controls'));
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    more.hidden = !open;
+  }
+  document.querySelectorAll('.toggle').forEach(function (btn) {
+    btn.addEventListener('click', function () { setOpen(btn, btn.getAttribute('aria-expanded') !== 'true'); });
+  });
+  var all = document.querySelector('[data-all]');
+  if (all) all.addEventListener('click', function () {
+    var btns = document.querySelectorAll('.toggle');
+    var open = [].some.call(btns, function (b) { return b.getAttribute('aria-expanded') !== 'true'; });
+    btns.forEach(function (b) { setOpen(b, open); });
+    all.setAttribute('aria-pressed', open ? 'true' : 'false'); all.setAttribute('aria-label', open ? 'Згорнути всі картки' : 'Розгорнути всі картки'); all.title = open ? 'Згорнути всі' : 'Розгорнути всі';
+  });
+  document.querySelectorAll('[data-gal]').forEach(function (g) {
+    var track = g.querySelector('.track'), slides = track.children, prev = g.querySelector('[data-prev]'), next = g.querySelector('[data-next]'), count = g.querySelector('.gcount'), cur = 0;
+    function show(i) { cur = i; count.textContent = (i + 1) + ' / ' + slides.length; prev.disabled = i === 0; next.disabled = i === slides.length - 1; }
+    // Snap index from scroll position, so a finger swipe updates the counter too.
+    function fromScroll() { var best = 0, d = Infinity; for (var i = 0; i < slides.length; i++) { var x = Math.abs(slides[i].offsetLeft - track.scrollLeft); if (x < d) { d = x; best = i; } } show(best); }
+    function go(step) { var i = Math.max(0, Math.min(slides.length - 1, cur + step)); show(i); track.scrollTo({ left: slides[i].offsetLeft, behavior: 'smooth' }); }
+    prev.addEventListener('click', function () { go(-1); });
+    next.addEventListener('click', function () { go(1); });
+    track.addEventListener('keydown', function (e) { if (e.key === 'ArrowRight') { e.preventDefault(); go(1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); } });
+    var t; track.addEventListener('scroll', function () { clearTimeout(t); t = setTimeout(fromScroll, 120); }, { passive: true });
+    show(0);
+  });
+  window.addEventListener('beforeprint', function () { document.querySelectorAll('.more').forEach(function (m) { m.hidden = false; }); });
+})();
+</script>
+</body>
+</html>
